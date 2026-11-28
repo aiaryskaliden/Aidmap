@@ -13,7 +13,9 @@ test("honors and achievements share a page and save independently of activities"
   page,
 }) => {
   await page.goto("/");
-  await expect(page.getByLabel("Workspace language")).toBeEnabled();
+  await expect(
+    page.getByRole("combobox", { name: "Workspace language", exact: true }),
+  ).toBeEnabled();
   await openSection(page, "Honors & achievements");
   await expect(
     page.getByRole("heading", { name: "Honors & achievements", exact: true }),

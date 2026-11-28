@@ -251,12 +251,11 @@ test("funding URL state, researched profiles, keyboard and reflow remain usable"
       remote.push(new URL(r.url()).origin);
   });
   await page.goto("/funding");
-  await page.getByLabel("Search funding", { exact: true }).fill("MIT");
+  const search = page.getByRole("textbox", { name: "Search funding", exact: true });
+  await search.fill("MIT");
   await expect(page).toHaveURL(/q=MIT/);
   await page.reload();
-  await expect(page.getByLabel("Search funding", { exact: true })).toHaveValue(
-    "MIT",
-  );
+  await expect(search).toHaveValue("MIT");
   for (const id of [
     "harvard",
     "yale",

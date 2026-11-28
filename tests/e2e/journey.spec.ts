@@ -69,7 +69,9 @@ test("student can discover, save, compare, calculate and plan", async ({
     scale: "css",
   });
   await page.goto("/compare");
-  await page.getByLabel("Add university to comparison").selectOption("harvard");
+  await page
+    .getByRole("combobox", { name: "Add university to comparison", exact: true })
+    .selectOption("harvard");
   await expect(page.locator(".compare-table thead th")).toHaveCount(3);
   await expect(
     page.getByRole("link", { name: "Princeton University", exact: true }),
@@ -245,7 +247,7 @@ test("all product routes are usable without horizontal page overflow", async ({
     "/about",
   ]) {
     await page.goto(route);
-    await expect(page.locator("h1")).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= window.innerWidth,

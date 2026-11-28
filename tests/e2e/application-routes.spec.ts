@@ -16,8 +16,9 @@ test("each application route opens its portal and retains a separate preparation
       name: "Preparation checklist",
     });
     await expect(progress).toHaveAttribute("value", "0");
-    const item = page.getByText(route.steps[0].label[0], { exact: true });
-    await item.click();
+    await page
+      .getByRole("checkbox", { name: route.steps[0].label[0], exact: true })
+      .check();
     await expect(progress).toHaveAttribute("value", "1");
     expect(
       await page.evaluate(
