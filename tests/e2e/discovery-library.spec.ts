@@ -5,7 +5,10 @@ test("both libraries offer two free guides; bookmarks and situation filters surv
     await page.goto(path);
     const cards = page.getByRole("article");
     await expect(cards).toHaveCount(count);
-    await page.getByLabel("Guide access").selectOption("free");
+    await page
+      .getByRole("complementary", { name: "Library filters" })
+      .getByRole("combobox", { name: "Guide access" })
+      .selectOption("free");
     await expect(cards).toHaveCount(2);
     await cards.first().getByRole("button", { name: /^Bookmark / }).click();
     await page.getByRole("button", { name: "Saved by me" }).click();
