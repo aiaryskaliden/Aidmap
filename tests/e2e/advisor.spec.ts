@@ -85,7 +85,9 @@ test("advisor accepts localized questions and keeps the selected university from
   await page.goto("/universities/mit");
   await page.getByRole("link", { name: "Open Advisor" }).click();
   await expect(page).toHaveURL(/\/advisor\?university=mit$/);
-  await page.getByLabel("Workspace language").selectOption("kk");
+  await page
+    .getByRole("combobox", { name: "Workspace language" })
+    .selectOption("kk");
   await page.getByLabel("Сұрақ қою").fill("Өтінім беру жоспарын құрастыр");
   await page.getByRole("button", { name: "Сұрақты жіберу" }).click();
   await expect(page.getByText(/қабылдау раундын/).first()).toBeVisible();

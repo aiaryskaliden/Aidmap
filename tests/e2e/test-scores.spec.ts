@@ -45,10 +45,12 @@ test("program scope and comparison keep IELTS meanings and SAT populations", asy
   );
   await expect(scores).toContainText("at least 6.0 in every subscore");
   await page.goto("/compare");
-  await page.getByLabel("Add university to comparison").selectOption("mit");
-  await page
-    .getByLabel("Add university to comparison")
-    .selectOption("dartmouth");
+  const comparisonPicker = page.getByRole("combobox", {
+    name: "Add university to comparison",
+    exact: true,
+  });
+  await comparisonPicker.selectOption("mit");
+  await comparisonPicker.selectOption("dartmouth");
   const row = page.getByRole("row").filter({ hasText: "IELTS score guidance" });
   await expect(row).toContainText("7.0 minimum");
   // Long conditions are collapsed; their full, sourced text stays available.

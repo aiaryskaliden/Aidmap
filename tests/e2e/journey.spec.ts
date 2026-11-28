@@ -202,13 +202,17 @@ test("preferences, local backups, comparison limits and theme survive reloads", 
   await page.reload();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
   await page.goto("/compare");
+  const comparisonPicker = page.getByRole("combobox", {
+    name: "Add university to comparison",
+    exact: true,
+  });
   for (const u of ["harvard", "yale", "princeton", "mit"])
-    await page.getByLabel("Add university to comparison").selectOption(u);
-  await expect(page.getByLabel("Add university to comparison")).toBeDisabled();
+    await comparisonPicker.selectOption(u);
+  await expect(comparisonPicker).toBeDisabled();
   await page
     .getByRole("button", { name: "Remove Yale University from comparison" })
     .click();
-  await expect(page.getByLabel("Add university to comparison")).toBeEnabled();
+  await expect(comparisonPicker).toBeEnabled();
 });
 
 test("corrupted storage stays intact until explicitly replaced", async ({
