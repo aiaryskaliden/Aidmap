@@ -10,3 +10,11 @@
   line-height: 1;
   text-shadow: none;
 }
+.tile.compact {
+  display: inline-grid;
+  vertical-align: middle;
+  margin-inline-end: 4px;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+}

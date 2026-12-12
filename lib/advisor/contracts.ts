@@ -98,6 +98,20 @@ export const profileSchema = z
   );
 export type AdvisorProfile = z.infer<typeof profileSchema>;
 
+export const studioTutorViews = [
+  "profile",
+  "essays",
+  "activities",
+  "honors",
+  "fit",
+  "final",
+] as const;
+export const tutorContext = z.discriminatedUnion("kind", [
+  z.strictObject({ kind: z.literal("application"), route: id, step: id }),
+  z.strictObject({ kind: z.literal("studio"), view: z.enum(studioTutorViews) }),
+]);
+export type TutorContext = z.infer<typeof tutorContext>;
+
 export const advisorInput = z.strictObject({
   question: z.string().trim().min(1).max(700),
   language: z.enum(languages),
@@ -111,7 +125,12 @@ export const advisorInput = z.strictObject({
     })
     .optional(),
   demoConsent: z.boolean().optional(),
+  cloudConsent: z.boolean().optional(),
   conversation: z.literal(true).optional(),
+  context: tutorContext.optional(),
+  previousQuestion: z.string().trim().min(1).max(350).optional(),
+  previousReply: z.string().trim().min(1).max(650).optional(),
+  previousDirectoryId: z.number().int().positive().optional(),
 });
 export type AdvisorInput = z.infer<typeof advisorInput>;
 
@@ -183,26 +202,32 @@ export type AdvisorResult = {
   totalMatches: number;
 };
 export type Dialogue = {
+  directory?: { id:number; name:string };
   kind:
+    | "directory"
     | "answer"
     | "welcome"
     | "thanks"
     | "writing"
     | "activities"
     | "profile"
+    | "tutor"
     | "clarify";
   focus: FocusArea;
   message: string;
   suggestions: string[];
   emphasizedFields: string[];
   library?: "essays" | "profiles";
+  source?: string;
 };
 export type AdvisorFrame =
   | { type: "catalogue"; result: AdvisorResult; dialogue?: Dialogue }
   | {
       type: "done";
-      mode: "catalogue" | "groq";
+      mode: "catalogue" | "groq" | "device" | "cloud";
+      cloudIssue?: "busy" | "unavailable" | "invalid";
       plan?: PlanStep[];
-      coaching?: string;
+      reply?: string;
+      priority?: Action;
     }
   | { type: "error"; code: string };

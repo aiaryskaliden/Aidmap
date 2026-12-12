@@ -1,11 +1,30 @@
 import { universities } from "../data/universities";
-import { validateUniversities } from "../lib/validation/universities";
+import { institutionDomain, normalizedName, validateUniversities } from "../lib/validation/universities";
+import directory from "../data/ipeds-directory.json";
 import { coreAdmissions } from "../data/core-admissions";
 import { programTaxonomy } from "../lib/admissions";
 import { admissionRates } from "../lib/admission-rates";
 import { existsSync } from "node:fs";
 import universityMarks from "../data/university-marks.json";
 const checked = validateUniversities(universities);
+const names = new Set(checked.map(u => normalizedName(u.name)));
+const domains = new Set(checked.map(u => institutionDomain(u.website)));
+const units = new Set<number>();
+for (const row of directory) {
+  const name = normalizedName(row.name);
+  const domain = institutionDomain(row.website);
+  const counts = [row.computing, row.engineering, row.data];
+  if (!name || !row.city || !/^[A-Z]{2}$/.test(row.state) ||
+      !/^https:\/\/[a-z0-9.-]+\.edu(?:\/|$)/i.test(row.website) ||
+      !/^\d{6}$/.test(String(row.id)) || units.has(row.id) ||
+      domains.has(domain) || names.has(name) ||
+      counts.some(n=>!Number.isInteger(n) || n < 0) || !counts.some(n=>n>0))
+    throw new Error(`Invalid or duplicate NCES institution: ${row.id} ${row.name}`);
+  units.add(row.id);
+  names.add(name);
+  domains.add(domain);
+}
+console.log(`Validated ${units.size} additional IPEDS directory records. ${names.size} unique institutions across both collections.`);
 const universityIds = new Set(checked.map((university) => university.id));
 for (const id of universityIds) {
   if (!Object.hasOwn(universityMarks, id)) {

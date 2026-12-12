@@ -3,12 +3,14 @@ import { findUniversity } from "@/data/universities";
 import { conversation } from "@/lib/advisor/dialogue";
 import { answerLanguage } from "@/lib/advisor/language";
 import {
-  allowCoaching,
-  coachingContext,
-  generateCoaching,
+  allowReply,
+  generateReply,
   groqProvider,
   modelDefaults,
 } from "@/lib/advisor/provider";
+import { applicationGuide } from "@/lib/studio/application-guides";
+import { applicationRoutes } from "@/lib/studio/application-routes";
+import { languages } from "@/lib/advisor/contracts";
 import {
   checkReadiness,
   detectCvFields,
@@ -74,7 +76,9 @@ describe("application studio", () => {
       gradingScale: "5.0",
     });
     expect(detectCvFields("SAT Math 770\nGPA 6.0/5\nIELTS 10")).toEqual({});
-    expect(detectCvFields("SAT 1490. IELTS 7.5.")).toMatchObject({ englishScore: 7.5 });
+    expect(detectCvFields("SAT 1490. IELTS 7.5.")).toMatchObject({
+      englishScore: 7.5,
+    });
     expect(detectCvFields("IELTS 7,4.")).toEqual({});
   });
 
@@ -239,63 +243,111 @@ describe("advisor conversation", () => {
       latest.result.cards.every((card) => card.country === "Germany"),
     ).toBe(true);
   });
-  it("keeps model coaching in the right language and removes direct contact from synthetic context", () => {
-    const response = conversation({
-      question: "Compare MIT and Princeton",
-      language: "en",
+  it("covers all application steps in each language and answers an example follow-up", () => {
+    for (const route of applicationRoutes)
+      for (const step of route.steps)
+        for (const language of languages) {
+          const guide = applicationGuide(route.id, step.id, language);
+          expect(guide?.how.length).toBeGreaterThan(40);
+          expect(guide?.example.length).toBeGreaterThan(30);
+          expect(guide?.source).toMatch(/^https:\/\//);
+        }
+    const answer = conversation({
+      question: "Можешь показать пример?",
+      language: "ru",
+      context: { kind: "application", route: "mit", step: "testing" },
     });
-    const context = coachingContext(
-      "Compare those schools. Demo email learner@example.test",
-      "en",
-      response.dialogue,
-      response.result,
-    );
-    expect(context).not.toContain("learner@example.test");
+    expect(answer.dialogue.kind).toBe("tutor");
+    expect(answer.dialogue.message).toContain("из одного реального отчёта");
+    expect(answer.dialogue.source).toMatch(/tests-scores/);
+    expect(answer.result.cards).toEqual([]);
+  });
+
+  it("rejects unsupported numeric claims, links and replies in the wrong language", () => {
     expect(
-      allowCoaching(
+      allowReply(
         JSON.stringify({
-          advice:
+          reply:
             "Check which application round gives you time to prepare your evidence.",
         }),
         "en",
+        new Set(),
       ),
     ).toContain("Check which");
     expect(
-      allowCoaching(
-        JSON.stringify({ advice: "Your chance of admission is 24 percent." }),
+      allowReply(
+        JSON.stringify({ reply: "Your chance of admission is 24 percent." }),
         "en",
+        new Set(),
       ),
     ).toBeNull();
     expect(
-      allowCoaching(
+      allowReply(
         JSON.stringify({
-          advice: "Проверьте, в каком раунде вы успеете подготовить материалы.",
+          reply: "Проверьте, в каком раунде вы успеете подготовить материалы.",
         }),
         "kk",
+        new Set(),
+      ),
+    ).toBeNull();
+    expect(
+      allowReply(
+        JSON.stringify({ reply: "Submit your form at www.example.org." }),
+        "en",
+        new Set(),
       ),
     ).toBeNull();
   });
 
-  it("gets real coaching text through the primary Groq transport when a demo is configured", async () => {
+  it("requests a grounded reply with one redacted prior question and no saved profile", async () => {
     const text =
       "Check the application round that gives you time to finish your essay and ask for feedback.";
     const http = vi.fn<typeof fetch>().mockResolvedValue(
       Response.json({
-        choices: [{ message: { content: JSON.stringify({ advice: text }) } }],
+        choices: [{ message: { content: JSON.stringify({ reply: text }) } }],
       }),
     );
     const reserve = vi.fn(async () => true);
     const input = {
-      question: "Compare MIT and Princeton",
+      question: "Which section should I check before I submit?",
+      previousQuestion: "How does the MIT portal work? learner@example.test",
       language: "en" as const,
+      context: { kind: "application", route: "mit", step: "review" } as const,
+      profile: { sat: 1490 },
     };
     const { dialogue, result } = conversation(input);
+    result.cards = [
+      {
+        ...conversation({
+          question: "What IELTS score does MIT ask for?",
+          language: "en",
+        }).result.cards[0],
+        facts: [
+          {
+            field: "ieltsComparison",
+            value: "6.5 < 7",
+            status: "verified_current",
+            cycle: null,
+            refs: ["official"],
+          },
+        ],
+      },
+    ];
+    result.evidence = [
+      {
+        id: "official",
+        title: "Tests",
+        url: "https://mitadmissions.org/apply/firstyear/tests-scores/",
+        cycle: null,
+        checkedAt: "2026-12-03",
+      },
+    ];
     await expect(
-      generateCoaching({
+      generateReply({
         provider: groqProvider("synthetic-test-key", http),
         result,
         dialogue,
-        ...input,
+        input,
         signal: new AbortController().signal,
         reserve,
         cooldown: async () => {},
@@ -303,6 +355,12 @@ describe("advisor conversation", () => {
     ).resolves.toBe(text);
     const body = JSON.parse(String(http.mock.calls[0][1]?.body));
     expect(body.model).toBe(process.env.GROQ_MODEL || modelDefaults[0]);
+    const prompt = body.messages[1].content;
+    expect(prompt).toContain("How does the MIT portal work?");
+    expect(prompt).toContain("recommender contacts");
+    expect(prompt).not.toMatch(
+      /learner@example\.test|1490|ieltsComparison|6\.5/,
+    );
     expect(reserve).toHaveBeenCalledTimes(1);
   });
 });

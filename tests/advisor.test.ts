@@ -13,6 +13,8 @@ import {
   modelDefaults,
 } from "@/lib/advisor/provider";
 import { reserveGroq } from "@/lib/advisor/quota";
+import { addAdvisorTasks, plannerTasks } from "@/lib/advisor/workspace";
+import { emptyState } from "@/lib/storage/state";
 
 const question = {
   question: "Compare MIT and Princeton",
@@ -171,8 +173,13 @@ describe("Advisor catalogue", () => {
       universityIds: ["oxford", "cambridge"],
       profile: { budget: 1, currency: "GBP" },
     });
-    expect(priced.cards.map((card) => card.id)).toEqual(["oxford", "cambridge"]);
-    expect(priced.cards.every((card) => card.checks.includes("tuitionOver"))).toBe(true);
+    expect(priced.cards.map((card) => card.id)).toEqual([
+      "oxford",
+      "cambridge",
+    ]);
+    expect(
+      priced.cards.every((card) => card.checks.includes("tuitionOver")),
+    ).toBe(true);
     expect(
       [...answer.cards, ...priced.cards].every(
         (c) =>
@@ -382,11 +389,279 @@ describe("Groq provider", () => {
 });
 
 describe("Advisor API", () => {
+  it("uses request-scoped Qwen credentials only with explicit cloud consent", async () => {
+    vi.stubEnv("VERCEL", "1");
+    vi.stubEnv("ADVISOR_AI_MODE", "cloud");
+    const headers = {
+      "x-vercel-oidc-token": "test-oidc",
+      "x-forwarded-for": "192.0.2.55",
+    };
+    const prompt = {
+      ...question,
+      conversation: true,
+      previousQuestion: "My email is example@example.org",
+    };
+    const transport = vi
+      .fn()
+      .mockResolvedValueOnce(
+        completion({
+          reply:
+            "Compare the university funding documents and note missing requirements.",
+          priority: "funding",
+        }),
+      );
+    vi.stubGlobal("fetch", transport);
+    expect(await (await GET(request(prompt, headers))).json()).toEqual({
+      mode: "cloud",
+      model: "alibaba/qwen3-next-80b-a3b-instruct",
+    });
+    expect(
+      (await frames(await POST(request(prompt, headers)))).at(-1),
+    ).toMatchObject({ mode: "catalogue" });
+    expect(transport).not.toHaveBeenCalled();
+    const answer = await frames(
+      await POST(request({ ...prompt, cloudConsent: true }, headers)),
+    );
+    expect(answer.at(-1)).toMatchObject({ mode: "cloud", priority: "funding" });
+    expect(JSON.stringify(answer)).not.toContain("test-oidc");
+    const [endpoint, config] = transport.mock.calls[0];
+    expect(endpoint).toBe("https://ai-gateway.vercel.sh/v1/chat/completions");
+    expect(config.headers.authorization).toBe("Bearer test-oidc");
+    expect(config.body).not.toContain("example@example.org");
+    expect(JSON.parse(config.body).model).toBe(
+      "alibaba/qwen3-next-80b-a3b-instruct",
+    );
+  });
+
+  it("keeps the catalogue when the Gateway refuses a request", async () => {
+    vi.stubEnv("VERCEL", "1");
+    vi.stubEnv("ADVISOR_AI_MODE", "cloud");
+    vi.stubEnv("VERCEL_OIDC_TOKEN", "fixture");
+    const transport = vi
+      .fn()
+      .mockResolvedValueOnce(new Response(null, { status: 429 }));
+    vi.stubGlobal("fetch", transport);
+    const output = await frames(
+      await POST(
+        request({ ...question, conversation: true, cloudConsent: true }),
+      ),
+    );
+    expect(output[0]).toMatchObject({
+      type: "catalogue",
+      result: { intent: "compare" },
+    });
+    expect(output.at(-1)).toMatchObject({
+      mode: "catalogue",
+      cloudIssue: "busy",
+    });
+    expect(transport).toHaveBeenCalledTimes(1);
+  });
+
+  it("requires separate consent for a cloud draft edit and guards its quota", async () => {
+    vi.stubEnv("VERCEL", "1");
+    vi.stubEnv("ADVISOR_AI_MODE", "cloud");
+    const passage = "I helped 12 students with their homework.";
+    const edit = {
+      original: passage,
+      replacement: "I helped 12 students with homework.",
+      feedback: "Remove the redundant pronoun.",
+    };
+    const transport = vi.fn().mockImplementation(async () => completion(edit));
+    vi.stubGlobal("fetch", transport);
+    const revise = (consent: boolean) =>
+      POST(
+        new Request(url + "?mode=revision", {
+          method: "POST",
+          headers: {
+            "content-type": "application/json",
+            "x-vercel-oidc-token": "fake",
+            "x-forwarded-for": "192.0.2.70",
+          },
+          body: JSON.stringify({
+            field: "essay",
+            language: "en",
+            passage,
+            prompt: "",
+            cloudConsent: consent,
+          }),
+        }),
+      );
+    expect((await revise(false)).status).toBe(403);
+    expect(transport).not.toHaveBeenCalled();
+    for (let i = 0; i < 5; i++)
+      expect(await (await revise(true)).json()).toEqual(edit);
+    expect((await revise(true)).status).toBe(429);
+    expect(transport).toHaveBeenCalledTimes(5);
+  });
+
+  it("keeps historical directory awards separate from admissions and switches back to profiles", async () => {
+    vi.stubEnv("VERCEL", "");
+    vi.stubEnv("ADVISOR_AI_MODE", "device");
+    const transport = vi.fn();
+    vi.stubGlobal("fetch", transport);
+    const [first, done] = await frames(
+      await POST(
+        request({
+          conversation: true,
+          language: "ru",
+          question: "Какой процент приёма в Stanford?",
+        }),
+      ),
+    );
+    expect(first).toMatchObject({
+      result: { cards: [], plan: [] },
+      dialogue: {
+        kind: "directory",
+        directory: { id: 243744 },
+        message: expect.stringContaining("2023–24"),
+      },
+    });
+    expect(done).toMatchObject({ mode: "catalogue" });
+    expect(transport).not.toHaveBeenCalled();
+    const context = { previousDirectoryId: 243744, language: "en" as const };
+    expect(
+      conversation({ ...context, question: "What about tuition?" }).dialogue
+        .directory?.id,
+    ).toBe(243744);
+    expect(
+      conversation({ ...context, question: "What SAT does MIT require?" })
+        .result.cards[0].id,
+    ).toBe("mit");
+  });
+
+  it("uses the local model only on the device and keeps proposed priorities within the plan", async () => {
+    vi.stubEnv("VERCEL", "");
+    vi.stubEnv("ADVISOR_AI_MODE", "device");
+    const transport = vi
+      .fn()
+      .mockResolvedValueOnce(Response.json({ status: "ok" }))
+      .mockResolvedValueOnce(
+        completion({
+          reply: "Compare both universities’ funding documents first.",
+          priority: "funding",
+        }),
+      );
+    vi.stubGlobal("fetch", transport);
+    expect(await (await GET(new Request(url))).json()).toEqual({
+      mode: "device",
+    });
+    const answer = await frames(
+      await POST(request({ ...question, conversation: true })),
+    );
+    expect(answer.at(-1)).toMatchObject({
+      mode: "device",
+      priority: "funding",
+    });
+    expect(
+      transport.mock.calls.every(([url]) =>
+        String(url).startsWith("http://127.0.0.1:11439/"),
+      ),
+    ).toBe(true);
+    vi.stubEnv("VERCEL", "1");
+    expect(await (await GET(new Request(url))).json()).toEqual({
+      mode: "catalogue",
+    });
+    expect(transport).toHaveBeenCalledTimes(2);
+  });
+
+  it("keeps manually edited planner items and isolates sources for each university", () => {
+    const school = result.cards[0];
+    const tasks = plannerTasks(school, result, "ru", "funding");
+    expect(tasks[0].id).toContain(":funding");
+    const own = new Set([
+      ...school.facts.flatMap(({ refs }) => refs),
+      ...school.funding.map(({ ref }) => ref),
+    ]);
+    for (const task of tasks)
+      if (task.sourceUrl)
+        expect(
+          result.evidence.some(
+            ({ id, url }) => own.has(id) && task.sourceUrl === url,
+          ),
+        ).toBe(true);
+    const state = addAdvisorTasks(emptyState(), school.id, tasks);
+    state.saved[0].tasks[0].done = true;
+    state.saved[0].notes = "Keep my notes";
+    expect(
+      addAdvisorTasks(state, school.id, plannerTasks(school, result, "en")),
+    ).toEqual(state);
+  });
+
+  it.each([
+    ["I tutored 90 students.", 422],
+    ["Я помогал 12 ученикам.", 422],
+    ["I helped 12 students with homework.", 200],
+  ] as const)(
+    "validates revision figures and script for %s",
+    async (replacement, status) => {
+      vi.stubEnv("VERCEL", "");
+      vi.stubEnv("ADVISOR_AI_MODE", "device");
+      const passage = "I helped 12 students with their homework.";
+      const transport = vi.fn().mockResolvedValueOnce(
+        completion({
+          original: passage,
+          replacement,
+          feedback: "Уберите лишнее слово.",
+        }),
+      );
+      vi.stubGlobal("fetch", transport);
+      const response = await POST(
+        new Request(url + "?mode=revision", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({
+            language: "ru",
+            field: "activity",
+            prompt: "",
+            passage,
+          }),
+        }),
+      );
+      expect(response.status).toBe(status);
+    },
+  );
+  it("answers an application workflow question in the local demo and rejects fabricated details", async () => {
+    vi.stubEnv("VERCEL", "");
+    vi.stubEnv("NODE_ENV", "development");
+    vi.stubEnv("ADVISOR_AI_MODE", "demo");
+    vi.stubEnv("GROQ_API_KEY", "synthetic-test-key");
+    const reply =
+      "Use one score report while entering each test sitting. Check that the date and sections match before you move on.";
+    const transport = vi
+      .fn()
+      .mockResolvedValueOnce(
+        completion({ reply: "MIT asks for a minimum SAT score of 1570." }),
+      )
+      .mockResolvedValueOnce(completion({ reply }));
+    vi.stubGlobal("fetch", transport);
+    const response = await frames(
+      await POST(
+        request({
+          question: "How do I enter SAT scores in MIT’s application?",
+          language: "en",
+          conversation: true,
+          demoConsent: true,
+        }),
+      ),
+    );
+    expect(response[0]).toMatchObject({
+      type: "catalogue",
+      dialogue: {
+        kind: "tutor",
+        source: "https://mitadmissions.org/apply/firstyear/tests-scores/",
+      },
+    });
+    expect(response[1]).toEqual({ type: "done", mode: "groq", reply });
+    expect(transport).toHaveBeenCalledTimes(2);
+  });
+
   it("streams a usable answer with a missing key and sends no external request", async () => {
     vi.stubEnv("GROQ_API_KEY", "");
     const fetch = vi.fn();
     vi.stubGlobal("fetch", fetch);
-    expect(await GET(new Request(url)).json()).toEqual({ mode: "catalogue" });
+    expect(await (await GET(new Request(url))).json()).toEqual({
+      mode: "catalogue",
+    });
     const res = await POST(request({ ...question, demoConsent: true }));
     expect(res.headers.get("content-type")).toContain("ndjson");
     expect(await frames(res)).toEqual([
@@ -407,6 +682,17 @@ describe("Advisor API", () => {
     ).toBe(413);
     expect(
       (await POST(request({ ...question, history: ["extra text"] }))).status,
+    ).toBe(400);
+    expect(
+      (
+        await POST(
+          request({
+            ...question,
+            conversation: true,
+            context: { kind: "application", route: "mit", step: "campuses" },
+          }),
+        )
+      ).status,
     ).toBe(400);
     expect(
       advisorInput.safeParse({ ...question, profile: { ielts: 10 } }).success,
@@ -440,7 +726,7 @@ describe("Advisor API", () => {
     vi.stubGlobal("fetch", fetch);
     for (const mode of ["production", "preview"]) {
       vi.stubEnv("VERCEL_ENV", mode);
-      const info = await GET(new Request(url)).json();
+      const info = await (await GET(new Request(url))).json();
       expect(info.mode).toBe(mode === "production" ? "catalogue" : "protected");
       const answer = await frames(
         await POST(

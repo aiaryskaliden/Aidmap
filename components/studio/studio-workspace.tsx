@@ -1,11 +1,13 @@
 "use client";
 
-import { CalendarDays, Globe2 } from "lucide-react";
+import Link from "next/link";
+import { CalendarDays, Globe2, MessageCircle } from "lucide-react";
 import { useApp } from "@/components/providers";
 import { AdvisorWorkspace } from "@/components/matching/advisor-workspace";
 import { emptyStudio, type ApplicantStudio } from "@/types/studio";
 import type { University } from "@/types/domain";
-import type { Language } from "@/lib/advisor/contracts";
+import type { Language, TutorContext } from "@/lib/advisor/contracts";
+import { tutorHref, tutorQuestions } from "@/lib/advisor/tutor-context";
 import type { StudioHomeSchoolInfo } from "@/lib/studio/catalogue";
 import { tr } from "@/lib/studio/reviews";
 import type { EssayExercise } from "@/lib/studio/practice";
@@ -28,6 +30,7 @@ export function StudioWorkspace({
   selected,
   exercise,
   initialQuestion,
+  tutor,
   homeSchools,
 }: {
   view: StudioView;
@@ -37,6 +40,7 @@ export function StudioWorkspace({
   selected?: string;
   exercise?: EssayExercise;
   initialQuestion?: string;
+  tutor?: TutorContext;
   homeSchools?: StudioHomeSchoolInfo;
 }) {
   const { state, update, ready, blocked } = useApp();
@@ -101,8 +105,7 @@ export function StudioWorkspace({
           >
             <span>
               <CalendarDays size={15} />
-              {t("Fall", "Осень", "Күз")}{" "}
-              {view === "chat" ? 2027 : (state.profile?.entryYear ?? 2027)}
+              {t("Fall", "Осень", "Күз")} {state.profile?.entryYear ?? 2027}
             </span>
             <label className={style.language}>
               <Globe2 size={15} />
@@ -129,6 +132,21 @@ export function StudioWorkspace({
             <header className={style.pageTitle}>
               <h1>{tr(language, viewTitles[view])}</h1>
               <p>{descriptions[view]}</p>
+              <Link
+                className={style.tutorLink}
+                href={tutorHref(
+                  { kind: "studio", view },
+                  tr(language, tutorQuestions[0]),
+                  school?.id,
+                )}
+              >
+                <MessageCircle size={16} aria-hidden />
+                {t(
+                  "Ask Maple about this section",
+                  "Спросить Мэйпл об этом разделе",
+                  "Осы бөлім туралы Мейплден сұрау",
+                )}
+              </Link>
             </header>
           )}
           {view === "overview" && (
@@ -164,11 +182,12 @@ export function StudioWorkspace({
           )}
           {view === "chat" && (
             <AdvisorWorkspace
-              key={JSON.stringify([selected, initialQuestion])}
+              key={JSON.stringify([selected, initialQuestion, tutor])}
               language={language}
               options={schools}
               selected={selected}
               initialQuestion={initialQuestion}
+              tutor={tutor}
             />
           )}
         </div>

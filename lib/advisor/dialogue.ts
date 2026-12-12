@@ -16,6 +16,8 @@ import type {
   Language,
 } from "./contracts";
 import { label } from "./copy";
+import { directoryAnswer } from "./directory";
+import { guideForContext, tutorQuestions } from "./tutor-context";
 
 const focusRules: [FocusArea, RegExp, Intent, string[]][] = [
   [
@@ -220,6 +222,41 @@ export function conversation(input: AdvisorInput): Output {
       ],
       [],
     );
+  const guide = input.context && guideForContext(input.context, language);
+  const asksForFacts = focusRules.some(([, pattern]) => pattern.test(q));
+  if (!/\bessays?\b|эссе|personal statement|мотивационн|уәждеме/iu.test(q)) {
+    const entry = directoryAnswer(q, language,
+      !named.length && !destination && !shortlist.test(q) && (follow.test(q) || asksForFacts)
+        ? input.previousDirectoryId : undefined);
+    if (entry) return {result: blank(), dialogue: entry};
+  }
+  if (
+    guide &&
+    !comparison.test(q) && !shortlist.test(q) &&
+    !(asksForFacts && (named.length || input.universityIds?.length) && !/\b(?:enter|fill|report|upload)\b|заполн|внести|енгіз|толтыр/iu.test(q))
+  ) {
+    const wantsExample = /example|sample|пример|образец|мысал|үлгі/iu.test(q);
+    const wantsCheck = /\bcheck\b|провер|тексер/iu.test(q);
+    return {
+      result: blank(),
+      dialogue: {
+        kind: "tutor",
+        focus: "general",
+        message: wantsExample
+          ? guide.example
+          : wantsCheck
+            ? guide.how + "\n\n" + guide.example
+            : guide.how,
+        source: guide.source,
+        emphasizedFields: [],
+        suggestions: tutorQuestions
+          .filter(
+            (_, index) => index !== (wantsExample ? 1 : wantsCheck ? 2 : 0),
+          )
+          .map((copy) => label(language, copy)),
+      },
+    };
+  }
   if (
     /^(?:что ты умеешь|чем можешь помочь|help|what can you do|көмектесші)[!.?\s]*$/iu.test(
       q,

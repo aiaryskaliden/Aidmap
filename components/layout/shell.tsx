@@ -1,4 +1,5 @@
 "use client";
+import { UniversityMark } from "@/components/universities/university-mark";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -13,7 +14,6 @@ import {
   CalendarDays,
   ChartNoAxesColumnIncreasing,
   ClipboardCheck,
-  CornerDownRight,
   Columns2,
   FilePenLine,
   Files,
@@ -232,7 +232,7 @@ function Navigation({
                 `${name} · өтінім жоспары`,
               ])}
             >
-              <CornerDownRight size={15} aria-hidden />
+              <UniversityMark university={{ id }} compact />
               <span className={styles.schoolName}>{name}</span>
             </Link>
           );

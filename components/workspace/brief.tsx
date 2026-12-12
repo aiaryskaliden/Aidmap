@@ -1,4 +1,5 @@
 "use client";
+import { UniversityMark } from "@/components/universities/university-mark";
 import { useState } from "react";
 import { useApp } from "@/components/providers";
 import { findDossier } from "@/data/core-admissions";
@@ -43,7 +44,7 @@ export function ApplicationBrief() {
           const d = findDossier(s.universityId);
           return (
             <article key={s.universityId}>
-              <h2>{findUniversity(s.universityId)?.name}</h2>
+              <h2><UniversityMark university={{ id: s.universityId }} compact /> {findUniversity(s.universityId)?.name}</h2>
               <p>
                 {s.applicationType || "Round not selected"} · {s.status}
               </p>

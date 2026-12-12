@@ -1,4 +1,5 @@
 "use client";
+import { UniversityMark } from "@/components/universities/university-mark";
 import { countLabel } from "@/lib/format";
 import Link from "next/link";
 import {
@@ -11,7 +12,6 @@ import {
   Wallet,
   Trash2,
   Plus,
-  GraduationCap,
 } from "lucide-react";
 import { useApp } from "@/components/providers";
 import {
@@ -254,7 +254,7 @@ export default function Dashboard() {
               </div>
               {matched.map(({ u, reasons }) => (
                 <div className="recommendation-row" key={u.id}>
-                  <GraduationCap size={20} />
+                  <UniversityMark university={u} />
                   <div>
                     <Link href={`/universities/${u.id}`}>
                       {u.name}
@@ -288,6 +288,7 @@ export default function Dashboard() {
                   href={`/universities/${u.id}#deadlines`}
                 >
                   <strong>
+                    <UniversityMark university={u} compact />
                     {u.shortName}: {d.label}
                   </strong>
                   <span>

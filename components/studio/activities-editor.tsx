@@ -1,4 +1,5 @@
 "use client";
+import { MapleRevision } from "./maple-revision";
 
 import {
   ArrowLeft,
@@ -238,6 +239,9 @@ export function ActivitiesEditor({ language, studio, save }: StudioProps) {
               />
             </label>
           </div>
+          <MapleRevision language={language} field="activity" text={draft.action}
+            prompt={[draft.title,draft.role,draft.impact].join(" · ")} maxLength={1000}
+            onApply={(text) => set("action",text)} />
           <div className={styles.inlineActions}>
             <button type="submit" className={styles.primary}>
               <Check size={16} />

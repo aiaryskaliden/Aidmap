@@ -1,4 +1,5 @@
 "use client";
+import { MapleRevision } from "./maple-revision";
 
 import { Award, Check, Pencil, Plus, Target, Trash2 } from "lucide-react";
 import { useState, type FormEvent } from "react";
@@ -184,6 +185,9 @@ export function RecognitionEditor({
               />
             </label>
           </div>
+          <MapleRevision language={language} field="honor" text={draft.description}
+            prompt={[draft.title,draft.context].join(" · ")} maxLength={1000}
+            onApply={(description) => patch({description})} />
           {invalid && (
             <p className={styles.formError} role="alert">
               {t(

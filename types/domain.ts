@@ -405,6 +405,7 @@ export const storageSchema = z
     compare: z.array(z.string()).max(4),
     scenarios: z.array(scenarioSchema).max(100),
     savedFunding: z.array(z.string()).max(100),
+    directoryBookmarks: z.array(z.number().int().positive()).max(1000).optional(),
     libraryBookmarks: z.array(z.string().regex(/^\/(?:profiles|essays)\/[a-z0-9-]+$/).max(140)).max(500).optional(),
     theme: z.enum(["light", "dark"]),
     studio: applicantStudioSchema.optional(),
@@ -416,9 +417,10 @@ export const storageSchema = z
       ["compare", s.compare],
       ["scenarios", s.scenarios.map((v) => v.id)],
       ["savedFunding", s.savedFunding],
+      ["directoryBookmarks", s.directoryBookmarks ?? []],
       ["libraryBookmarks", s.libraryBookmarks ?? []],
     ] as const) {
-      if (new Set(ids).size !== ids.length)
+      if (new Set<string | number>(ids).size !== ids.length)
         ctx.addIssue({
           code: "custom",
           path: [key],

@@ -1,4 +1,5 @@
 "use client";
+import { UniversityMark } from "@/components/universities/university-mark";
 import { currencySchema } from "@/types/domain";
 import { useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -230,7 +231,7 @@ function CalculatorBody() {
           </div>
           {u && (
             <div className="inline-note">
-              <ShieldCheck size={16} />
+              <UniversityMark university={u} />
               <p>
                 {u.name}:{" "}
                 {u.meetsFullNeed.value

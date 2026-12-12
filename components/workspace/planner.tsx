@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { UniversityMark } from "@/components/universities/university-mark";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -42,12 +43,7 @@ function PlannerCard({ item }: { item: SavedUniversity }) {
   return (
     <article className="planner-card">
       <div className="planner-card-head">
-        <span
-          className="university-monogram"
-          style={{ color: u.color, background: `${u.color}10` }}
-        >
-          {u.initials}
-        </span>
+        <UniversityMark university={u} />
         <div>
           <h2>
             <Link href={`/universities/${u.id}`}>

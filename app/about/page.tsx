@@ -134,18 +134,24 @@ export default function AboutPage() {
             are not collected or penalized.
           </p>
           <p>
-            There are no admissions “safety” labels, hidden scores or paid AI
-            services. A future matching release can add more rules once the
-            evidence supports them.
+            Reach, Target and Safety are planning categories. Check the latest
+            requirements with each institution before applying.
           </p>
         </article>
         <article>
           <span className="eyebrow">04 / YOUR PRIVACY</span>
-          <h2>Local by design.</h2>
+          <h2>Your workspace and optional AI.</h2>
           <p>
             Shortlists, comparison selections, preferences, notes, tasks, theme
-            and scenarios remain in your browser. There is no required account
-            or applicant-data backend. Core features work without API keys.
+            and scenarios remain in your browser. Questions go to the AidMap
+            server for catalogue matching.
+          </p>
+          <p>
+            Enabling cloud AI shares your question, one prior exchange and any
+            attached academic profile with Vercel AI Gateway and its model provider.
+            Draft editing separately asks to share a passage and prompt.
+            Remove identifying information first. Providers may retain data.
+            You can keep using the catalogue and local draft tools without enabling AI.
           </p>
           <p>
             Use JSON exports to back up or move your workspace. Exports contain

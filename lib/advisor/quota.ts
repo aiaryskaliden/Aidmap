@@ -26,6 +26,9 @@ export function allowedOrigin(request: Request) {
 }
 
 export function demoMode(request: Request) {
+  if (cloudToken(request)) return "cloud";
+  if (process.env.ADVISOR_AI_MODE === "device" &&
+      process.env.VERCEL !== "1" && loopback(request)) return "device";
   if (process.env.ADVISOR_AI_MODE !== "demo" || !process.env.GROQ_API_KEY)
     return "catalogue";
   if (
@@ -41,6 +44,25 @@ export function demoMode(request: Request) {
   )
     return "local";
   return "catalogue";
+}
+
+// OIDC credentials are short-lived and belong to one Vercel request.
+export function cloudToken(request: Request) {
+  if (process.env.ADVISOR_AI_MODE !== "cloud" || process.env.VERCEL !== "1")
+    return undefined;
+  return request.headers.get("x-vercel-oidc-token") || process.env.VERCEL_OIDC_TOKEN || undefined;
+}
+
+// Per-instance burst guard. The shared spending limit belongs to the Gateway.
+export function reserveCloud(request: Request) {
+  const now = Date.now();
+  const key = "cloud:" + identity(request);
+  const user = remaining(key, 5, 1, minute, now);
+  const server = remaining("cloud:all", 35, 1, minute, now);
+  if (!user || !server) return false;
+  counters.set(key, user);
+  counters.set("cloud:all", server);
+  return true;
 }
 
 export function authorized(request: Request, consent?: boolean) {

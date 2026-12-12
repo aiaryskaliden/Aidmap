@@ -2,7 +2,11 @@
 
 AidMap helps international undergraduate applicants find universities, research funding, and prepare applications. It connects published admissions and aid sources with a browser-local workspace for shortlists, comparisons, essays, tasks, and deadlines.
 
-**150 universities · 27 countries and territories · 110 funding options · 1,325 source-linked evidence records**
+**150 admissions profiles · 27 countries and territories · 110 funding options · 1,325 source-linked evidence records**
+
+The [US degree directory](docs/IPEDS.md) adds 850 institutions with reported bachelor’s completions. Explore links to both collections. The directory has its own filters and bookmarks.
+
+For local AI chat and draft revision on Windows, see [Run Maple with Qwen](docs/AI_ADVISOR.md#run-maple-with-qwen).
 
 ## Live Demo
 
@@ -17,7 +21,7 @@ AidMap helps international undergraduate applicants find universities, research 
 | [Application Studio](https://aidmap-aiaryskaliden.vercel.app/studio)      | Build an applicant profile, prepare essays and activities, record honors, and track preparation for UCAS, the University of California, Common App, and MIT. Import résumé or essay text from PDF, DOCX, TXT, or Markdown in the browser. |
 | [University Explorer](https://aidmap-aiaryskaliden.vercel.app/explore)    | Search by university and filter by destination, subject, funding, testing, intake, and published acceptance rate. Open a profile for the scope, cycle, and sources behind its admissions and cost figures.                                |
 | [Scholarship Explorer](https://aidmap-aiaryskaliden.vercel.app/funding)   | Search and save institutional aid policies, competitive scholarships, government awards, and fee reductions. Review eligibility, coverage, and separate aid deadlines where documented.                                                   |
-| [Ask Maple AI Advisor](https://aidmap-aiaryskaliden.vercel.app/advisor)   | Ask about programmes, costs, funding, or next steps in English, Russian, or Kazakh. The public advisor answers from the AidMap catalogue and links to official sources.                                                                   |
+| [Ask Maple AI Advisor](https://aidmap-aiaryskaliden.vercel.app/advisor)   | Ask about programmes, costs, funding, or next steps in English, Russian, or Kazakh. Use catalogue evidence or opt in to Qwen3 Next 80B on cloud-enabled deployments.                                                                   |
 | [University Fit](https://aidmap-aiaryskaliden.vercel.app/studio?view=fit) | Check an applicant profile against published programme, test, budget, and application evidence. Results explain which criteria match and which details need review.                                                                       |
 | [Compare](https://aidmap-aiaryskaliden.vercel.app/compare)                | Compare up to four universities side by side across costs, funding, eligibility, and application requirements. Select differences-only to focus on where they diverge.                                                                    |
 | [Deadline Planner](https://aidmap-aiaryskaliden.vercel.app/planner)       | Track tasks, notes, dates, and statuses. Use the timeline, status board, requirements matrix, or calendar, and export selected dates as an iCalendar file.                                                                                |
@@ -61,7 +65,7 @@ To run the production build locally, stop the development server and run `pnpm b
 | [`data/`](data), [`types/`](types), and [`lib/validation/`](lib/validation)                     | Checked-in research, typed domain records, and schema, cycle, and source-reference validation.                                                         |
 | [`lib/funding/`](lib/funding), [`lib/matching/`](lib/matching), and [`lib/studio/`](lib/studio) | Cost calculations, explainable fit checks, application checklists, and draft reviews.                                                                  |
 | [`lib/storage/`](lib/storage)                                                                   | Versioned browser storage for the applicant workspace, with JSON backup and restore plus CSV shortlist export.                                         |
-| [`app/api/advisor/`](app/api/advisor) and [`lib/advisor/`](lib/advisor)                         | Public catalogue-backed responses. An optional Groq coaching mode requires separate configuration and explicit consent for authorized synthetic demos. |
+| [`app/api/advisor/`](app/api/advisor) and [`lib/advisor/`](lib/advisor)                         | Catalogue answers, optional cloud or local Qwen coaching, and a separate protected Groq demo. |
 
 The optional Pro workspace adds a university-specific checklist, funding and deadline views, and essay drafts. The repository includes Stripe checkout and customer portal integration for configured deployments, plus a no-charge local preview. See [.env.example](.env.example).
 

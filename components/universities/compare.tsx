@@ -1,4 +1,5 @@
 "use client";
+import { UniversityMark } from "./university-mark";
 import { useState } from "react";
 import Link from "next/link";
 import { Plus, X, ArrowUpRight } from "lucide-react";
@@ -286,12 +287,7 @@ export default function Compare() {
                       >
                         <X size={15} />
                       </button>
-                      <span
-                        className="university-monogram"
-                        style={{ color: u.color, background: `${u.color}10` }}
-                      >
-                        {u.initials}
-                      </span>
+                      <UniversityMark university={u} />
                       <Link href={`/universities/${u.id}`}>
                         {u.name}
                         <ArrowUpRight size={14} />

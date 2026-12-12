@@ -1,4 +1,5 @@
 "use client";
+import { UniversityMark } from "@/components/universities/university-mark";
 
 import Link from "next/link";
 import {
@@ -125,9 +126,7 @@ export function UniversityReadiness({
       {school && assessment ? (
         <>
           <section className={style.fitSummary}>
-            <div className={style.featureIcon} data-tint="mint">
-              <School size={23} />
-            </div>
+            <UniversityMark university={school} />
             <div>
               <h2>{school.name}</h2>
               <p>
@@ -339,7 +338,7 @@ export function UniversityReadiness({
                   href={"/studio?view=fit&school=" + item.id}
                   prefetch={false}
                 >
-                  <strong>{item.name}</strong>
+                  <strong><UniversityMark university={item} compact />{item.name}</strong>
                   <small>
                     {new Intl.DateTimeFormat(language, {
                       dateStyle: "medium",

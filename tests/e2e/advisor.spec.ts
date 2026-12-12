@@ -1,5 +1,33 @@
 import { test, expect } from "@playwright/test";
 
+test("Maple saves a university and sends its plan to the workspace once", async ({
+  page,
+}) => {
+  await page.goto("/advisor");
+  await page
+    .getByRole("textbox", { name: "Ask a question" })
+    .fill("Compare MIT and Princeton");
+  await page.getByRole("button", { name: "Send question" }).click();
+  await page.getByRole("button", { name: "Save Princeton University" }).click();
+  await page.getByRole("button", { name: "Add to Compare" }).click();
+  await page.getByText("Next steps", { exact: true }).click();
+  await page
+    .getByRole("button", { name: /Princeton University · Add to planner/ })
+    .click();
+  await page
+    .getByRole("link", { name: /Princeton University · Open planner/ })
+    .click();
+  await expect(page.locator(".planner-card-head img").first()).toHaveAttribute(
+    "src",
+    /princeton.webp/,
+  );
+  await expect(
+    page.getByText(/Confirm that your intended degree/).first(),
+  ).toBeVisible();
+  await page.goto("/compare");
+  await expect(page.locator("th img[src*='university-marks']")).toHaveCount(2);
+});
+
 test("a school name resolves a pending test question and the next turn can change language", async ({
   page,
 }) => {

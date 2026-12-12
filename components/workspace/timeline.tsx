@@ -1,4 +1,5 @@
 "use client";
+import { UniversityMark } from "@/components/universities/university-mark";
 import { useState } from "react";
 import { useApp } from "@/components/providers";
 import { findDossier } from "@/data/core-admissions";
@@ -130,6 +131,7 @@ export function DeadlineTimeline() {
                   }
                 />
                 <strong>
+                  <UniversityMark university={{ id: e.universityId }} compact />
                   {findUniversity(e.universityId)?.shortName} · {e.label}
                 </strong>
               </label>

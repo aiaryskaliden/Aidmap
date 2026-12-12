@@ -1486,3 +1486,41 @@
     animation: none;
   }
 }
+.tutorLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  margin-top: 7px;
+  color: var(--accent);
+  font-size: 0.84rem;
+  font-weight: 650;
+}
+.tutorLink:hover {
+  text-decoration: underline;
+}
+.revision {
+  display: grid;
+  gap: 8px;
+  padding: 12px 0;
+  font-size: 0.86rem;
+  overflow-wrap: anywhere;
+}
+.revision small { color: var(--st-muted); }
+.revision p { margin: 6px 0; line-height: 1.6; }
+.revision del { color: var(--st-muted); }
+.revision ins { background: var(--st-mint); text-decoration: none; }
+.cloudConsent {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  font-size: 12px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.cloudConsent input[type="checkbox"] {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin-top: 1px;
+}

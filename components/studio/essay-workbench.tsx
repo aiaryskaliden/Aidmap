@@ -21,6 +21,7 @@ import { essayRubric } from "@/lib/studio/copy";
 import { reviewEssay, textWords, tr } from "@/lib/studio/reviews";
 import type { EssayExercise } from "@/lib/studio/practice";
 import { DocumentPicker } from "./document-picker";
+import { MapleRevision } from "./maple-revision";
 import type { SchoolOption, StudioProps } from "./types";
 import styles from "./studio.module.css";
 
@@ -326,6 +327,8 @@ export function EssayWorkbench({
               />
             </label>
           </div>
+          <MapleRevision language={language} field="essay" text={draft.text}
+            prompt={draft.prompt} maxLength={maxDocumentText} onApply={(text) => patch({text})} />
           <DocumentPicker
             compact
             language={language}

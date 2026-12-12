@@ -6,8 +6,10 @@ import {
   ArrowLeft,
   ArrowUpRight,
   BookOpen,
+  ChevronDown,
   ChevronRight,
   ListFilter,
+  MessageCircle,
   School,
 } from "lucide-react";
 import { useApp } from "@/components/providers";
@@ -19,7 +21,10 @@ import {
   type ApplicationRoute,
 } from "@/lib/studio/application-routes";
 import { tr, type Copy } from "@/lib/studio/reviews";
+import { applicationGuide } from "@/lib/studio/application-guides";
+import { tutorHref, tutorQuestions } from "@/lib/advisor/tutor-context";
 import { blankProfile } from "@/types/domain";
+import { studioHref, viewTitles } from "./types";
 import css from "./application-route-checklist.module.css";
 
 export function ApplicationRouteChecklist({
@@ -93,17 +98,18 @@ export function ApplicationRouteChecklist({
             <p>
               {ready ? `${progress.done}/${progress.total} · ` : ""}
               {t(
-                "Tick each step as you prepare it.",
-                "Отмечайте готовые шаги.",
-                "Дайын қадамдарды белгілеңіз.",
+                "Open the instructions, then mark the step when it’s ready.",
+                "Откройте инструкцию и отметьте шаг, когда он готов.",
+                "Нұсқауды ашып, дайын қадамды белгілеңіз.",
               )}
             </p>
           </header>
           <ul>
-            {route.steps.map((step) => {
+            {route.steps.map((step, index) => {
               const done = routeStepDone(route, state, step.id);
+              const guide = applicationGuide(route.id, step.id, language);
               return (
-                <li key={step.id}>
+                <li key={step.id} id={step.id}>
                   <label className={css.step} data-done={done}>
                     <input
                       type="checkbox"
@@ -118,6 +124,63 @@ export function ApplicationRouteChecklist({
                     />
                     <span>{tr(language, step.label)}</span>
                   </label>
+                  {guide && (
+                    <details className={css.instructions} open={index === 0}>
+                      <summary>
+                        <ChevronDown size={14} aria-hidden />
+                        {t(
+                          "How to fill this in",
+                          "Как заполнить",
+                          "Қалай толтыру керек",
+                        )}
+                      </summary>
+                      <div className={css.instructionBody}>
+                        <p>{guide.how}</p>
+                        <p className={css.example}>
+                          <strong>{t("Example", "Пример", "Мысал")}</strong>
+                          {guide.example}
+                        </p>
+                        <div className={css.stepLinks}>
+                          <Link
+                            href={tutorHref(
+                              {
+                                kind: "application",
+                                route: route.id,
+                                step: step.id,
+                              },
+                              tr(language, tutorQuestions[0]),
+                            )}
+                            className={css.ask}
+                          >
+                            <MessageCircle size={15} aria-hidden />
+                            {t(
+                              "Ask Maple about this step",
+                              "Спросить Мэйпл об этом шаге",
+                              "Бұл қадам туралы Мейплден сұрау",
+                            )}
+                          </Link>
+                          {guide.tool && (
+                            <Link href={studioHref(guide.tool)}>
+                              {tr(language, viewTitles[guide.tool])}
+                              <ChevronRight size={14} aria-hidden />
+                            </Link>
+                          )}
+                          <a
+                            href={guide.source}
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            {t(
+                              "Official instructions",
+                              "Официальная инструкция",
+                              "Ресми нұсқаулық",
+                            )}
+                            <ArrowUpRight size={14} aria-hidden />
+                          </a>
+                        </div>
+                      </div>
+                    </details>
+                  )}
                 </li>
               );
             })}

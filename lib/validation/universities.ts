@@ -1,12 +1,12 @@
 import { universitySchema } from "@/types/domain";
 
-function normalizedName(name: string) {
+export function normalizedName(name: string) {
   return name.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
     .trim().replace(/^the\s+/, "")
     .replace(/&/g, "and").replace(/[^\p{L}\p{N}]/gu, "");
 }
 
-function institutionDomain(website: string) {
+export function institutionDomain(website: string) {
   const host = new URL(website).hostname.toLowerCase().replace(/\.$/, "");
   const labels = host.split(".");
   // Institutional suffixes such as ac.uk and edu.sg have two labels.

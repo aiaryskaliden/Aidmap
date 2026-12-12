@@ -6,17 +6,20 @@ import styles from "./university-mark.module.css";
 export function UniversityMark({
   university,
   large = false,
+  compact = false,
 }: {
-  university: Pick<University, "id" | "initials" | "color">;
+  university: Pick<University, "id"> & Partial<Pick<University, "initials" | "color">>;
   large?: boolean;
+  compact?: boolean;
 }) {
   const official = Object.hasOwn(marks, university.id);
-  const size = large ? 58 : 40;
-  const initialsLength = university.initials.length;
+  const size = compact ? 22 : large ? 58 : 40;
+  const initials = university.initials ?? university.id.slice(0, 2).toUpperCase();
+  const initialsLength = initials.length;
   if (official) {
     return (
       <span
-        className={`university-mark ${styles.tile}${large ? " university-mark-large" : ""}`}
+        className={`university-mark ${styles.tile}${large ? " university-mark-large" : ""}${compact ? " " + styles.compact : ""}`}
         aria-hidden="true"
       >
         <Image
@@ -34,7 +37,7 @@ export function UniversityMark({
       aria-hidden="true"
       className={`university-mark university-mark-type ${styles.monogram}${large ? " university-mark-large" : ""}`}
       style={{
-        backgroundColor: `color-mix(in srgb, ${university.color} 44%, #172821)`,
+        backgroundColor: `color-mix(in srgb, ${university.color ?? "#294339"} 44%, #172821)`,
         fontSize:
           initialsLength > 3
             ? Math.min(
@@ -44,7 +47,7 @@ export function UniversityMark({
             : undefined,
       }}
     >
-      {university.initials}
+      {initials}
     </span>
   );
 }

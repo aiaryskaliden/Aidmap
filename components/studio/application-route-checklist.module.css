@@ -151,6 +151,7 @@
 }
 .checklist li {
   border-top: 1px solid var(--border);
+  scroll-margin-top: 1rem;
 }
 .step {
   display: flex;
@@ -163,9 +164,6 @@
 }
 .step:hover {
   background: var(--surface-alt);
-}
-.checklist li:last-child .step {
-  border-radius: 0 0 12px 12px;
 }
 .step[data-done="true"] {
   color: var(--muted);
@@ -184,6 +182,74 @@
 .step input:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
+}
+.instructions {
+  margin: 0 21px 12px 52px;
+}
+.instructions summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 26px;
+  width: fit-content;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 650;
+  cursor: pointer;
+  list-style: none;
+}
+.instructions summary::-webkit-details-marker {
+  display: none;
+}
+.instructions:not([open]) summary svg {
+  transform: rotate(-90deg);
+}
+.checklist li:target .instructions summary {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+.instructionBody {
+  display: grid;
+  gap: 12px;
+  margin: 6px 0 16px;
+}
+.instructionBody p {
+  font-size: 0.88rem;
+  color: var(--text);
+}
+.instructionBody .example {
+  padding: 10px 13px;
+  border-radius: 8px;
+  background: var(--surface-alt);
+}
+.example strong {
+  display: block;
+  margin-bottom: 3px;
+}
+.stepLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.stepLinks a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.stepLinks a:hover {
+  text-decoration: underline;
+}
+.stepLinks .ask {
+  padding: 4px 9px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--accent);
 }
 .resources h2 {
   margin-bottom: 11px;

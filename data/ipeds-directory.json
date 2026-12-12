@@ -1,0 +1,8502 @@
+[
+  {
+    "id": 222178,
+    "name": "Abilene Christian University",
+    "website": "https://www.acu.edu/",
+    "city": "Abilene",
+    "state": "TX",
+    "computing": 21,
+    "engineering": 24,
+    "data": 0
+  },
+  {
+    "id": 188429,
+    "name": "Adelphi University",
+    "website": "https://www.adelphi.edu/",
+    "city": "Garden City",
+    "state": "NY",
+    "computing": 44,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 100654,
+    "name": "Alabama A & M University",
+    "website": "https://www.aamu.edu/",
+    "city": "Normal",
+    "state": "AL",
+    "computing": 25,
+    "engineering": 64,
+    "data": 0
+  },
+  {
+    "id": 100724,
+    "name": "Alabama State University",
+    "website": "https://www.alasu.edu/",
+    "city": "Montgomery",
+    "state": "AL",
+    "computing": 19,
+    "engineering": 6,
+    "data": 0
+  },
+  {
+    "id": 138716,
+    "name": "Albany State University",
+    "website": "https://www.asurams.edu/",
+    "city": "Albany",
+    "state": "GA",
+    "computing": 17,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 188641,
+    "name": "Alfred University",
+    "website": "https://www.alfred.edu/",
+    "city": "Alfred",
+    "state": "NY",
+    "computing": 0,
+    "engineering": 55,
+    "data": 2
+  },
+  {
+    "id": 210669,
+    "name": "Allegheny College",
+    "website": "https://allegheny.edu/",
+    "city": "Meadville",
+    "state": "PA",
+    "computing": 27,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 131159,
+    "name": "American University",
+    "website": "https://www.american.edu/",
+    "city": "Washington",
+    "state": "DC",
+    "computing": 19,
+    "engineering": 0,
+    "data": 4
+  },
+  {
+    "id": 150066,
+    "name": "Anderson University",
+    "website": "https://anderson.edu/",
+    "city": "Anderson",
+    "state": "IN",
+    "computing": 9,
+    "engineering": 10,
+    "data": 0
+  },
+  {
+    "id": 168740,
+    "name": "Andrews University",
+    "website": "https://www.andrews.edu/",
+    "city": "Berrien Springs",
+    "state": "MI",
+    "computing": 13,
+    "engineering": 18,
+    "data": 3
+  },
+  {
+    "id": 222831,
+    "name": "Angelo State University",
+    "website": "https://www.angelo.edu/",
+    "city": "San Angelo",
+    "state": "TX",
+    "computing": 51,
+    "engineering": 28,
+    "data": 0
+  },
+  {
+    "id": 197869,
+    "name": "Appalachian State University",
+    "website": "https://www.appstate.edu/",
+    "city": "Boone",
+    "state": "NC",
+    "computing": 87,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 211088,
+    "name": "Arcadia University",
+    "website": "https://www.arcadia.edu/",
+    "city": "Glenside",
+    "state": "PA",
+    "computing": 21,
+    "engineering": 0,
+    "data": 2
+  },
+  {
+    "id": 104151,
+    "name": "Arizona State University Campus Immersion",
+    "website": "https://www.asu.edu/",
+    "city": "Tempe",
+    "state": "AZ",
+    "computing": 1007,
+    "engineering": 1340,
+    "data": 47
+  },
+  {
+    "id": 106458,
+    "name": "Arkansas State University",
+    "website": "https://www.astate.edu/",
+    "city": "Jonesboro",
+    "state": "AR",
+    "computing": 17,
+    "engineering": 51,
+    "data": 0
+  },
+  {
+    "id": 106467,
+    "name": "Arkansas Tech University",
+    "website": "https://www.atu.edu/",
+    "city": "Russellville",
+    "state": "AR",
+    "computing": 51,
+    "engineering": 79,
+    "data": 0
+  },
+  {
+    "id": 109651,
+    "name": "Art Center College of Design",
+    "website": "https://www.artcenter.edu/",
+    "city": "Pasadena",
+    "state": "CA",
+    "computing": 22,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 164562,
+    "name": "Assumption University",
+    "website": "https://www.assumption.edu/",
+    "city": "Worcester",
+    "state": "MA",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 100812,
+    "name": "Athens State University",
+    "website": "https://www.athens.edu/",
+    "city": "Athens",
+    "state": "AL",
+    "computing": 20,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 241216,
+    "name": "Atlantic University",
+    "website": "https://www.atlanticu.edu/",
+    "city": "Guaynabo",
+    "state": "PR",
+    "computing": 215,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 100858,
+    "name": "Auburn University",
+    "website": "https://www.auburn.edu/",
+    "city": "Auburn",
+    "state": "AL",
+    "computing": 188,
+    "engineering": 945,
+    "data": 0
+  },
+  {
+    "id": 100830,
+    "name": "Auburn University at Montgomery",
+    "website": "https://www.aum.edu/",
+    "city": "Montgomery",
+    "state": "AL",
+    "computing": 49,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 173045,
+    "name": "Augsburg University",
+    "website": "https://www.augsburg.edu/",
+    "city": "Minneapolis",
+    "state": "MN",
+    "computing": 22,
+    "engineering": 0,
+    "data": 3
+  },
+  {
+    "id": 482149,
+    "name": "Augusta University",
+    "website": "https://www.augusta.edu/",
+    "city": "Augusta",
+    "state": "GA",
+    "computing": 99,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 143084,
+    "name": "Augustana College",
+    "website": "https://www.augustana.edu/",
+    "city": "Rock Island",
+    "state": "IL",
+    "computing": 14,
+    "engineering": 10,
+    "data": 6
+  },
+  {
+    "id": 143118,
+    "name": "Aurora University",
+    "website": "https://aurora.edu/",
+    "city": "Aurora",
+    "state": "IL",
+    "computing": 34,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 222983,
+    "name": "Austin College",
+    "website": "https://www.austincollege.edu/",
+    "city": "Sherman",
+    "state": "TX",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 222992,
+    "name": "Austin Community College District",
+    "website": "https://www.austincc.edu/",
+    "city": "Austin",
+    "state": "TX",
+    "computing": 30,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 219602,
+    "name": "Austin Peay State University",
+    "website": "https://www.apsu.edu/",
+    "city": "Clarksville",
+    "state": "TN",
+    "computing": 59,
+    "engineering": 3,
+    "data": 0
+  },
+  {
+    "id": 168847,
+    "name": "Baker College",
+    "website": "https://www.baker.edu/",
+    "city": "Owosso",
+    "state": "MI",
+    "computing": 71,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 201195,
+    "name": "Baldwin Wallace University",
+    "website": "https://www.bw.edu/",
+    "city": "Berea",
+    "state": "OH",
+    "computing": 27,
+    "engineering": 13,
+    "data": 0
+  },
+  {
+    "id": 150136,
+    "name": "Ball State University",
+    "website": "https://www.bsu.edu/",
+    "city": "Muncie",
+    "state": "IN",
+    "computing": 63,
+    "engineering": 0,
+    "data": 5
+  },
+  {
+    "id": 189097,
+    "name": "Barnard College",
+    "website": "https://www.barnard.edu/",
+    "city": "New York",
+    "state": "NY",
+    "computing": 61,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 132471,
+    "name": "Barry University",
+    "website": "https://www.barry.edu/",
+    "city": "Miami",
+    "state": "FL",
+    "computing": 28,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 223232,
+    "name": "Baylor University",
+    "website": "https://www.baylor.edu/",
+    "city": "Waco",
+    "state": "TX",
+    "computing": 26,
+    "engineering": 110,
+    "data": 16
+  },
+  {
+    "id": 384254,
+    "name": "Beacon College",
+    "website": "https://www.beaconcollege.edu/",
+    "city": "Leesburg",
+    "state": "FL",
+    "computing": 26,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 175421,
+    "name": "Belhaven University",
+    "website": "https://www.belhaven.edu/",
+    "city": "Jackson",
+    "state": "MS",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 156286,
+    "name": "Bellarmine University",
+    "website": "https://www.bellarmine.edu/",
+    "city": "Louisville",
+    "state": "KY",
+    "computing": 4,
+    "engineering": 14,
+    "data": 4
+  },
+  {
+    "id": 234669,
+    "name": "Bellevue College",
+    "website": "https://bellevuecollege.edu/",
+    "city": "Bellevue",
+    "state": "WA",
+    "computing": 117,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 180814,
+    "name": "Bellevue University",
+    "website": "https://www.bellevue.edu/",
+    "city": "Bellevue",
+    "state": "NE",
+    "computing": 415,
+    "engineering": 0,
+    "data": 19
+  },
+  {
+    "id": 219709,
+    "name": "Belmont University",
+    "website": "https://www.belmont.edu/",
+    "city": "Nashville",
+    "state": "TN",
+    "computing": 22,
+    "engineering": 4,
+    "data": 0
+  },
+  {
+    "id": 238333,
+    "name": "Beloit College",
+    "website": "https://www.beloit.edu/",
+    "city": "Beloit",
+    "state": "WI",
+    "computing": 7,
+    "engineering": 3,
+    "data": 4
+  },
+  {
+    "id": 217721,
+    "name": "Benedict College",
+    "website": "https://www.benedict.edu/",
+    "city": "Columbia",
+    "state": "SC",
+    "computing": 10,
+    "engineering": 12,
+    "data": 0
+  },
+  {
+    "id": 154712,
+    "name": "Benedictine College",
+    "website": "https://www.benedictine.edu/",
+    "city": "Atchison",
+    "state": "KS",
+    "computing": 10,
+    "engineering": 35,
+    "data": 0
+  },
+  {
+    "id": 145619,
+    "name": "Benedictine University",
+    "website": "https://ben.edu/",
+    "city": "Lisle",
+    "state": "IL",
+    "computing": 10,
+    "engineering": 7,
+    "data": 0
+  },
+  {
+    "id": 164739,
+    "name": "Bentley University",
+    "website": "https://www.bentley.edu/",
+    "city": "Waltham",
+    "state": "MA",
+    "computing": 47,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 164748,
+    "name": "Berklee College of Music",
+    "website": "https://www.berklee.edu/",
+    "city": "Boston",
+    "state": "MA",
+    "computing": 365,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 173160,
+    "name": "Bethel University",
+    "website": "https://www.bethel.edu/",
+    "city": "Saint Paul",
+    "state": "MN",
+    "computing": 7,
+    "engineering": 18,
+    "data": 3
+  },
+  {
+    "id": 196079,
+    "name": "Binghamton University",
+    "website": "https://www.binghamton.edu/",
+    "city": "Vestal",
+    "state": "NY",
+    "computing": 164,
+    "engineering": 328,
+    "data": 0
+  },
+  {
+    "id": 110097,
+    "name": "Biola University",
+    "website": "https://www.biola.edu/",
+    "city": "La Mirada",
+    "state": "CA",
+    "computing": 12,
+    "engineering": 17,
+    "data": 0
+  },
+  {
+    "id": 217749,
+    "name": "Bob Jones University",
+    "website": "https://www.bju.edu/",
+    "city": "Greenville",
+    "state": "SC",
+    "computing": 22,
+    "engineering": 24,
+    "data": 0
+  },
+  {
+    "id": 142115,
+    "name": "Boise State University",
+    "website": "https://www.boisestate.edu/",
+    "city": "Boise",
+    "state": "ID",
+    "computing": 132,
+    "engineering": 202,
+    "data": 12
+  },
+  {
+    "id": 164924,
+    "name": "Boston College",
+    "website": "https://www.bc.edu/",
+    "city": "Chestnut Hill",
+    "state": "MA",
+    "computing": 147,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 164988,
+    "name": "Boston University",
+    "website": "https://www.bu.edu/",
+    "city": "Boston",
+    "state": "MA",
+    "computing": 361,
+    "engineering": 354,
+    "data": 0
+  },
+  {
+    "id": 162007,
+    "name": "Bowie State University",
+    "website": "https://www.bowiestate.edu/",
+    "city": "Bowie",
+    "state": "MD",
+    "computing": 96,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 201441,
+    "name": "Bowling Green State University-Main Campus",
+    "website": "https://www.bgsu.edu/",
+    "city": "Bowling Green",
+    "state": "OH",
+    "computing": 42,
+    "engineering": 93,
+    "data": 0
+  },
+  {
+    "id": 143358,
+    "name": "Bradley University",
+    "website": "https://www.bradley.edu/",
+    "city": "Peoria",
+    "state": "IL",
+    "computing": 108,
+    "engineering": 158,
+    "data": 2
+  },
+  {
+    "id": 165015,
+    "name": "Brandeis University",
+    "website": "https://www.brandeis.edu/",
+    "city": "Waltham",
+    "state": "MA",
+    "computing": 51,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 165024,
+    "name": "Bridgewater State University",
+    "website": "https://www.bridgew.edu/",
+    "city": "Bridgewater",
+    "state": "MA",
+    "computing": 44,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 230038,
+    "name": "Brigham Young University",
+    "website": "https://byu.edu/",
+    "city": "Provo",
+    "state": "UT",
+    "computing": 499,
+    "engineering": 541,
+    "data": 0
+  },
+  {
+    "id": 230047,
+    "name": "Brigham Young University-Hawaii",
+    "website": "https://www.byuh.edu/",
+    "city": "Laie",
+    "state": "HI",
+    "computing": 43,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 142522,
+    "name": "Brigham Young University-Idaho",
+    "website": "https://www.byui.edu/",
+    "city": "Rexburg",
+    "state": "ID",
+    "computing": 612,
+    "engineering": 195,
+    "data": 180
+  },
+  {
+    "id": 132709,
+    "name": "Broward College",
+    "website": "https://www.broward.edu/",
+    "city": "Fort Lauderdale",
+    "state": "FL",
+    "computing": 125,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 211291,
+    "name": "Bucknell University",
+    "website": "https://www.bucknell.edu/",
+    "city": "Lewisburg",
+    "state": "PA",
+    "computing": 24,
+    "engineering": 160,
+    "data": 25
+  },
+  {
+    "id": 150163,
+    "name": "Butler University",
+    "website": "https://www.butler.edu/",
+    "city": "Indianapolis",
+    "state": "IN",
+    "computing": 16,
+    "engineering": 1,
+    "data": 2
+  },
+  {
+    "id": 190549,
+    "name": "CUNY Brooklyn College",
+    "website": "https://www.brooklyn.edu/",
+    "city": "Brooklyn",
+    "state": "NY",
+    "computing": 163,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 190567,
+    "name": "CUNY City College",
+    "website": "https://www.ccny.cuny.edu/",
+    "city": "New York",
+    "state": "NY",
+    "computing": 84,
+    "engineering": 288,
+    "data": 0
+  },
+  {
+    "id": 190637,
+    "name": "CUNY Lehman College",
+    "website": "https://www.lehman.edu/",
+    "city": "Bronx",
+    "state": "NY",
+    "computing": 159,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 110361,
+    "name": "California Baptist University",
+    "website": "https://www.calbaptist.edu/",
+    "city": "Riverside",
+    "state": "CA",
+    "computing": 28,
+    "engineering": 132,
+    "data": 7
+  },
+  {
+    "id": 110370,
+    "name": "California College of the Arts",
+    "website": "https://www.cca.edu/",
+    "city": "San Francisco",
+    "state": "CA",
+    "computing": 38,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 110404,
+    "name": "California Institute of Technology",
+    "website": "https://www.caltech.edu/",
+    "city": "Pasadena",
+    "state": "CA",
+    "computing": 96,
+    "engineering": 73,
+    "data": 0
+  },
+  {
+    "id": 110413,
+    "name": "California Lutheran University",
+    "website": "https://www.callutheran.edu/",
+    "city": "Thousand Oaks",
+    "state": "CA",
+    "computing": 34,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 110422,
+    "name": "California Polytechnic State University-San Luis Obispo",
+    "website": "https://calpoly.edu/",
+    "city": "San Luis Obispo",
+    "state": "CA",
+    "computing": 219,
+    "engineering": 1060,
+    "data": 0
+  },
+  {
+    "id": 115755,
+    "name": "California State Polytechnic University-Humboldt",
+    "website": "https://www.humboldt.edu/",
+    "city": "Arcata",
+    "state": "CA",
+    "computing": 39,
+    "engineering": 20,
+    "data": 1
+  },
+  {
+    "id": 110529,
+    "name": "California State Polytechnic University-Pomona",
+    "website": "https://www.cpp.edu/",
+    "city": "Pomona",
+    "state": "CA",
+    "computing": 323,
+    "engineering": 1033,
+    "data": 0
+  },
+  {
+    "id": 111188,
+    "name": "California State University Maritime Academy",
+    "website": "https://www.csum.edu/",
+    "city": "Vallejo",
+    "state": "CA",
+    "computing": 0,
+    "engineering": 43,
+    "data": 0
+  },
+  {
+    "id": 110486,
+    "name": "California State University-Bakersfield",
+    "website": "https://www.csub.edu/",
+    "city": "Bakersfield",
+    "state": "CA",
+    "computing": 53,
+    "engineering": 68,
+    "data": 0
+  },
+  {
+    "id": 441937,
+    "name": "California State University-Channel Islands",
+    "website": "https://www.csuci.edu/",
+    "city": "Camarillo",
+    "state": "CA",
+    "computing": 60,
+    "engineering": 6,
+    "data": 0
+  },
+  {
+    "id": 110538,
+    "name": "California State University-Chico",
+    "website": "https://www.csuchico.edu/",
+    "city": "Chico",
+    "state": "CA",
+    "computing": 129,
+    "engineering": 166,
+    "data": 0
+  },
+  {
+    "id": 110547,
+    "name": "California State University-Dominguez Hills",
+    "website": "https://www.csudh.edu/",
+    "city": "Carson",
+    "state": "CA",
+    "computing": 150,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 110574,
+    "name": "California State University-East Bay",
+    "website": "https://www.csueastbay.edu/",
+    "city": "Hayward",
+    "state": "CA",
+    "computing": 209,
+    "engineering": 40,
+    "data": 0
+  },
+  {
+    "id": 110556,
+    "name": "California State University-Fresno",
+    "website": "https://www.fresnostate.edu/",
+    "city": "Fresno",
+    "state": "CA",
+    "computing": 69,
+    "engineering": 162,
+    "data": 0
+  },
+  {
+    "id": 110565,
+    "name": "California State University-Fullerton",
+    "website": "https://www.fullerton.edu/",
+    "city": "Fullerton",
+    "state": "CA",
+    "computing": 449,
+    "engineering": 310,
+    "data": 0
+  },
+  {
+    "id": 110583,
+    "name": "California State University-Long Beach",
+    "website": "https://www.csulb.edu/",
+    "city": "Long Beach",
+    "state": "CA",
+    "computing": 335,
+    "engineering": 770,
+    "data": 0
+  },
+  {
+    "id": 110592,
+    "name": "California State University-Los Angeles",
+    "website": "https://www.calstatela.edu/",
+    "city": "Los Angeles",
+    "state": "CA",
+    "computing": 285,
+    "engineering": 236,
+    "data": 0
+  },
+  {
+    "id": 409698,
+    "name": "California State University-Monterey Bay",
+    "website": "https://csumb.edu/",
+    "city": "Seaside",
+    "state": "CA",
+    "computing": 199,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 110608,
+    "name": "California State University-Northridge",
+    "website": "https://www.csun.edu/",
+    "city": "Northridge",
+    "state": "CA",
+    "computing": 347,
+    "engineering": 379,
+    "data": 0
+  },
+  {
+    "id": 110617,
+    "name": "California State University-Sacramento",
+    "website": "https://www.csus.edu/",
+    "city": "Sacramento",
+    "state": "CA",
+    "computing": 350,
+    "engineering": 433,
+    "data": 0
+  },
+  {
+    "id": 110510,
+    "name": "California State University-San Bernardino",
+    "website": "https://www.csusb.edu/",
+    "city": "San Bernardino",
+    "state": "CA",
+    "computing": 306,
+    "engineering": 40,
+    "data": 0
+  },
+  {
+    "id": 366711,
+    "name": "California State University-San Marcos",
+    "website": "https://www.csusm.edu/",
+    "city": "San Marcos",
+    "state": "CA",
+    "computing": 193,
+    "engineering": 59,
+    "data": 0
+  },
+  {
+    "id": 110495,
+    "name": "California State University-Stanislaus",
+    "website": "https://www.csustan.edu/",
+    "city": "Turlock",
+    "state": "CA",
+    "computing": 70,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 169080,
+    "name": "Calvin University",
+    "website": "https://www.calvin.edu/",
+    "city": "Grand Rapids",
+    "state": "MI",
+    "computing": 28,
+    "engineering": 62,
+    "data": 5
+  },
+  {
+    "id": 206914,
+    "name": "Cameron University",
+    "website": "https://www.cameron.edu/",
+    "city": "Lawton",
+    "state": "OK",
+    "computing": 34,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 198136,
+    "name": "Campbell University",
+    "website": "https://www.campbell.edu/",
+    "city": "Buies Creek",
+    "state": "NC",
+    "computing": 47,
+    "engineering": 30,
+    "data": 0
+  },
+  {
+    "id": 162061,
+    "name": "Capitol Technology University",
+    "website": "https://www.captechu.edu/",
+    "city": "Laurel",
+    "state": "MD",
+    "computing": 22,
+    "engineering": 21,
+    "data": 0
+  },
+  {
+    "id": 363907,
+    "name": "Caribbean University-Ponce",
+    "website": "https://www.caribbean.edu/",
+    "city": "Ponce",
+    "state": "PR",
+    "computing": 1,
+    "engineering": 26,
+    "data": 0
+  },
+  {
+    "id": 211440,
+    "name": "Carnegie Mellon University",
+    "website": "https://www.cmu.edu/",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "computing": 279,
+    "engineering": 389,
+    "data": 0
+  },
+  {
+    "id": 238458,
+    "name": "Carroll University",
+    "website": "https://www.carrollu.edu/",
+    "city": "Waukesha",
+    "state": "WI",
+    "computing": 14,
+    "engineering": 7,
+    "data": 0
+  },
+  {
+    "id": 238476,
+    "name": "Carthage College",
+    "website": "https://www.carthage.edu/",
+    "city": "Kenosha",
+    "state": "WI",
+    "computing": 15,
+    "engineering": 1,
+    "data": 7
+  },
+  {
+    "id": 201645,
+    "name": "Case Western Reserve University",
+    "website": "https://www.case.edu/",
+    "city": "Cleveland",
+    "state": "OH",
+    "computing": 116,
+    "engineering": 318,
+    "data": 12
+  },
+  {
+    "id": 201654,
+    "name": "Cedarville University",
+    "website": "https://www.cedarville.edu/",
+    "city": "Cedarville",
+    "state": "OH",
+    "computing": 40,
+    "engineering": 90,
+    "data": 0
+  },
+  {
+    "id": 153108,
+    "name": "Central College",
+    "website": "https://www.central.edu/",
+    "city": "Pella",
+    "state": "IA",
+    "computing": 12,
+    "engineering": 8,
+    "data": 0
+  },
+  {
+    "id": 128771,
+    "name": "Central Connecticut State University",
+    "website": "https://www.ccsu.edu/",
+    "city": "New Britain",
+    "state": "CT",
+    "computing": 149,
+    "engineering": 43,
+    "data": 0
+  },
+  {
+    "id": 445267,
+    "name": "Central Methodist University-College of Graduate and Extended Studies",
+    "website": "https://www.centralmethodist.edu/",
+    "city": "Fayette",
+    "state": "MO",
+    "computing": 24,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 169248,
+    "name": "Central Michigan University",
+    "website": "https://www.cmich.edu/",
+    "city": "Mount Pleasant",
+    "state": "MI",
+    "computing": 54,
+    "engineering": 66,
+    "data": 0
+  },
+  {
+    "id": 201690,
+    "name": "Central State University",
+    "website": "https://www.centralstate.edu/",
+    "city": "Wilberforce",
+    "state": "OH",
+    "computing": 4,
+    "engineering": 17,
+    "data": 0
+  },
+  {
+    "id": 234827,
+    "name": "Central Washington University",
+    "website": "https://www.cwu.edu/",
+    "city": "Ellensburg",
+    "state": "WA",
+    "computing": 205,
+    "engineering": 0,
+    "data": 2
+  },
+  {
+    "id": 156408,
+    "name": "Centre College",
+    "website": "https://www.centre.edu/",
+    "city": "Danville",
+    "state": "KY",
+    "computing": 10,
+    "engineering": 0,
+    "data": 6
+  },
+  {
+    "id": 230852,
+    "name": "Champlain College",
+    "website": "https://www.champlain.edu/",
+    "city": "Burlington",
+    "state": "VT",
+    "computing": 200,
+    "engineering": 0,
+    "data": 4
+  },
+  {
+    "id": 111948,
+    "name": "Chapman University",
+    "website": "https://www.chapman.edu/",
+    "city": "Orange",
+    "state": "CA",
+    "computing": 85,
+    "engineering": 17,
+    "data": 0
+  },
+  {
+    "id": 217688,
+    "name": "Charleston Southern University",
+    "website": "https://www.charlestonsouthern.edu/",
+    "city": "Charleston",
+    "state": "SC",
+    "computing": 16,
+    "engineering": 1,
+    "data": 0
+  },
+  {
+    "id": 219833,
+    "name": "Christian Brothers University",
+    "website": "https://www.cbu.edu/",
+    "city": "Memphis",
+    "state": "TN",
+    "computing": 16,
+    "engineering": 38,
+    "data": 0
+  },
+  {
+    "id": 231712,
+    "name": "Christopher Newport University",
+    "website": "https://cnu.edu/",
+    "city": "Newport News",
+    "state": "VA",
+    "computing": 80,
+    "engineering": 28,
+    "data": 0
+  },
+  {
+    "id": 217864,
+    "name": "Citadel Military College of South Carolina",
+    "website": "https://citadel.edu/",
+    "city": "Charleston",
+    "state": "SC",
+    "computing": 23,
+    "engineering": 132,
+    "data": 0
+  },
+  {
+    "id": 234915,
+    "name": "City University of Seattle",
+    "website": "https://www.cityu.edu/",
+    "city": "Seattle",
+    "state": "WA",
+    "computing": 18,
+    "engineering": 0,
+    "data": 3
+  },
+  {
+    "id": 217873,
+    "name": "Claflin University",
+    "website": "https://www.claflin.edu/",
+    "city": "Orangeburg",
+    "state": "SC",
+    "computing": 7,
+    "engineering": 11,
+    "data": 0
+  },
+  {
+    "id": 112260,
+    "name": "Claremont McKenna College",
+    "website": "https://www.cmc.edu/",
+    "city": "Claremont",
+    "state": "CA",
+    "computing": 9,
+    "engineering": 7,
+    "data": 0
+  },
+  {
+    "id": 138947,
+    "name": "Clark Atlanta University",
+    "website": "https://www.cau.edu/",
+    "city": "Atlanta",
+    "state": "GA",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 234933,
+    "name": "Clark College",
+    "website": "https://www.clark.edu/",
+    "city": "Vancouver",
+    "state": "WA",
+    "computing": 40,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 190044,
+    "name": "Clarkson University",
+    "website": "https://www.clarkson.edu/",
+    "city": "Potsdam",
+    "state": "NY",
+    "computing": 31,
+    "engineering": 325,
+    "data": 9
+  },
+  {
+    "id": 139311,
+    "name": "Clayton  State University",
+    "website": "https://www.clayton.edu/",
+    "city": "Morrow",
+    "state": "GA",
+    "computing": 64,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 217882,
+    "name": "Clemson University",
+    "website": "https://www.clemson.edu/",
+    "city": "Clemson",
+    "state": "SC",
+    "computing": 209,
+    "engineering": 909,
+    "data": 0
+  },
+  {
+    "id": 202134,
+    "name": "Cleveland State University",
+    "website": "https://www.csuohio.edu/",
+    "city": "Cleveland",
+    "state": "OH",
+    "computing": 88,
+    "engineering": 186,
+    "data": 1
+  },
+  {
+    "id": 218724,
+    "name": "Coastal Carolina University",
+    "website": "https://www.coastal.edu/",
+    "city": "Conway",
+    "state": "SC",
+    "computing": 40,
+    "engineering": 14,
+    "data": 0
+  },
+  {
+    "id": 169442,
+    "name": "College for Creative Studies",
+    "website": "https://www.ccsdetroit.edu/",
+    "city": "Detroit",
+    "state": "MI",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 217819,
+    "name": "College of Charleston",
+    "website": "https://www.charleston.edu/",
+    "city": "Charleston",
+    "state": "SC",
+    "computing": 79,
+    "engineering": 5,
+    "data": 8
+  },
+  {
+    "id": 167394,
+    "name": "College of Our Lady of the Elms",
+    "website": "https://www.elms.edu/",
+    "city": "Chicopee",
+    "state": "MA",
+    "computing": 27,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 178697,
+    "name": "College of the Ozarks",
+    "website": "https://www.cofo.edu/",
+    "city": "Point Lookout",
+    "state": "MO",
+    "computing": 10,
+    "engineering": 12,
+    "data": 0
+  },
+  {
+    "id": 247834,
+    "name": "Collin County Community College District",
+    "website": "https://www.collin.edu/",
+    "city": "McKinney",
+    "state": "TX",
+    "computing": 123,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 126669,
+    "name": "Colorado Christian University",
+    "website": "https://www.ccu.edu/",
+    "city": "Lakewood",
+    "state": "CO",
+    "computing": 16,
+    "engineering": 7,
+    "data": 0
+  },
+  {
+    "id": 126678,
+    "name": "Colorado College",
+    "website": "https://www.coloradocollege.edu/",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 127556,
+    "name": "Colorado Mesa University",
+    "website": "https://www.coloradomesa.edu/",
+    "city": "Grand Junction",
+    "state": "CO",
+    "computing": 34,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 126775,
+    "name": "Colorado School of Mines",
+    "website": "https://www.mines.edu/",
+    "city": "Golden",
+    "state": "CO",
+    "computing": 272,
+    "engineering": 873,
+    "data": 0
+  },
+  {
+    "id": 476975,
+    "name": "Colorado State University Global",
+    "website": "https://csuglobal.edu/",
+    "city": "Denver",
+    "state": "CO",
+    "computing": 439,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 128106,
+    "name": "Colorado State University Pueblo",
+    "website": "https://www.csupueblo.edu/",
+    "city": "Pueblo",
+    "state": "CO",
+    "computing": 32,
+    "engineering": 16,
+    "data": 0
+  },
+  {
+    "id": 126818,
+    "name": "Colorado State University-Fort Collins",
+    "website": "https://colostate.edu/",
+    "city": "Fort Collins",
+    "state": "CO",
+    "computing": 218,
+    "engineering": 449,
+    "data": 16
+  },
+  {
+    "id": 234979,
+    "name": "Columbia Basin College",
+    "website": "https://www.columbiabasin.edu/",
+    "city": "Pasco",
+    "state": "WA",
+    "computing": 30,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 177065,
+    "name": "Columbia College",
+    "website": "https://www.ccis.edu/",
+    "city": "Columbia",
+    "state": "MO",
+    "computing": 56,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 190150,
+    "name": "Columbia University in the City of New York",
+    "website": "https://www.columbia.edu/",
+    "city": "New York",
+    "state": "NY",
+    "computing": 419,
+    "engineering": 302,
+    "data": 5
+  },
+  {
+    "id": 139366,
+    "name": "Columbus State University",
+    "website": "https://www.columbusstate.edu/",
+    "city": "Columbus",
+    "state": "GA",
+    "computing": 69,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 498562,
+    "name": "Commonwealth University of Pennsylvania",
+    "website": "https://www.commonwealthu.edu/",
+    "city": "Bloomsburg",
+    "state": "PA",
+    "computing": 52,
+    "engineering": 2,
+    "data": 0
+  },
+  {
+    "id": 112075,
+    "name": "Concordia University-Irvine",
+    "website": "https://www.cui.edu/",
+    "city": "Irvine",
+    "state": "CA",
+    "computing": 16,
+    "engineering": 2,
+    "data": 0
+  },
+  {
+    "id": 173328,
+    "name": "Concordia University-Saint Paul",
+    "website": "https://www.csp.edu/",
+    "city": "Saint Paul",
+    "state": "MN",
+    "computing": 32,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 128902,
+    "name": "Connecticut College",
+    "website": "https://www.conncoll.edu/",
+    "city": "New London",
+    "state": "CT",
+    "computing": 29,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 153162,
+    "name": "Cornell College",
+    "website": "https://www.cornellcollege.edu/",
+    "city": "Mount Vernon",
+    "state": "IA",
+    "computing": 10,
+    "engineering": 11,
+    "data": 0
+  },
+  {
+    "id": 190415,
+    "name": "Cornell University",
+    "website": "https://www.cornell.edu/",
+    "city": "Ithaca",
+    "state": "NY",
+    "computing": 693,
+    "engineering": 511,
+    "data": 0
+  },
+  {
+    "id": 181002,
+    "name": "Creighton University",
+    "website": "https://www.creighton.edu/",
+    "city": "Omaha",
+    "state": "NE",
+    "computing": 18,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 219082,
+    "name": "Dakota State University",
+    "website": "https://dsu.edu/",
+    "city": "Madison",
+    "state": "SD",
+    "computing": 221,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 224226,
+    "name": "Dallas Baptist University",
+    "website": "https://www.dbu.edu/",
+    "city": "Dallas",
+    "state": "TX",
+    "computing": 17,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 139463,
+    "name": "Dalton State College",
+    "website": "https://www.daltonstate.edu/",
+    "city": "Dalton",
+    "state": "GA",
+    "computing": 17,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 169479,
+    "name": "Davenport University",
+    "website": "https://www.davenport.edu/",
+    "city": "Grand Rapids",
+    "state": "MI",
+    "computing": 106,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 133386,
+    "name": "Daytona State College",
+    "website": "https://www.daytonastate.edu/",
+    "city": "Daytona Beach",
+    "state": "FL",
+    "computing": 24,
+    "engineering": 41,
+    "data": 0
+  },
+  {
+    "id": 144740,
+    "name": "DePaul University",
+    "website": "https://www.depaul.edu/",
+    "city": "Chicago",
+    "state": "IL",
+    "computing": 339,
+    "engineering": 1,
+    "data": 0
+  },
+  {
+    "id": 150400,
+    "name": "DePauw University",
+    "website": "https://www.depauw.edu/",
+    "city": "Greencastle",
+    "state": "IN",
+    "computing": 33,
+    "engineering": 4,
+    "data": 0
+  },
+  {
+    "id": 210739,
+    "name": "DeSales University",
+    "website": "https://www.desales.edu/",
+    "city": "Center Valley",
+    "state": "PA",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 130934,
+    "name": "Delaware State University",
+    "website": "https://www.desu.edu/",
+    "city": "Dover",
+    "state": "DE",
+    "computing": 20,
+    "engineering": 13,
+    "data": 0
+  },
+  {
+    "id": 212009,
+    "name": "Dickinson College",
+    "website": "https://www.dickinson.edu/",
+    "city": "Carlisle",
+    "state": "PA",
+    "computing": 20,
+    "engineering": 0,
+    "data": 12
+  },
+  {
+    "id": 181020,
+    "name": "Doane University",
+    "website": "https://www.doane.edu/",
+    "city": "Crete",
+    "state": "NE",
+    "computing": 13,
+    "engineering": 18,
+    "data": 0
+  },
+  {
+    "id": 148496,
+    "name": "Dominican University",
+    "website": "https://www.dom.edu/",
+    "city": "River Forest",
+    "state": "IL",
+    "computing": 21,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 113698,
+    "name": "Dominican University of California",
+    "website": "https://www.dominican.edu/",
+    "city": "San Rafael",
+    "state": "CA",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 153250,
+    "name": "Dordt University",
+    "website": "https://www.dordt.edu/",
+    "city": "Sioux Center",
+    "state": "IA",
+    "computing": 7,
+    "engineering": 34,
+    "data": 3
+  },
+  {
+    "id": 153269,
+    "name": "Drake University",
+    "website": "https://www.drake.edu/",
+    "city": "Des Moines",
+    "state": "IA",
+    "computing": 46,
+    "engineering": 0,
+    "data": 31
+  },
+  {
+    "id": 184348,
+    "name": "Drew University",
+    "website": "https://www.drew.edu/",
+    "city": "Madison",
+    "state": "NJ",
+    "computing": 21,
+    "engineering": 1,
+    "data": 0
+  },
+  {
+    "id": 212054,
+    "name": "Drexel University",
+    "website": "https://drexel.edu/",
+    "city": "Philadelphia",
+    "state": "PA",
+    "computing": 372,
+    "engineering": 597,
+    "data": 135
+  },
+  {
+    "id": 177214,
+    "name": "Drury University",
+    "website": "https://www.drury.edu/",
+    "city": "Springfield",
+    "state": "MO",
+    "computing": 2,
+    "engineering": 11,
+    "data": 0
+  },
+  {
+    "id": 175227,
+    "name": "Dunwoody College of Technology",
+    "website": "https://www.dunwoody.edu/",
+    "city": "Minneapolis",
+    "state": "MN",
+    "computing": 11,
+    "engineering": 42,
+    "data": 0
+  },
+  {
+    "id": 212106,
+    "name": "Duquesne University",
+    "website": "https://www.duq.edu/",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "computing": 47,
+    "engineering": 25,
+    "data": 1
+  },
+  {
+    "id": 198464,
+    "name": "East Carolina University",
+    "website": "https://www.ecu.edu/",
+    "city": "Greenville",
+    "state": "NC",
+    "computing": 127,
+    "engineering": 100,
+    "data": 0
+  },
+  {
+    "id": 207041,
+    "name": "East Central University",
+    "website": "https://www.ecok.edu/",
+    "city": "Ada",
+    "state": "OK",
+    "computing": 37,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 212115,
+    "name": "East Stroudsburg University of Pennsylvania",
+    "website": "https://www.esu.edu/",
+    "city": "East Stroudsburg",
+    "state": "PA",
+    "computing": 37,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 220075,
+    "name": "East Tennessee State University",
+    "website": "https://www.etsu.edu/",
+    "city": "Johnson City",
+    "state": "TN",
+    "computing": 78,
+    "engineering": 4,
+    "data": 0
+  },
+  {
+    "id": 224554,
+    "name": "East Texas A&M University",
+    "website": "https://www.tamuc.edu/",
+    "city": "Commerce",
+    "state": "TX",
+    "computing": 69,
+    "engineering": 39,
+    "data": 17
+  },
+  {
+    "id": 129215,
+    "name": "Eastern Connecticut State University",
+    "website": "https://www.easternct.edu/",
+    "city": "Willimantic",
+    "state": "CT",
+    "computing": 33,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 132693,
+    "name": "Eastern Florida State College",
+    "website": "https://www.easternflorida.edu/",
+    "city": "Melbourne",
+    "state": "FL",
+    "computing": 96,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 144892,
+    "name": "Eastern Illinois University",
+    "website": "https://www.eiu.edu/",
+    "city": "Charleston",
+    "state": "IL",
+    "computing": 28,
+    "engineering": 7,
+    "data": 0
+  },
+  {
+    "id": 156620,
+    "name": "Eastern Kentucky University",
+    "website": "https://www.eku.edu/",
+    "city": "Richmond",
+    "state": "KY",
+    "computing": 20,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 232043,
+    "name": "Eastern Mennonite University",
+    "website": "https://emu.edu/",
+    "city": "Harrisonburg",
+    "state": "VA",
+    "computing": 8,
+    "engineering": 4,
+    "data": 1
+  },
+  {
+    "id": 169798,
+    "name": "Eastern Michigan University",
+    "website": "https://www.emich.edu/",
+    "city": "Ypsilanti",
+    "state": "MI",
+    "computing": 128,
+    "engineering": 58,
+    "data": 4
+  },
+  {
+    "id": 208646,
+    "name": "Eastern Oregon University",
+    "website": "https://www.eou.edu/",
+    "city": "La Grande",
+    "state": "OR",
+    "computing": 26,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 235097,
+    "name": "Eastern Washington University",
+    "website": "https://www.ewu.edu/",
+    "city": "Cheney",
+    "state": "WA",
+    "computing": 129,
+    "engineering": 71,
+    "data": 0
+  },
+  {
+    "id": 198507,
+    "name": "Elizabeth City State University",
+    "website": "https://www.ecsu.edu/",
+    "city": "Elizabeth City",
+    "state": "NC",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 212197,
+    "name": "Elizabethtown College",
+    "website": "https://www.etown.edu/",
+    "city": "Elizabethtown",
+    "state": "PA",
+    "computing": 9,
+    "engineering": 36,
+    "data": 2
+  },
+  {
+    "id": 144962,
+    "name": "Elmhurst University",
+    "website": "https://www.elmhurst.edu/",
+    "city": "Elmhurst",
+    "state": "IL",
+    "computing": 29,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 198516,
+    "name": "Elon University",
+    "website": "https://www.elon.edu/",
+    "city": "Elon",
+    "state": "NC",
+    "computing": 43,
+    "engineering": 25,
+    "data": 1
+  },
+  {
+    "id": 133553,
+    "name": "Embry-Riddle Aeronautical University-Daytona Beach",
+    "website": "https://daytonabeach.erau.edu/",
+    "city": "Daytona Beach",
+    "state": "FL",
+    "computing": 30,
+    "engineering": 487,
+    "data": 0
+  },
+  {
+    "id": 139658,
+    "name": "Emory University",
+    "website": "https://www.emory.edu/",
+    "city": "Atlanta",
+    "state": "GA",
+    "computing": 73,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 155025,
+    "name": "Emporia State University",
+    "website": "https://www.emporia.edu/",
+    "city": "Emporia",
+    "state": "KS",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 165699,
+    "name": "Endicott College",
+    "website": "https://www.endicott.edu/",
+    "city": "Beverly",
+    "state": "MA",
+    "computing": 9,
+    "engineering": 11,
+    "data": 0
+  },
+  {
+    "id": 230418,
+    "name": "Ensign College",
+    "website": "https://www.ensign.edu/",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "computing": 16,
+    "engineering": 4,
+    "data": 0
+  },
+  {
+    "id": 196680,
+    "name": "Excelsior University",
+    "website": "https://www.excelsior.edu/",
+    "city": "Albany",
+    "state": "NY",
+    "computing": 64,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 129242,
+    "name": "Fairfield University",
+    "website": "https://fairfield.edu/",
+    "city": "Fairfield",
+    "state": "CT",
+    "computing": 26,
+    "engineering": 26,
+    "data": 24
+  },
+  {
+    "id": 184603,
+    "name": "Fairleigh Dickinson University-Metropolitan Campus",
+    "website": "https://www.fdu.edu/",
+    "city": "Teaneck",
+    "state": "NJ",
+    "computing": 19,
+    "engineering": 33,
+    "data": 0
+  },
+  {
+    "id": 237367,
+    "name": "Fairmont State University",
+    "website": "https://www.fairmontstate.edu/",
+    "city": "Fairmont",
+    "state": "WV",
+    "computing": 17,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 196042,
+    "name": "Farmingdale State College",
+    "website": "https://www.farmingdale.edu/",
+    "city": "Farmingdale",
+    "state": "NY",
+    "computing": 174,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 198543,
+    "name": "Fayetteville State University",
+    "website": "https://www.uncfsu.edu/",
+    "city": "Fayetteville",
+    "state": "NC",
+    "computing": 29,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 169910,
+    "name": "Ferris State University",
+    "website": "https://www.ferris.edu/",
+    "city": "Big Rapids",
+    "state": "MI",
+    "computing": 68,
+    "engineering": 31,
+    "data": 8
+  },
+  {
+    "id": 165802,
+    "name": "Fisher College",
+    "website": "https://www.fisher.edu/",
+    "city": "Boston",
+    "state": "MA",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 220181,
+    "name": "Fisk University",
+    "website": "https://www.fisk.edu/",
+    "city": "Nashville",
+    "state": "TN",
+    "computing": 19,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 165820,
+    "name": "Fitchburg State University",
+    "website": "https://www.fitchburgstate.edu/",
+    "city": "Fitchburg",
+    "state": "MA",
+    "computing": 21,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 133650,
+    "name": "Florida Agricultural and Mechanical University",
+    "website": "https://www.famu.edu/",
+    "city": "Tallahassee",
+    "state": "FL",
+    "computing": 47,
+    "engineering": 53,
+    "data": 0
+  },
+  {
+    "id": 133669,
+    "name": "Florida Atlantic University",
+    "website": "https://www.fau.edu/",
+    "city": "Boca Raton",
+    "state": "FL",
+    "computing": 185,
+    "engineering": 219,
+    "data": 12
+  },
+  {
+    "id": 433660,
+    "name": "Florida Gulf Coast University",
+    "website": "https://www.fgcu.edu/",
+    "city": "Fort Myers",
+    "state": "FL",
+    "computing": 20,
+    "engineering": 139,
+    "data": 0
+  },
+  {
+    "id": 133881,
+    "name": "Florida Institute of Technology",
+    "website": "https://www.fit.edu/",
+    "city": "Melbourne",
+    "state": "FL",
+    "computing": 35,
+    "engineering": 252,
+    "data": 0
+  },
+  {
+    "id": 133951,
+    "name": "Florida International University",
+    "website": "https://www.fiu.edu/",
+    "city": "Miami",
+    "state": "FL",
+    "computing": 875,
+    "engineering": 642,
+    "data": 0
+  },
+  {
+    "id": 482936,
+    "name": "Florida Polytechnic University",
+    "website": "https://floridapoly.edu/",
+    "city": "Lakeland",
+    "state": "FL",
+    "computing": 120,
+    "engineering": 106,
+    "data": 29
+  },
+  {
+    "id": 134079,
+    "name": "Florida Southern College",
+    "website": "https://www.flsouthern.edu/",
+    "city": "Lakeland",
+    "state": "FL",
+    "computing": 23,
+    "engineering": 0,
+    "data": 1
+  },
+  {
+    "id": 133702,
+    "name": "Florida State College at Jacksonville",
+    "website": "https://www.fscj.edu/",
+    "city": "Jacksonville",
+    "state": "FL",
+    "computing": 77,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 134097,
+    "name": "Florida State University",
+    "website": "https://www.fsu.edu/",
+    "city": "Tallahassee",
+    "state": "FL",
+    "computing": 403,
+    "engineering": 403,
+    "data": 0
+  },
+  {
+    "id": 191241,
+    "name": "Fordham University",
+    "website": "https://www.fordham.edu/",
+    "city": "Bronx",
+    "state": "NY",
+    "computing": 98,
+    "engineering": 16,
+    "data": 67
+  },
+  {
+    "id": 155061,
+    "name": "Fort Hays State University",
+    "website": "https://www.fhsu.edu/",
+    "city": "Hays",
+    "state": "KS",
+    "computing": 150,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 127185,
+    "name": "Fort Lewis College",
+    "website": "https://fortlewis.edu/",
+    "city": "Durango",
+    "state": "CO",
+    "computing": 12,
+    "engineering": 17,
+    "data": 0
+  },
+  {
+    "id": 139719,
+    "name": "Fort Valley State University",
+    "website": "https://www.fvsu.edu/",
+    "city": "Fort Valley",
+    "state": "GA",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 165866,
+    "name": "Framingham State University",
+    "website": "https://www.framingham.edu/",
+    "city": "Framingham",
+    "state": "MA",
+    "computing": 30,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 218061,
+    "name": "Francis Marion University",
+    "website": "https://www.fmarion.edu/",
+    "city": "Florence",
+    "state": "SC",
+    "computing": 9,
+    "engineering": 16,
+    "data": 0
+  },
+  {
+    "id": 205957,
+    "name": "Franciscan University of Steubenville",
+    "website": "https://www.franciscan.edu/",
+    "city": "Steubenville",
+    "state": "OH",
+    "computing": 16,
+    "engineering": 3,
+    "data": 0
+  },
+  {
+    "id": 202806,
+    "name": "Franklin University",
+    "website": "https://www.franklin.edu/",
+    "city": "Columbus",
+    "state": "OH",
+    "computing": 124,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 441982,
+    "name": "Franklin W Olin College of Engineering",
+    "website": "https://www.olin.edu/",
+    "city": "Needham",
+    "state": "MA",
+    "computing": 0,
+    "engineering": 102,
+    "data": 0
+  },
+  {
+    "id": 212577,
+    "name": "Franklin and Marshall College",
+    "website": "https://www.fandm.edu/",
+    "city": "Lancaster",
+    "state": "PA",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 220215,
+    "name": "Freed-Hardeman University",
+    "website": "https://www.fhu.edu/",
+    "city": "Henderson",
+    "state": "TN",
+    "computing": 17,
+    "engineering": 1,
+    "data": 0
+  },
+  {
+    "id": 162584,
+    "name": "Frostburg State University",
+    "website": "https://www.frostburg.edu/",
+    "city": "Frostburg",
+    "state": "MD",
+    "computing": 71,
+    "engineering": 11,
+    "data": 0
+  },
+  {
+    "id": 218070,
+    "name": "Furman University",
+    "website": "https://www.furman.edu/",
+    "city": "Greenville",
+    "state": "SC",
+    "computing": 23,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 212601,
+    "name": "Gannon University",
+    "website": "https://www.gannon.edu/",
+    "city": "Erie",
+    "state": "PA",
+    "computing": 16,
+    "engineering": 52,
+    "data": 0
+  },
+  {
+    "id": 212656,
+    "name": "Geneva College",
+    "website": "https://www.geneva.edu/",
+    "city": "Beaver Falls",
+    "state": "PA",
+    "computing": 22,
+    "engineering": 24,
+    "data": 0
+  },
+  {
+    "id": 208822,
+    "name": "George Fox University",
+    "website": "https://www.georgefox.edu/",
+    "city": "Newberg",
+    "state": "OR",
+    "computing": 17,
+    "engineering": 48,
+    "data": 0
+  },
+  {
+    "id": 232186,
+    "name": "George Mason University",
+    "website": "https://www.gmu.edu/",
+    "city": "Fairfax",
+    "state": "VA",
+    "computing": 794,
+    "engineering": 307,
+    "data": 0
+  },
+  {
+    "id": 131469,
+    "name": "George Washington University",
+    "website": "https://www.gwu.edu/",
+    "city": "Washington",
+    "state": "DC",
+    "computing": 132,
+    "engineering": 117,
+    "data": 0
+  },
+  {
+    "id": 131496,
+    "name": "Georgetown University",
+    "website": "https://www.georgetown.edu/",
+    "city": "Washington",
+    "state": "DC",
+    "computing": 40,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 139861,
+    "name": "Georgia College & State University",
+    "website": "https://www.gcsu.edu/",
+    "city": "Milledgeville",
+    "state": "GA",
+    "computing": 80,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 447689,
+    "name": "Georgia Gwinnett College",
+    "website": "https://www.ggc.edu/",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "computing": 161,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 139755,
+    "name": "Georgia Institute of Technology-Main Campus",
+    "website": "https://www.gatech.edu/",
+    "city": "Atlanta",
+    "state": "GA",
+    "computing": 1297,
+    "engineering": 2035,
+    "data": 0
+  },
+  {
+    "id": 139931,
+    "name": "Georgia Southern University",
+    "website": "https://www.georgiasouthern.edu/",
+    "city": "Statesboro",
+    "state": "GA",
+    "computing": 178,
+    "engineering": 267,
+    "data": 0
+  },
+  {
+    "id": 139940,
+    "name": "Georgia State University",
+    "website": "https://www.gsu.edu/",
+    "city": "Atlanta",
+    "state": "GA",
+    "computing": 685,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 235316,
+    "name": "Gonzaga University",
+    "website": "https://www.gonzaga.edu/",
+    "city": "Spokane",
+    "state": "WA",
+    "computing": 58,
+    "engineering": 94,
+    "data": 0
+  },
+  {
+    "id": 145336,
+    "name": "Governors State University",
+    "website": "https://www.govst.edu/",
+    "city": "University Park",
+    "state": "IL",
+    "computing": 61,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 159009,
+    "name": "Grambling State University",
+    "website": "https://www.gram.edu/",
+    "city": "Grambling",
+    "state": "LA",
+    "computing": 36,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 170082,
+    "name": "Grand Valley State University",
+    "website": "https://www.gvsu.edu/",
+    "city": "Allendale",
+    "state": "MI",
+    "computing": 156,
+    "engineering": 123,
+    "data": 0
+  },
+  {
+    "id": 235343,
+    "name": "Green River College",
+    "website": "https://www.greenriver.edu/",
+    "city": "Auburn",
+    "state": "WA",
+    "computing": 101,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 212805,
+    "name": "Grove City College",
+    "website": "https://www.gcc.edu/",
+    "city": "Grove City",
+    "state": "PA",
+    "computing": 44,
+    "engineering": 51,
+    "data": 0
+  },
+  {
+    "id": 198613,
+    "name": "Guilford College",
+    "website": "https://www.guilford.edu/",
+    "city": "Greensboro",
+    "state": "NC",
+    "computing": 11,
+    "engineering": 0,
+    "data": 2
+  },
+  {
+    "id": 173647,
+    "name": "Gustavus Adolphus College",
+    "website": "https://gustavus.edu/",
+    "city": "Saint Peter",
+    "state": "MN",
+    "computing": 17,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 225201,
+    "name": "Hallmark University",
+    "website": "https://www.hallmarkuniversity.edu/",
+    "city": "San Antonio",
+    "state": "TX",
+    "computing": 53,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 191515,
+    "name": "Hamilton College",
+    "website": "https://www.hamilton.edu/",
+    "city": "Clinton",
+    "state": "NY",
+    "computing": 35,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 232265,
+    "name": "Hampton University",
+    "website": "https://www.hamptonu.edu/",
+    "city": "Hampton",
+    "state": "VA",
+    "computing": 10,
+    "engineering": 19,
+    "data": 0
+  },
+  {
+    "id": 107044,
+    "name": "Harding University",
+    "website": "https://www.harding.edu/",
+    "city": "Searcy",
+    "state": "AR",
+    "computing": 54,
+    "engineering": 31,
+    "data": 3
+  },
+  {
+    "id": 446640,
+    "name": "Harrisburg University of Science and Technology",
+    "website": "https://www.harrisburgu.edu/",
+    "city": "Harrisburg",
+    "state": "PA",
+    "computing": 30,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 115409,
+    "name": "Harvey Mudd College",
+    "website": "https://www.hmc.edu/",
+    "city": "Claremont",
+    "state": "CA",
+    "computing": 37,
+    "engineering": 62,
+    "data": 0
+  },
+  {
+    "id": 141644,
+    "name": "Hawaii Pacific University",
+    "website": "https://www.hpu.edu/",
+    "city": "Honolulu",
+    "state": "HI",
+    "computing": 18,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 107071,
+    "name": "Henderson State University",
+    "website": "https://www.hsu.edu/",
+    "city": "Arkadelphia",
+    "state": "AR",
+    "computing": 6,
+    "engineering": 10,
+    "data": 0
+  },
+  {
+    "id": 107080,
+    "name": "Hendrix College",
+    "website": "https://www.hendrix.edu/",
+    "city": "Conway",
+    "state": "AR",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 240392,
+    "name": "Herzing University-Madison",
+    "website": "https://www.herzing.edu/",
+    "city": "Madison",
+    "state": "WI",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 198695,
+    "name": "High Point University",
+    "website": "https://www.highpoint.edu/",
+    "city": "High Point",
+    "state": "NC",
+    "computing": 35,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 235431,
+    "name": "Highline College",
+    "website": "https://www.highline.edu/",
+    "city": "Des Moines",
+    "state": "WA",
+    "computing": 26,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 191649,
+    "name": "Hofstra University",
+    "website": "https://www.hofstra.edu/",
+    "city": "Hempstead",
+    "state": "NY",
+    "computing": 52,
+    "engineering": 79,
+    "data": 0
+  },
+  {
+    "id": 170301,
+    "name": "Hope College",
+    "website": "https://hope.edu/",
+    "city": "Holland",
+    "state": "MI",
+    "computing": 15,
+    "engineering": 58,
+    "data": 0
+  },
+  {
+    "id": 225399,
+    "name": "Houston Christian University",
+    "website": "https://www.hc.edu/",
+    "city": "Houston",
+    "state": "TX",
+    "computing": 7,
+    "engineering": 19,
+    "data": 0
+  },
+  {
+    "id": 131520,
+    "name": "Howard University",
+    "website": "https://www.howard.edu/",
+    "city": "Washington",
+    "state": "DC",
+    "computing": 81,
+    "engineering": 92,
+    "data": 0
+  },
+  {
+    "id": 142276,
+    "name": "Idaho State University",
+    "website": "https://www.isu.edu/",
+    "city": "Pocatello",
+    "state": "ID",
+    "computing": 32,
+    "engineering": 33,
+    "data": 0
+  },
+  {
+    "id": 145725,
+    "name": "Illinois Institute of Technology",
+    "website": "https://www.iit.edu/",
+    "city": "Chicago",
+    "state": "IL",
+    "computing": 163,
+    "engineering": 244,
+    "data": 0
+  },
+  {
+    "id": 145813,
+    "name": "Illinois State University",
+    "website": "https://illinoisstate.edu/",
+    "city": "Normal",
+    "state": "IL",
+    "computing": 247,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 145646,
+    "name": "Illinois Wesleyan University",
+    "website": "https://www.iwu.edu/",
+    "city": "Bloomington",
+    "state": "IL",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 134608,
+    "name": "Indian River State College",
+    "website": "https://www.irsc.edu/",
+    "city": "Fort Pierce",
+    "state": "FL",
+    "computing": 63,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 151290,
+    "name": "Indiana Institute of Technology",
+    "website": "https://www.indianatech.edu/",
+    "city": "Fort Wayne",
+    "state": "IN",
+    "computing": 20,
+    "engineering": 47,
+    "data": 0
+  },
+  {
+    "id": 151324,
+    "name": "Indiana State University",
+    "website": "https://indianastate.edu/",
+    "city": "Terre Haute",
+    "state": "IN",
+    "computing": 35,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 213020,
+    "name": "Indiana University of Pennsylvania-Main Campus",
+    "website": "https://www.iup.edu/",
+    "city": "Indiana",
+    "state": "PA",
+    "computing": 38,
+    "engineering": 10,
+    "data": 0
+  },
+  {
+    "id": 151111,
+    "name": "Indiana University-Indianapolis",
+    "website": "https://indianapolis.iu.edu/",
+    "city": "Indianapolis",
+    "state": "IN",
+    "computing": 261,
+    "engineering": 270,
+    "data": 0
+  },
+  {
+    "id": 488679,
+    "name": "Indiana Wesleyan University-National & Global",
+    "website": "https://www.indwes.edu/",
+    "city": "Marion",
+    "state": "IN",
+    "computing": 18,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 242705,
+    "name": "Inter American University of Puerto Rico-Bayamon",
+    "website": "https://bayamon.inter.edu/",
+    "city": "Bayamon",
+    "state": "PR",
+    "computing": 28,
+    "engineering": 69,
+    "data": 0
+  },
+  {
+    "id": 191968,
+    "name": "Ithaca College",
+    "website": "https://www.ithaca.edu/",
+    "city": "Ithaca",
+    "state": "NY",
+    "computing": 12,
+    "engineering": 3,
+    "data": 0
+  },
+  {
+    "id": 175856,
+    "name": "Jackson State University",
+    "website": "https://www.jsums.edu/",
+    "city": "Jackson",
+    "state": "MS",
+    "computing": 25,
+    "engineering": 35,
+    "data": 0
+  },
+  {
+    "id": 101480,
+    "name": "Jacksonville State University",
+    "website": "https://www.jsu.edu/",
+    "city": "Jacksonville",
+    "state": "AL",
+    "computing": 36,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 134945,
+    "name": "Jacksonville University",
+    "website": "https://www.ju.edu/index.php",
+    "city": "Jacksonville",
+    "state": "FL",
+    "computing": 9,
+    "engineering": 11,
+    "data": 5
+  },
+  {
+    "id": 232423,
+    "name": "James Madison University",
+    "website": "https://www.jmu.edu/index.shtml",
+    "city": "Harrisonburg",
+    "state": "VA",
+    "computing": 283,
+    "engineering": 69,
+    "data": 0
+  },
+  {
+    "id": 107141,
+    "name": "John Brown University",
+    "website": "https://www.jbu.edu/",
+    "city": "Siloam Springs",
+    "state": "AR",
+    "computing": 7,
+    "engineering": 18,
+    "data": 1
+  },
+  {
+    "id": 203368,
+    "name": "John Carroll University",
+    "website": "https://jcu.edu/",
+    "city": "University Heights",
+    "state": "OH",
+    "computing": 16,
+    "engineering": 5,
+    "data": 11
+  },
+  {
+    "id": 162928,
+    "name": "Johns Hopkins University",
+    "website": "https://www.jhu.edu/",
+    "city": "Baltimore",
+    "state": "MD",
+    "computing": 138,
+    "engineering": 260,
+    "data": 0
+  },
+  {
+    "id": 217235,
+    "name": "Johnson & Wales University-Providence",
+    "website": "https://www.jwu.edu/campuses/providence/",
+    "city": "Providence",
+    "state": "RI",
+    "computing": 48,
+    "engineering": 9,
+    "data": 4
+  },
+  {
+    "id": 198756,
+    "name": "Johnson C Smith University",
+    "website": "https://www.jcsu.edu/",
+    "city": "Charlotte",
+    "state": "NC",
+    "computing": 14,
+    "engineering": 3,
+    "data": 0
+  },
+  {
+    "id": 213251,
+    "name": "Juniata College",
+    "website": "https://www.juniata.edu/",
+    "city": "Huntingdon",
+    "state": "PA",
+    "computing": 13,
+    "engineering": 4,
+    "data": 7
+  },
+  {
+    "id": 170532,
+    "name": "Kalamazoo College",
+    "website": "https://www.kzoo.edu/",
+    "city": "Kalamazoo",
+    "state": "MI",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 155399,
+    "name": "Kansas State University",
+    "website": "https://www.k-state.edu/",
+    "city": "Manhattan",
+    "state": "KS",
+    "computing": 101,
+    "engineering": 373,
+    "data": 0
+  },
+  {
+    "id": 185262,
+    "name": "Kean University",
+    "website": "https://www.kean.edu/",
+    "city": "Union",
+    "state": "NJ",
+    "computing": 144,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 183062,
+    "name": "Keene State College",
+    "website": "https://www.keene.edu/",
+    "city": "Keene",
+    "state": "NH",
+    "computing": 18,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 135081,
+    "name": "Keiser University-Ft Lauderdale",
+    "website": "https://www.keiseruniversity.edu/",
+    "city": "Fort Lauderdale",
+    "state": "FL",
+    "computing": 36,
+    "engineering": 19,
+    "data": 0
+  },
+  {
+    "id": 486840,
+    "name": "Kennesaw State University",
+    "website": "https://www.kennesaw.edu/",
+    "city": "Kennesaw",
+    "state": "GA",
+    "computing": 631,
+    "engineering": 784,
+    "data": 0
+  },
+  {
+    "id": 203517,
+    "name": "Kent State University at Kent",
+    "website": "https://www.kent.edu/",
+    "city": "Kent",
+    "state": "OH",
+    "computing": 119,
+    "engineering": 93,
+    "data": 8
+  },
+  {
+    "id": 157058,
+    "name": "Kentucky State University",
+    "website": "https://www.kysu.edu/",
+    "city": "Frankfort",
+    "state": "KY",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 169983,
+    "name": "Kettering University",
+    "website": "https://www.kettering.edu/",
+    "city": "Flint",
+    "state": "MI",
+    "computing": 46,
+    "engineering": 276,
+    "data": 0
+  },
+  {
+    "id": 220516,
+    "name": "King University",
+    "website": "https://www.king.edu/",
+    "city": "Bristol",
+    "state": "TN",
+    "computing": 17,
+    "engineering": 1,
+    "data": 0
+  },
+  {
+    "id": 213321,
+    "name": "King's College",
+    "website": "https://www.kings.edu/",
+    "city": "Wilkes-Barre",
+    "state": "PA",
+    "computing": 16,
+    "engineering": 11,
+    "data": 0
+  },
+  {
+    "id": 146427,
+    "name": "Knox College",
+    "website": "https://www.knox.edu/",
+    "city": "Galesburg",
+    "state": "IL",
+    "computing": 25,
+    "engineering": 0,
+    "data": 2
+  },
+  {
+    "id": 213349,
+    "name": "Kutztown University of Pennsylvania",
+    "website": "https://www.kutztown.edu/",
+    "city": "Kutztown",
+    "state": "PA",
+    "computing": 61,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 213367,
+    "name": "La Salle University",
+    "website": "https://www.lasalle.edu/",
+    "city": "Philadelphia",
+    "state": "PA",
+    "computing": 15,
+    "engineering": 0,
+    "data": 4
+  },
+  {
+    "id": 146481,
+    "name": "Lake Forest College",
+    "website": "https://www.lakeforest.edu/",
+    "city": "Lake Forest",
+    "state": "IL",
+    "computing": 17,
+    "engineering": 0,
+    "data": 5
+  },
+  {
+    "id": 170639,
+    "name": "Lake Superior State University",
+    "website": "https://www.lssu.edu/",
+    "city": "Sault Ste Marie",
+    "state": "MI",
+    "computing": 7,
+    "engineering": 28,
+    "data": 0
+  },
+  {
+    "id": 235699,
+    "name": "Lake Washington Institute of Technology",
+    "website": "https://www.lwtech.edu/",
+    "city": "Kirkland",
+    "state": "WA",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 238980,
+    "name": "Lakeland University",
+    "website": "https://www.lakeland.edu/",
+    "city": "Plymouth",
+    "state": "WI",
+    "computing": 40,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 226091,
+    "name": "Lamar University",
+    "website": "https://www.lamar.edu/",
+    "city": "Beaumont",
+    "state": "TX",
+    "computing": 36,
+    "engineering": 175,
+    "data": 62
+  },
+  {
+    "id": 218229,
+    "name": "Lander University",
+    "website": "https://www.lander.edu/",
+    "city": "Greenwood",
+    "state": "SC",
+    "computing": 18,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 170675,
+    "name": "Lawrence Technological University",
+    "website": "https://www.ltu.edu/",
+    "city": "Southfield",
+    "state": "MI",
+    "computing": 23,
+    "engineering": 157,
+    "data": 0
+  },
+  {
+    "id": 239017,
+    "name": "Lawrence University",
+    "website": "https://www.lawrence.edu/",
+    "city": "Appleton",
+    "state": "WI",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 192323,
+    "name": "Le Moyne College",
+    "website": "https://www.lemoyne.edu/",
+    "city": "Syracuse",
+    "state": "NY",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 226231,
+    "name": "LeTourneau University",
+    "website": "https://www.letu.edu/",
+    "city": "Longview",
+    "state": "TX",
+    "computing": 16,
+    "engineering": 101,
+    "data": 0
+  },
+  {
+    "id": 209056,
+    "name": "Lewis & Clark College",
+    "website": "https://www.lclark.edu/",
+    "city": "Portland",
+    "state": "OR",
+    "computing": 20,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 146612,
+    "name": "Lewis University",
+    "website": "https://www.lewisu.edu/",
+    "city": "Romeoville",
+    "state": "IL",
+    "computing": 138,
+    "engineering": 7,
+    "data": 4
+  },
+  {
+    "id": 142328,
+    "name": "Lewis-Clark State College",
+    "website": "https://www.lcsc.edu/",
+    "city": "Lewiston",
+    "state": "ID",
+    "computing": 19,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 232557,
+    "name": "Liberty University",
+    "website": "https://www.liberty.edu/",
+    "city": "Lynchburg",
+    "state": "VA",
+    "computing": 288,
+    "engineering": 107,
+    "data": 0
+  },
+  {
+    "id": 218238,
+    "name": "Limestone University",
+    "website": "https://www.limestone.edu/",
+    "city": "Gaffney",
+    "state": "SC",
+    "computing": 41,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 213598,
+    "name": "Lincoln University",
+    "website": "https://www.lincoln.edu/",
+    "city": "Lincoln University",
+    "state": "PA",
+    "computing": 21,
+    "engineering": 1,
+    "data": 0
+  },
+  {
+    "id": 177968,
+    "name": "Lindenwood University",
+    "website": "https://www.lindenwood.edu/",
+    "city": "Saint Charles",
+    "state": "MO",
+    "computing": 112,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 219976,
+    "name": "Lipscomb University",
+    "website": "https://www.lipscomb.edu/",
+    "city": "Nashville",
+    "state": "TN",
+    "computing": 19,
+    "engineering": 46,
+    "data": 0
+  },
+  {
+    "id": 227182,
+    "name": "Lone Star College System",
+    "website": "https://www.lonestar.edu/",
+    "city": "The Woodlands",
+    "state": "TX",
+    "computing": 71,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 192448,
+    "name": "Long Island University",
+    "website": "https://www.liu.edu/",
+    "city": "Brookville",
+    "state": "NY",
+    "computing": 27,
+    "engineering": 0,
+    "data": 1
+  },
+  {
+    "id": 232566,
+    "name": "Longwood University",
+    "website": "https://www.longwood.edu/",
+    "city": "Farmville",
+    "state": "VA",
+    "computing": 17,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 153825,
+    "name": "Loras College",
+    "website": "https://www.loras.edu/",
+    "city": "Dubuque",
+    "state": "IA",
+    "computing": 7,
+    "engineering": 12,
+    "data": 4
+  },
+  {
+    "id": 159391,
+    "name": "Louisiana State University and Agricultural & Mechanical College",
+    "website": "https://www.lsu.edu/",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "computing": 155,
+    "engineering": 526,
+    "data": 16
+  },
+  {
+    "id": 159382,
+    "name": "Louisiana State University-Alexandria",
+    "website": "https://www.lsua.edu/",
+    "city": "Alexandria",
+    "state": "LA",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 159416,
+    "name": "Louisiana State University-Shreveport",
+    "website": "https://www.lsus.edu/",
+    "city": "Shreveport",
+    "state": "LA",
+    "computing": 23,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 159647,
+    "name": "Louisiana Tech University",
+    "website": "https://www.latech.edu/",
+    "city": "Ruston",
+    "state": "LA",
+    "computing": 68,
+    "engineering": 220,
+    "data": 0
+  },
+  {
+    "id": 117946,
+    "name": "Loyola Marymount University",
+    "website": "https://www.lmu.edu/",
+    "city": "Los Angeles",
+    "state": "CA",
+    "computing": 52,
+    "engineering": 67,
+    "data": 0
+  },
+  {
+    "id": 146719,
+    "name": "Loyola University Chicago",
+    "website": "https://www.luc.edu/",
+    "city": "Chicago",
+    "state": "IL",
+    "computing": 57,
+    "engineering": 24,
+    "data": 5
+  },
+  {
+    "id": 163046,
+    "name": "Loyola University Maryland",
+    "website": "https://www.loyola.edu/",
+    "city": "Baltimore",
+    "state": "MD",
+    "computing": 57,
+    "engineering": 27,
+    "data": 0
+  },
+  {
+    "id": 159656,
+    "name": "Loyola University New Orleans",
+    "website": "https://www.loyno.edu/",
+    "city": "New Orleans",
+    "state": "LA",
+    "computing": 23,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 153834,
+    "name": "Luther College",
+    "website": "https://www.luther.edu/",
+    "city": "Decorah",
+    "state": "IA",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 106342,
+    "name": "Lyon College",
+    "website": "https://www.lyon.edu/",
+    "city": "Batesville",
+    "state": "AR",
+    "computing": 10,
+    "engineering": 0,
+    "data": 3
+  },
+  {
+    "id": 161299,
+    "name": "Maine Maritime Academy",
+    "website": "https://mainemaritime.edu/",
+    "city": "Castine",
+    "state": "ME",
+    "computing": 0,
+    "engineering": 78,
+    "data": 0
+  },
+  {
+    "id": 192703,
+    "name": "Manhattan University",
+    "website": "https://www.manhattan.edu/",
+    "city": "Riverdale",
+    "state": "NY",
+    "computing": 25,
+    "engineering": 189,
+    "data": 14
+  },
+  {
+    "id": 151786,
+    "name": "Marian University",
+    "website": "https://www.marian.edu/",
+    "city": "Indianapolis",
+    "state": "IN",
+    "computing": 2,
+    "engineering": 5,
+    "data": 7
+  },
+  {
+    "id": 192819,
+    "name": "Marist University",
+    "website": "https://www.marist.edu/",
+    "city": "Poughkeepsie",
+    "state": "NY",
+    "computing": 82,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 239105,
+    "name": "Marquette University",
+    "website": "https://www.marquette.edu/",
+    "city": "Milwaukee",
+    "state": "WI",
+    "computing": 48,
+    "engineering": 209,
+    "data": 0
+  },
+  {
+    "id": 237525,
+    "name": "Marshall University",
+    "website": "https://www.marshall.edu/",
+    "city": "Huntington",
+    "state": "WV",
+    "computing": 41,
+    "engineering": 59,
+    "data": 0
+  },
+  {
+    "id": 232706,
+    "name": "Marymount University",
+    "website": "https://www.marymount.edu/",
+    "city": "Arlington",
+    "state": "VA",
+    "computing": 58,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 178059,
+    "name": "Maryville University of Saint Louis",
+    "website": "https://www.maryville.edu/",
+    "city": "Saint Louis",
+    "state": "MO",
+    "computing": 35,
+    "engineering": 0,
+    "data": 17
+  },
+  {
+    "id": 166692,
+    "name": "Massachusetts Maritime Academy",
+    "website": "https://www.maritime.edu/",
+    "city": "Buzzards Bay",
+    "state": "MA",
+    "computing": 0,
+    "engineering": 110,
+    "data": 0
+  },
+  {
+    "id": 147013,
+    "name": "McKendree University",
+    "website": "https://www.mckendree.edu/",
+    "city": "Lebanon",
+    "state": "IL",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 159717,
+    "name": "McNeese State University",
+    "website": "https://www.mcneese.edu/",
+    "city": "Lake Charles",
+    "state": "LA",
+    "computing": 21,
+    "engineering": 69,
+    "data": 0
+  },
+  {
+    "id": 140447,
+    "name": "Mercer University",
+    "website": "https://www.mercer.edu/",
+    "city": "Macon",
+    "state": "GA",
+    "computing": 35,
+    "engineering": 112,
+    "data": 0
+  },
+  {
+    "id": 193016,
+    "name": "Mercy University",
+    "website": "https://www.mercy.edu/",
+    "city": "Dobbs Ferry",
+    "state": "NY",
+    "computing": 45,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 213987,
+    "name": "Mercyhurst University",
+    "website": "https://www.mercyhurst.edu/",
+    "city": "Erie",
+    "state": "PA",
+    "computing": 29,
+    "engineering": 0,
+    "data": 10
+  },
+  {
+    "id": 166850,
+    "name": "Merrimack College",
+    "website": "https://www.merrimack.edu/",
+    "city": "North Andover",
+    "state": "MA",
+    "computing": 23,
+    "engineering": 49,
+    "data": 0
+  },
+  {
+    "id": 213996,
+    "name": "Messiah University",
+    "website": "https://www.messiah.edu/",
+    "city": "Mechanicsburg",
+    "state": "PA",
+    "computing": 20,
+    "engineering": 51,
+    "data": 0
+  },
+  {
+    "id": 198969,
+    "name": "Methodist University",
+    "website": "https://www.methodist.edu/",
+    "city": "Fayetteville",
+    "state": "NC",
+    "computing": 12,
+    "engineering": 6,
+    "data": 0
+  },
+  {
+    "id": 174020,
+    "name": "Metropolitan State University",
+    "website": "https://www.metrostate.edu/",
+    "city": "Saint Paul",
+    "state": "MN",
+    "computing": 242,
+    "engineering": 0,
+    "data": 8
+  },
+  {
+    "id": 127565,
+    "name": "Metropolitan State University of Denver",
+    "website": "https://www.msudenver.edu/",
+    "city": "Denver",
+    "state": "CO",
+    "computing": 136,
+    "engineering": 20,
+    "data": 0
+  },
+  {
+    "id": 135717,
+    "name": "Miami Dade College",
+    "website": "https://www.mdc.edu/",
+    "city": "Miami",
+    "state": "FL",
+    "computing": 126,
+    "engineering": 0,
+    "data": 29
+  },
+  {
+    "id": 204024,
+    "name": "Miami University-Oxford",
+    "website": "https://miamioh.edu/",
+    "city": "Oxford",
+    "state": "OH",
+    "computing": 186,
+    "engineering": 243,
+    "data": 0
+  },
+  {
+    "id": 171128,
+    "name": "Michigan Technological University",
+    "website": "https://www.mtu.edu/",
+    "city": "Houghton",
+    "state": "MI",
+    "computing": 115,
+    "engineering": 609,
+    "data": 0
+  },
+  {
+    "id": 482158,
+    "name": "Middle Georgia State University",
+    "website": "https://www.mga.edu/",
+    "city": "Macon",
+    "state": "GA",
+    "computing": 132,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 220978,
+    "name": "Middle Tennessee State University",
+    "website": "https://www.mtsu.edu/",
+    "city": "Murfreesboro",
+    "state": "TN",
+    "computing": 112,
+    "engineering": 52,
+    "data": 21
+  },
+  {
+    "id": 230959,
+    "name": "Middlebury College",
+    "website": "https://www.middlebury.edu/college/",
+    "city": "Middlebury",
+    "state": "VT",
+    "computing": 55,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 226833,
+    "name": "Midwestern State University",
+    "website": "https://www.msutexas.edu/",
+    "city": "Wichita Falls",
+    "state": "TX",
+    "computing": 23,
+    "engineering": 32,
+    "data": 0
+  },
+  {
+    "id": 214041,
+    "name": "Millersville University of Pennsylvania",
+    "website": "https://www.millersville.edu/",
+    "city": "Millersville",
+    "state": "PA",
+    "computing": 49,
+    "engineering": 38,
+    "data": 0
+  },
+  {
+    "id": 486901,
+    "name": "Milligan University",
+    "website": "https://www.milligan.edu/",
+    "city": "Milligan",
+    "state": "TN",
+    "computing": 10,
+    "engineering": 19,
+    "data": 0
+  },
+  {
+    "id": 239318,
+    "name": "Milwaukee School of Engineering",
+    "website": "https://www.msoe.edu/",
+    "city": "Milwaukee",
+    "state": "WI",
+    "computing": 45,
+    "engineering": 350,
+    "data": 0
+  },
+  {
+    "id": 174358,
+    "name": "Minnesota State University Moorhead",
+    "website": "https://www.mnstate.edu/",
+    "city": "Moorhead",
+    "state": "MN",
+    "computing": 30,
+    "engineering": 3,
+    "data": 1
+  },
+  {
+    "id": 173920,
+    "name": "Minnesota State University-Mankato",
+    "website": "https://mnsu.edu/",
+    "city": "Mankato",
+    "state": "MN",
+    "computing": 67,
+    "engineering": 121,
+    "data": 0
+  },
+  {
+    "id": 176080,
+    "name": "Mississippi State University",
+    "website": "https://www.msstate.edu/",
+    "city": "Mississippi State",
+    "state": "MS",
+    "computing": 110,
+    "engineering": 672,
+    "data": 1
+  },
+  {
+    "id": 178341,
+    "name": "Missouri Southern State University",
+    "website": "https://www.mssu.edu/",
+    "city": "Joplin",
+    "state": "MO",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 179566,
+    "name": "Missouri State University-Springfield",
+    "website": "https://www.missouristate.edu/",
+    "city": "Springfield",
+    "state": "MO",
+    "computing": 162,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 178411,
+    "name": "Missouri University of Science and Technology",
+    "website": "https://www.mst.edu/",
+    "city": "Rolla",
+    "state": "MO",
+    "computing": 162,
+    "engineering": 779,
+    "data": 0
+  },
+  {
+    "id": 178387,
+    "name": "Missouri Western State University",
+    "website": "https://www.missouriwestern.edu/",
+    "city": "Saint Joseph",
+    "state": "MO",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 185572,
+    "name": "Monmouth University",
+    "website": "https://www.monmouth.edu/",
+    "city": "West Long Branch",
+    "state": "NJ",
+    "computing": 22,
+    "engineering": 8,
+    "data": 0
+  },
+  {
+    "id": 180461,
+    "name": "Montana State University",
+    "website": "https://www.montana.edu/",
+    "city": "Bozeman",
+    "state": "MT",
+    "computing": 99,
+    "engineering": 379,
+    "data": 0
+  },
+  {
+    "id": 180416,
+    "name": "Montana Technological University",
+    "website": "https://www.mtech.edu/",
+    "city": "Butte",
+    "state": "MT",
+    "computing": 17,
+    "engineering": 126,
+    "data": 0
+  },
+  {
+    "id": 185590,
+    "name": "Montclair State University",
+    "website": "https://www.montclair.edu/",
+    "city": "Montclair",
+    "state": "NJ",
+    "computing": 124,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 199032,
+    "name": "Montreat College",
+    "website": "https://www.montreat.edu/",
+    "city": "Montreat",
+    "state": "NC",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 214157,
+    "name": "Moravian University",
+    "website": "https://www.moravian.edu/",
+    "city": "Bethlehem",
+    "state": "PA",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 157386,
+    "name": "Morehead State University",
+    "website": "https://www.moreheadstate.edu/",
+    "city": "Morehead",
+    "state": "KY",
+    "computing": 17,
+    "engineering": 21,
+    "data": 0
+  },
+  {
+    "id": 140553,
+    "name": "Morehouse College",
+    "website": "https://www.morehouse.edu/",
+    "city": "Atlanta",
+    "state": "GA",
+    "computing": 9,
+    "engineering": 8,
+    "data": 0
+  },
+  {
+    "id": 163453,
+    "name": "Morgan State University",
+    "website": "https://www.morgan.edu/",
+    "city": "Baltimore",
+    "state": "MD",
+    "computing": 75,
+    "engineering": 84,
+    "data": 3
+  },
+  {
+    "id": 166939,
+    "name": "Mount Holyoke College",
+    "website": "https://www.mtholyoke.edu/",
+    "city": "South Hadley",
+    "state": "MA",
+    "computing": 39,
+    "engineering": 0,
+    "data": 15
+  },
+  {
+    "id": 163462,
+    "name": "Mount St. Mary's University",
+    "website": "https://msmary.edu/",
+    "city": "Emmitsburg",
+    "state": "MD",
+    "computing": 47,
+    "engineering": 0,
+    "data": 2
+  },
+  {
+    "id": 214175,
+    "name": "Muhlenberg College",
+    "website": "https://www.muhlenberg.edu/",
+    "city": "Allentown",
+    "state": "PA",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 157401,
+    "name": "Murray State University",
+    "website": "https://www.murraystate.edu/",
+    "city": "Murray",
+    "state": "KY",
+    "computing": 64,
+    "engineering": 31,
+    "data": 0
+  },
+  {
+    "id": 204264,
+    "name": "Muskingum University",
+    "website": "https://www.muskingum.edu/",
+    "city": "New Concord",
+    "state": "OH",
+    "computing": 6,
+    "engineering": 7,
+    "data": 0
+  },
+  {
+    "id": 147536,
+    "name": "National Louis University",
+    "website": "https://www.nl.edu/",
+    "city": "Chicago",
+    "state": "IL",
+    "computing": 52,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 119605,
+    "name": "National University",
+    "website": "https://www.nu.edu/",
+    "city": "San Diego",
+    "state": "CA",
+    "computing": 53,
+    "engineering": 20,
+    "data": 0
+  },
+  {
+    "id": 214272,
+    "name": "Neumann University",
+    "website": "https://www.neumann.edu/",
+    "city": "Aston",
+    "state": "PA",
+    "computing": 13,
+    "engineering": 1,
+    "data": 0
+  },
+  {
+    "id": 182980,
+    "name": "New England College",
+    "website": "https://www.nec.edu/",
+    "city": "Henniker",
+    "state": "NH",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 217305,
+    "name": "New England Institute of Technology",
+    "website": "https://www.neit.edu/",
+    "city": "East Greenwich",
+    "state": "RI",
+    "computing": 40,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 185129,
+    "name": "New Jersey City University",
+    "website": "https://www.njcu.edu/",
+    "city": "Jersey City",
+    "state": "NJ",
+    "computing": 78,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 185828,
+    "name": "New Jersey Institute of Technology",
+    "website": "https://www.njit.edu/",
+    "city": "Newark",
+    "state": "NJ",
+    "computing": 526,
+    "engineering": 597,
+    "data": 27
+  },
+  {
+    "id": 187967,
+    "name": "New Mexico Institute of Mining and Technology",
+    "website": "https://www.nmt.edu/",
+    "city": "Socorro",
+    "state": "NM",
+    "computing": 22,
+    "engineering": 120,
+    "data": 0
+  },
+  {
+    "id": 188030,
+    "name": "New Mexico State University-Main Campus",
+    "website": "https://www.nmsu.edu/",
+    "city": "Las Cruces",
+    "state": "NM",
+    "computing": 150,
+    "engineering": 283,
+    "data": 0
+  },
+  {
+    "id": 194091,
+    "name": "New York Institute of Technology",
+    "website": "https://www.nyit.edu/",
+    "city": "Old Westbury",
+    "state": "NY",
+    "computing": 105,
+    "engineering": 53,
+    "data": 0
+  },
+  {
+    "id": 193900,
+    "name": "New York University",
+    "website": "https://www.nyu.edu/",
+    "city": "New York",
+    "state": "NY",
+    "computing": 748,
+    "engineering": 262,
+    "data": 159
+  },
+  {
+    "id": 193973,
+    "name": "Niagara University",
+    "website": "https://www.niagara.edu/",
+    "city": "Niagara University",
+    "state": "NY",
+    "computing": 18,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 232937,
+    "name": "Norfolk State University",
+    "website": "https://www.nsu.edu/",
+    "city": "Norfolk",
+    "state": "VA",
+    "computing": 33,
+    "engineering": 21,
+    "data": 0
+  },
+  {
+    "id": 461795,
+    "name": "North American University",
+    "website": "https://www.na.edu/",
+    "city": "Stafford",
+    "state": "TX",
+    "computing": 24,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 199102,
+    "name": "North Carolina A & T State University",
+    "website": "https://www.ncat.edu/",
+    "city": "Greensboro",
+    "state": "NC",
+    "computing": 151,
+    "engineering": 349,
+    "data": 0
+  },
+  {
+    "id": 199157,
+    "name": "North Carolina Central University",
+    "website": "https://www.nccu.edu/",
+    "city": "Durham",
+    "state": "NC",
+    "computing": 23,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 199193,
+    "name": "North Carolina State University at Raleigh",
+    "website": "https://www.ncsu.edu/",
+    "city": "Raleigh",
+    "state": "NC",
+    "computing": 373,
+    "engineering": 1598,
+    "data": 0
+  },
+  {
+    "id": 199209,
+    "name": "North Carolina Wesleyan University",
+    "website": "https://www.ncwu.edu/",
+    "city": "Rocky Mount",
+    "state": "NC",
+    "computing": 24,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 147660,
+    "name": "North Central College",
+    "website": "https://northcentralcollege.edu/",
+    "city": "Naperville",
+    "state": "IL",
+    "computing": 21,
+    "engineering": 28,
+    "data": 0
+  },
+  {
+    "id": 200332,
+    "name": "North Dakota State University-Main Campus",
+    "website": "https://www.ndsu.edu/",
+    "city": "Fargo",
+    "state": "ND",
+    "computing": 77,
+    "engineering": 280,
+    "data": 0
+  },
+  {
+    "id": 236072,
+    "name": "North Seattle College",
+    "website": "https://www.northseattle.edu/",
+    "city": "Seattle",
+    "state": "WA",
+    "computing": 26,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 147776,
+    "name": "Northeastern Illinois University",
+    "website": "https://www.neiu.edu/",
+    "city": "Chicago",
+    "state": "IL",
+    "computing": 91,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 207263,
+    "name": "Northeastern State University",
+    "website": "https://www.nsuok.edu/",
+    "city": "Tahlequah",
+    "state": "OK",
+    "computing": 45,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 167358,
+    "name": "Northeastern University",
+    "website": "https://www.northeastern.edu/",
+    "city": "Boston",
+    "state": "MA",
+    "computing": 762,
+    "engineering": 844,
+    "data": 0
+  },
+  {
+    "id": 105330,
+    "name": "Northern Arizona University",
+    "website": "https://nau.edu/",
+    "city": "Flagstaff",
+    "state": "AZ",
+    "computing": 100,
+    "engineering": 180,
+    "data": 6
+  },
+  {
+    "id": 147703,
+    "name": "Northern Illinois University",
+    "website": "https://www.niu.edu/",
+    "city": "Dekalb",
+    "state": "IL",
+    "computing": 120,
+    "engineering": 195,
+    "data": 0
+  },
+  {
+    "id": 157447,
+    "name": "Northern Kentucky University",
+    "website": "https://www.nku.edu/",
+    "city": "Highland Heights",
+    "state": "KY",
+    "computing": 143,
+    "engineering": 0,
+    "data": 5
+  },
+  {
+    "id": 171456,
+    "name": "Northern Michigan University",
+    "website": "https://www.nmu.edu/",
+    "city": "Marquette",
+    "state": "MI",
+    "computing": 23,
+    "engineering": 1,
+    "data": 5
+  },
+  {
+    "id": 178624,
+    "name": "Northwest Missouri State University",
+    "website": "https://www.nwmissouri.edu/",
+    "city": "Maryville",
+    "state": "MO",
+    "computing": 70,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 142461,
+    "name": "Northwest Nazarene University",
+    "website": "https://www.nnu.edu/",
+    "city": "Nampa",
+    "state": "ID",
+    "computing": 11,
+    "engineering": 12,
+    "data": 0
+  },
+  {
+    "id": 160038,
+    "name": "Northwestern State University of Louisiana",
+    "website": "https://www.nsula.edu/",
+    "city": "Natchitoches",
+    "state": "LA",
+    "computing": 22,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 171492,
+    "name": "Northwood University",
+    "website": "https://www.northwood.edu/",
+    "city": "Midland",
+    "state": "MI",
+    "computing": 37,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 230995,
+    "name": "Norwich University",
+    "website": "https://www.norwich.edu/",
+    "city": "Northfield",
+    "state": "VT",
+    "computing": 90,
+    "engineering": 54,
+    "data": 1
+  },
+  {
+    "id": 136215,
+    "name": "Nova Southeastern University",
+    "website": "https://www.nova.edu/",
+    "city": "Fort Lauderdale",
+    "state": "FL",
+    "computing": 39,
+    "engineering": 9,
+    "data": 0
+  },
+  {
+    "id": 171571,
+    "name": "Oakland University",
+    "website": "https://www.oakland.edu/",
+    "city": "Rochester Hills",
+    "state": "MI",
+    "computing": 158,
+    "engineering": 252,
+    "data": 0
+  },
+  {
+    "id": 204501,
+    "name": "Oberlin College",
+    "website": "https://www.oberlin.edu/",
+    "city": "Oberlin",
+    "state": "OH",
+    "computing": 28,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 120254,
+    "name": "Occidental College",
+    "website": "https://www.oxy.edu/",
+    "city": "Los Angeles",
+    "state": "CA",
+    "computing": 26,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 204635,
+    "name": "Ohio Northern University",
+    "website": "https://www.onu.edu/",
+    "city": "Ada",
+    "state": "OH",
+    "computing": 16,
+    "engineering": 102,
+    "data": 1
+  },
+  {
+    "id": 204796,
+    "name": "Ohio State University-Main Campus",
+    "website": "https://www.osu.edu/",
+    "city": "Columbus",
+    "state": "OH",
+    "computing": 138,
+    "engineering": 1724,
+    "data": 0
+  },
+  {
+    "id": 204857,
+    "name": "Ohio University-Main Campus",
+    "website": "https://www.ohio.edu/",
+    "city": "Athens",
+    "state": "OH",
+    "computing": 57,
+    "engineering": 205,
+    "data": 49
+  },
+  {
+    "id": 207324,
+    "name": "Oklahoma Christian University",
+    "website": "https://www.oc.edu/",
+    "city": "Edmond",
+    "state": "OK",
+    "computing": 23,
+    "engineering": 24,
+    "data": 0
+  },
+  {
+    "id": 207564,
+    "name": "Oklahoma State University Institute of Technology",
+    "website": "https://osuit.edu/",
+    "city": "Okmulgee",
+    "state": "OK",
+    "computing": 52,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 207388,
+    "name": "Oklahoma State University-Main Campus",
+    "website": "https://www.okstate.edu/",
+    "city": "Stillwater",
+    "state": "OK",
+    "computing": 171,
+    "engineering": 562,
+    "data": 0
+  },
+  {
+    "id": 232982,
+    "name": "Old Dominion University",
+    "website": "https://www.odu.edu/",
+    "city": "Norfolk",
+    "state": "VA",
+    "computing": 365,
+    "engineering": 190,
+    "data": 0
+  },
+  {
+    "id": 147828,
+    "name": "Olivet Nazarene University",
+    "website": "https://www.olivet.edu/",
+    "city": "Bourbonnais",
+    "state": "IL",
+    "computing": 24,
+    "engineering": 35,
+    "data": 2
+  },
+  {
+    "id": 207582,
+    "name": "Oral Roberts University",
+    "website": "https://oru.edu/",
+    "city": "Tulsa",
+    "state": "OK",
+    "computing": 16,
+    "engineering": 27,
+    "data": 1
+  },
+  {
+    "id": 209506,
+    "name": "Oregon Institute of Technology",
+    "website": "https://www.oit.edu/",
+    "city": "Klamath Falls",
+    "state": "OR",
+    "computing": 51,
+    "engineering": 132,
+    "data": 0
+  },
+  {
+    "id": 209542,
+    "name": "Oregon State University",
+    "website": "https://oregonstate.edu/",
+    "city": "Corvallis",
+    "state": "OR",
+    "computing": 977,
+    "engineering": 1016,
+    "data": 0
+  },
+  {
+    "id": 204936,
+    "name": "Otterbein University",
+    "website": "https://www.otterbein.edu/",
+    "city": "Westerville",
+    "state": "OH",
+    "computing": 7,
+    "engineering": 15,
+    "data": 0
+  },
+  {
+    "id": 227331,
+    "name": "Our Lady of the Lake University",
+    "website": "https://www.ollusa.edu/",
+    "city": "San Antonio",
+    "state": "TX",
+    "computing": 18,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 194310,
+    "name": "Pace University",
+    "website": "https://www.pace.edu/",
+    "city": "New York",
+    "state": "NY",
+    "computing": 102,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 236230,
+    "name": "Pacific Lutheran University",
+    "website": "https://www.plu.edu/",
+    "city": "Tacoma",
+    "state": "WA",
+    "computing": 23,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 136358,
+    "name": "Palm Beach State College",
+    "website": "https://www.palmbeachstate.edu/",
+    "city": "Lake Worth",
+    "state": "FL",
+    "computing": 79,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 178721,
+    "name": "Park University",
+    "website": "https://www.park.edu/",
+    "city": "Parkville",
+    "state": "MO",
+    "computing": 122,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 214883,
+    "name": "Peirce College",
+    "website": "https://www.peirce.edu/",
+    "city": "Philadelphia",
+    "state": "PA",
+    "computing": 21,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 366252,
+    "name": "Pennsylvania College of Technology",
+    "website": "https://www.pct.edu/",
+    "city": "Williamsport",
+    "state": "PA",
+    "computing": 35,
+    "engineering": 19,
+    "data": 0
+  },
+  {
+    "id": 214777,
+    "name": "Pennsylvania State University-Main Campus",
+    "website": "https://www.psu.edu/",
+    "city": "University Park",
+    "state": "PA",
+    "computing": 1219,
+    "engineering": 1620,
+    "data": 122
+  },
+  {
+    "id": 498571,
+    "name": "Pennsylvania Western University",
+    "website": "https://www.pennwest.edu/",
+    "city": "California",
+    "state": "PA",
+    "computing": 60,
+    "engineering": 17,
+    "data": 0
+  },
+  {
+    "id": 136473,
+    "name": "Pensacola State College",
+    "website": "https://www.pensacolastate.edu/",
+    "city": "Pensacola",
+    "state": "FL",
+    "computing": 30,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 155681,
+    "name": "Pittsburg State University",
+    "website": "https://www.pittstate.edu/",
+    "city": "Pittsburg",
+    "state": "KS",
+    "computing": 27,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 121309,
+    "name": "Point Loma Nazarene University",
+    "website": "https://www.pointloma.edu/",
+    "city": "San Diego",
+    "state": "CA",
+    "computing": 32,
+    "engineering": 10,
+    "data": 0
+  },
+  {
+    "id": 215442,
+    "name": "Point Park University",
+    "website": "https://www.pointpark.edu/",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "computing": 6,
+    "engineering": 9,
+    "data": 0
+  },
+  {
+    "id": 209807,
+    "name": "Portland State University",
+    "website": "https://www.pdx.edu/",
+    "city": "Portland",
+    "state": "OR",
+    "computing": 191,
+    "engineering": 183,
+    "data": 17
+  },
+  {
+    "id": 227526,
+    "name": "Prairie View A & M University",
+    "website": "https://www.pvamu.edu/",
+    "city": "Prairie View",
+    "state": "TX",
+    "computing": 37,
+    "engineering": 115,
+    "data": 0
+  },
+  {
+    "id": 217402,
+    "name": "Providence College",
+    "website": "https://www.providence.edu/",
+    "city": "Providence",
+    "state": "RI",
+    "computing": 19,
+    "engineering": 2,
+    "data": 0
+  },
+  {
+    "id": 151102,
+    "name": "Purdue University Fort Wayne",
+    "website": "https://www.pfw.edu/",
+    "city": "Fort Wayne",
+    "state": "IN",
+    "computing": 56,
+    "engineering": 69,
+    "data": 4
+  },
+  {
+    "id": 489779,
+    "name": "Purdue University Global",
+    "website": "https://www.purdueglobal.edu/",
+    "city": "West Lafayette",
+    "state": "IN",
+    "computing": 789,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 490805,
+    "name": "Purdue University Northwest",
+    "website": "https://www.pnw.edu/",
+    "city": "Hammond",
+    "state": "IN",
+    "computing": 82,
+    "engineering": 114,
+    "data": 0
+  },
+  {
+    "id": 243780,
+    "name": "Purdue University-Main Campus",
+    "website": "https://www.purdue.edu/",
+    "city": "West Lafayette",
+    "state": "IN",
+    "computing": 926,
+    "engineering": 2413,
+    "data": 0
+  },
+  {
+    "id": 130226,
+    "name": "Quinnipiac University",
+    "website": "https://www.qu.edu/",
+    "city": "Hamden",
+    "state": "CT",
+    "computing": 44,
+    "engineering": 54,
+    "data": 19
+  },
+  {
+    "id": 233277,
+    "name": "Radford University",
+    "website": "https://www.radford.edu/",
+    "city": "Radford",
+    "state": "VA",
+    "computing": 36,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 186201,
+    "name": "Ramapo College of New Jersey",
+    "website": "https://www.ramapo.edu/",
+    "city": "Mahwah",
+    "state": "NJ",
+    "computing": 67,
+    "engineering": 0,
+    "data": 7
+  },
+  {
+    "id": 233295,
+    "name": "Randolph-Macon College",
+    "website": "https://www.rmc.edu/",
+    "city": "Ashland",
+    "state": "VA",
+    "computing": 20,
+    "engineering": 14,
+    "data": 0
+  },
+  {
+    "id": 209922,
+    "name": "Reed College",
+    "website": "https://www.reed.edu/",
+    "city": "Portland",
+    "state": "OR",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 231651,
+    "name": "Regent University",
+    "website": "https://www.regent.edu/",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "computing": 30,
+    "engineering": 3,
+    "data": 1
+  },
+  {
+    "id": 127918,
+    "name": "Regis University",
+    "website": "https://www.regis.edu/",
+    "city": "Denver",
+    "state": "CO",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 194824,
+    "name": "Rensselaer Polytechnic Institute",
+    "website": "https://www.rpi.edu/",
+    "city": "Troy",
+    "state": "NY",
+    "computing": 260,
+    "engineering": 539,
+    "data": 0
+  },
+  {
+    "id": 236382,
+    "name": "Renton Technical College",
+    "website": "https://www.rtc.edu/",
+    "city": "Renton",
+    "state": "WA",
+    "computing": 19,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 217420,
+    "name": "Rhode Island College",
+    "website": "https://www.ric.edu/",
+    "city": "Providence",
+    "state": "RI",
+    "computing": 39,
+    "engineering": 0,
+    "data": 4
+  },
+  {
+    "id": 217493,
+    "name": "Rhode Island School of Design",
+    "website": "https://www.risd.edu/",
+    "city": "Providence",
+    "state": "RI",
+    "computing": 61,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 221351,
+    "name": "Rhodes College",
+    "website": "https://www.rhodes.edu/",
+    "city": "Memphis",
+    "state": "TN",
+    "computing": 36,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 186283,
+    "name": "Rider University",
+    "website": "https://www.rider.edu/",
+    "city": "Lawrenceville",
+    "state": "NJ",
+    "computing": 50,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 215655,
+    "name": "Robert Morris University",
+    "website": "https://www.rmu.edu/",
+    "city": "Moon Township",
+    "state": "PA",
+    "computing": 42,
+    "engineering": 52,
+    "data": 0
+  },
+  {
+    "id": 195003,
+    "name": "Rochester Institute of Technology",
+    "website": "https://www.rit.edu/",
+    "city": "Rochester",
+    "state": "NY",
+    "computing": 585,
+    "engineering": 534,
+    "data": 0
+  },
+  {
+    "id": 179043,
+    "name": "Rockhurst University",
+    "website": "https://www.rockhurst.edu/",
+    "city": "Kansas City",
+    "state": "MO",
+    "computing": 3,
+    "engineering": 17,
+    "data": 8
+  },
+  {
+    "id": 217518,
+    "name": "Roger Williams University",
+    "website": "https://www.rwu.edu/",
+    "city": "Bristol",
+    "state": "RI",
+    "computing": 39,
+    "engineering": 46,
+    "data": 0
+  },
+  {
+    "id": 136950,
+    "name": "Rollins College",
+    "website": "https://www.rollins.edu/",
+    "city": "Winter Park",
+    "state": "FL",
+    "computing": 19,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 148487,
+    "name": "Roosevelt University",
+    "website": "https://www.roosevelt.edu/",
+    "city": "Chicago",
+    "state": "IL",
+    "computing": 24,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 152318,
+    "name": "Rose-Hulman Institute of Technology",
+    "website": "https://www.rose-hulman.edu/",
+    "city": "Terre Haute",
+    "state": "IN",
+    "computing": 97,
+    "engineering": 308,
+    "data": 0
+  },
+  {
+    "id": 184782,
+    "name": "Rowan University",
+    "website": "https://www.rowan.edu/",
+    "city": "Glassboro",
+    "state": "NJ",
+    "computing": 297,
+    "engineering": 309,
+    "data": 0
+  },
+  {
+    "id": 186380,
+    "name": "Rutgers University-New Brunswick",
+    "website": "https://newbrunswick.rutgers.edu/",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "computing": 1131,
+    "engineering": 825,
+    "data": 5
+  },
+  {
+    "id": 196121,
+    "name": "SUNY Brockport",
+    "website": "https://www.brockport.edu/",
+    "city": "Brockport",
+    "state": "NY",
+    "computing": 47,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 196130,
+    "name": "SUNY Buffalo State University",
+    "website": "https://suny.buffalostate.edu/",
+    "city": "Buffalo",
+    "state": "NY",
+    "computing": 55,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 196033,
+    "name": "SUNY College of Agriculture and Technology at Cobleskill",
+    "website": "https://www.cobleskill.edu/",
+    "city": "Cobleskill",
+    "state": "NY",
+    "computing": 17,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 196103,
+    "name": "SUNY College of Environmental Science and Forestry",
+    "website": "https://www.esf.edu/",
+    "city": "Syracuse",
+    "state": "NY",
+    "computing": 0,
+    "engineering": 61,
+    "data": 0
+  },
+  {
+    "id": 196006,
+    "name": "SUNY College of Technology at Alfred",
+    "website": "https://www.alfredstate.edu/",
+    "city": "Alfred",
+    "state": "NY",
+    "computing": 30,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 196015,
+    "name": "SUNY College of Technology at Canton",
+    "website": "https://www.canton.edu/",
+    "city": "Canton",
+    "state": "NY",
+    "computing": 94,
+    "engineering": 3,
+    "data": 0
+  },
+  {
+    "id": 196291,
+    "name": "SUNY Maritime College",
+    "website": "https://www.sunymaritime.edu/",
+    "city": "Throggs Neck",
+    "state": "NY",
+    "computing": 0,
+    "engineering": 128,
+    "data": 0
+  },
+  {
+    "id": 196237,
+    "name": "SUNY Old Westbury",
+    "website": "https://www.oldwestbury.edu/",
+    "city": "Old Westbury",
+    "state": "NY",
+    "computing": 28,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 196185,
+    "name": "SUNY Oneonta",
+    "website": "https://suny.oneonta.edu/",
+    "city": "Oneonta",
+    "state": "NY",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 196112,
+    "name": "SUNY Polytechnic Institute",
+    "website": "https://www.sunypoly.edu/",
+    "city": "Utica",
+    "state": "NY",
+    "computing": 91,
+    "engineering": 50,
+    "data": 0
+  },
+  {
+    "id": 196158,
+    "name": "SUNY at Fredonia",
+    "website": "https://www.fredonia.edu/",
+    "city": "Fredonia",
+    "state": "NY",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 130253,
+    "name": "Sacred Heart University",
+    "website": "https://www.sacredheart.edu/",
+    "city": "Fairfield",
+    "state": "CT",
+    "computing": 18,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 172051,
+    "name": "Saginaw Valley State University",
+    "website": "https://www.svsu.edu/",
+    "city": "University Center",
+    "state": "MI",
+    "computing": 52,
+    "engineering": 49,
+    "data": 0
+  },
+  {
+    "id": 154235,
+    "name": "Saint Ambrose University",
+    "website": "https://www.sau.edu/",
+    "city": "Davenport",
+    "state": "IA",
+    "computing": 18,
+    "engineering": 13,
+    "data": 2
+  },
+  {
+    "id": 174783,
+    "name": "Saint Cloud State University",
+    "website": "https://www.stcloudstate.edu/",
+    "city": "Saint Cloud",
+    "state": "MN",
+    "computing": 95,
+    "engineering": 89,
+    "data": 0
+  },
+  {
+    "id": 227845,
+    "name": "Saint Edward's University",
+    "website": "https://www.stedwards.edu/",
+    "city": "Austin",
+    "state": "TX",
+    "computing": 23,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 215743,
+    "name": "Saint Francis University",
+    "website": "https://www.francis.edu/",
+    "city": "Loretto",
+    "state": "PA",
+    "computing": 17,
+    "engineering": 12,
+    "data": 3
+  },
+  {
+    "id": 174792,
+    "name": "Saint Johns University",
+    "website": "https://csbsju.edu/",
+    "city": "Collegeville",
+    "state": "MN",
+    "computing": 24,
+    "engineering": 0,
+    "data": 1
+  },
+  {
+    "id": 215770,
+    "name": "Saint Joseph's University - Philadelphia",
+    "website": "https://www.sju.edu/",
+    "city": "Philadelphia",
+    "state": "PA",
+    "computing": 19,
+    "engineering": 0,
+    "data": 2
+  },
+  {
+    "id": 137032,
+    "name": "Saint Leo University",
+    "website": "https://www.saintleo.edu/",
+    "city": "Saint Leo",
+    "state": "FL",
+    "computing": 115,
+    "engineering": 6,
+    "data": 0
+  },
+  {
+    "id": 179159,
+    "name": "Saint Louis University",
+    "website": "https://www.slu.edu/",
+    "city": "Saint Louis",
+    "state": "MO",
+    "computing": 52,
+    "engineering": 97,
+    "data": 6
+  },
+  {
+    "id": 236452,
+    "name": "Saint Martin's University",
+    "website": "https://www.stmartin.edu/",
+    "city": "Lacey",
+    "state": "WA",
+    "computing": 14,
+    "engineering": 23,
+    "data": 0
+  },
+  {
+    "id": 174817,
+    "name": "Saint Mary's University of Minnesota",
+    "website": "https://www.smumn.edu/",
+    "city": "Winona",
+    "state": "MN",
+    "computing": 21,
+    "engineering": 0,
+    "data": 24
+  },
+  {
+    "id": 231059,
+    "name": "Saint Michael's College",
+    "website": "https://www.smcvt.edu/",
+    "city": "Colchester",
+    "state": "VT",
+    "computing": 9,
+    "engineering": 8,
+    "data": 0
+  },
+  {
+    "id": 186432,
+    "name": "Saint Peter's University",
+    "website": "https://www.saintpeters.edu/",
+    "city": "Jersey City",
+    "state": "NJ",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 215798,
+    "name": "Saint Vincent College",
+    "website": "https://www.stvincent.edu/",
+    "city": "Latrobe",
+    "state": "PA",
+    "computing": 20,
+    "engineering": 15,
+    "data": 1
+  },
+  {
+    "id": 148627,
+    "name": "Saint Xavier University",
+    "website": "https://www.sxu.edu/",
+    "city": "Chicago",
+    "state": "IL",
+    "computing": 32,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 167729,
+    "name": "Salem State University",
+    "website": "https://www.salemstate.edu/",
+    "city": "Salem",
+    "state": "MA",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 163851,
+    "name": "Salisbury University",
+    "website": "https://www.salisbury.edu/",
+    "city": "Salisbury",
+    "state": "MD",
+    "computing": 84,
+    "engineering": 0,
+    "data": 9
+  },
+  {
+    "id": 227881,
+    "name": "Sam Houston State University",
+    "website": "https://www.shsu.edu/",
+    "city": "Huntsville",
+    "state": "TX",
+    "computing": 58,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 102049,
+    "name": "Samford University",
+    "website": "https://www.samford.edu/",
+    "city": "Birmingham",
+    "state": "AL",
+    "computing": 16,
+    "engineering": 2,
+    "data": 0
+  },
+  {
+    "id": 122409,
+    "name": "San Diego State University",
+    "website": "https://www.sdsu.edu/",
+    "city": "San Diego",
+    "state": "CA",
+    "computing": 219,
+    "engineering": 635,
+    "data": 0
+  },
+  {
+    "id": 122597,
+    "name": "San Francisco State University",
+    "website": "https://www.sfsu.edu/",
+    "city": "San Francisco",
+    "state": "CA",
+    "computing": 365,
+    "engineering": 201,
+    "data": 0
+  },
+  {
+    "id": 122755,
+    "name": "San Jose State University",
+    "website": "https://www.sjsu.edu/",
+    "city": "San Jose",
+    "state": "CA",
+    "computing": 234,
+    "engineering": 788,
+    "data": 0
+  },
+  {
+    "id": 122931,
+    "name": "Santa Clara University",
+    "website": "https://www.scu.edu/",
+    "city": "Santa Clara",
+    "state": "CA",
+    "computing": 92,
+    "engineering": 200,
+    "data": 0
+  },
+  {
+    "id": 137096,
+    "name": "Santa Fe College",
+    "website": "https://www.sfcollege.edu/",
+    "city": "Gainesville",
+    "state": "FL",
+    "computing": 42,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 140951,
+    "name": "Savannah College of Art and Design",
+    "website": "https://www.scad.edu/",
+    "city": "Savannah",
+    "state": "GA",
+    "computing": 0,
+    "engineering": 67,
+    "data": 0
+  },
+  {
+    "id": 140960,
+    "name": "Savannah State University",
+    "website": "https://www.savannahstate.edu/",
+    "city": "Savannah",
+    "state": "GA",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 228042,
+    "name": "Schreiner University",
+    "website": "https://schreiner.edu/",
+    "city": "Kerrville",
+    "state": "TX",
+    "computing": 9,
+    "engineering": 9,
+    "data": 0
+  },
+  {
+    "id": 236577,
+    "name": "Seattle Pacific University",
+    "website": "https://spu.edu/",
+    "city": "Seattle",
+    "state": "WA",
+    "computing": 26,
+    "engineering": 22,
+    "data": 0
+  },
+  {
+    "id": 236595,
+    "name": "Seattle University",
+    "website": "https://www.seattleu.edu/",
+    "city": "Seattle",
+    "state": "WA",
+    "computing": 91,
+    "engineering": 44,
+    "data": 0
+  },
+  {
+    "id": 137209,
+    "name": "Seminole State College of Florida",
+    "website": "https://www.seminolestate.edu/",
+    "city": "Sanford",
+    "state": "FL",
+    "computing": 95,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 186584,
+    "name": "Seton Hall University",
+    "website": "https://www.shu.edu/",
+    "city": "South Orange",
+    "state": "NJ",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 215947,
+    "name": "Seton Hill University",
+    "website": "https://www.setonhill.edu/",
+    "city": "Greensburg",
+    "state": "PA",
+    "computing": 24,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 205443,
+    "name": "Shawnee State University",
+    "website": "https://www.shawnee.edu/",
+    "city": "Portsmouth",
+    "state": "OH",
+    "computing": 31,
+    "engineering": 1,
+    "data": 0
+  },
+  {
+    "id": 233541,
+    "name": "Shenandoah University",
+    "website": "https://www.su.edu/",
+    "city": "Winchester",
+    "state": "VA",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 237792,
+    "name": "Shepherd University",
+    "website": "https://www.shepherd.edu/",
+    "city": "Shepherdstown",
+    "state": "WV",
+    "computing": 20,
+    "engineering": 3,
+    "data": 0
+  },
+  {
+    "id": 216010,
+    "name": "Shippensburg University of Pennsylvania",
+    "website": "https://www.ship.edu/",
+    "city": "Shippensburg",
+    "state": "PA",
+    "computing": 13,
+    "engineering": 43,
+    "data": 0
+  },
+  {
+    "id": 195474,
+    "name": "Siena College",
+    "website": "https://www.siena.edu/",
+    "city": "Loudonville",
+    "state": "NY",
+    "computing": 22,
+    "engineering": 15,
+    "data": 2
+  },
+  {
+    "id": 172264,
+    "name": "Siena Heights University",
+    "website": "https://www.sienaheights.edu/",
+    "city": "Adrian",
+    "state": "MI",
+    "computing": 11,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 167783,
+    "name": "Simmons University",
+    "website": "https://www.simmons.edu/",
+    "city": "Boston",
+    "state": "MA",
+    "computing": 22,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 154350,
+    "name": "Simpson College",
+    "website": "https://simpson.edu/",
+    "city": "Indianola",
+    "state": "IA",
+    "computing": 20,
+    "engineering": 2,
+    "data": 0
+  },
+  {
+    "id": 195526,
+    "name": "Skidmore College",
+    "website": "https://www.skidmore.edu/",
+    "city": "Saratoga Springs",
+    "state": "NY",
+    "computing": 23,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 216038,
+    "name": "Slippery Rock University of Pennsylvania",
+    "website": "https://www.sru.edu/",
+    "city": "Slippery Rock",
+    "state": "PA",
+    "computing": 109,
+    "engineering": 36,
+    "data": 0
+  },
+  {
+    "id": 167835,
+    "name": "Smith College",
+    "website": "https://www.smith.edu/",
+    "city": "Northampton",
+    "state": "MA",
+    "computing": 29,
+    "engineering": 40,
+    "data": 21
+  },
+  {
+    "id": 123572,
+    "name": "Sonoma State University",
+    "website": "https://sonoma.edu/",
+    "city": "Rohnert Park",
+    "state": "CA",
+    "computing": 48,
+    "engineering": 23,
+    "data": 0
+  },
+  {
+    "id": 218733,
+    "name": "South Carolina State University",
+    "website": "https://scsu.edu/",
+    "city": "Orangeburg",
+    "state": "SC",
+    "computing": 15,
+    "engineering": 12,
+    "data": 0
+  },
+  {
+    "id": 219347,
+    "name": "South Dakota School of Mines and Technology",
+    "website": "https://www.sdsmt.edu/",
+    "city": "Rapid City",
+    "state": "SD",
+    "computing": 35,
+    "engineering": 264,
+    "data": 0
+  },
+  {
+    "id": 219356,
+    "name": "South Dakota State University",
+    "website": "https://www.sdstate.edu/",
+    "city": "Brookings",
+    "state": "SD",
+    "computing": 11,
+    "engineering": 156,
+    "data": 22
+  },
+  {
+    "id": 409315,
+    "name": "South Texas College",
+    "website": "https://www.southtexascollege.edu/",
+    "city": "McAllen",
+    "state": "TX",
+    "computing": 83,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 179557,
+    "name": "Southeast Missouri State University",
+    "website": "https://www.semo.edu/",
+    "city": "Cape Girardeau",
+    "state": "MO",
+    "computing": 92,
+    "engineering": 9,
+    "data": 0
+  },
+  {
+    "id": 160612,
+    "name": "Southeastern Louisiana University",
+    "website": "https://www.southeastern.edu/",
+    "city": "Hammond",
+    "state": "LA",
+    "computing": 57,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 207847,
+    "name": "Southeastern Oklahoma State University",
+    "website": "https://www.se.edu/",
+    "city": "Durant",
+    "state": "OK",
+    "computing": 23,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 107983,
+    "name": "Southern Arkansas University Main Campus",
+    "website": "https://www.saumag.edu/",
+    "city": "Magnolia",
+    "state": "AR",
+    "computing": 37,
+    "engineering": 29,
+    "data": 0
+  },
+  {
+    "id": 130493,
+    "name": "Southern Connecticut State University",
+    "website": "https://www.southernct.edu/",
+    "city": "New Haven",
+    "state": "CT",
+    "computing": 51,
+    "engineering": 0,
+    "data": 1
+  },
+  {
+    "id": 149231,
+    "name": "Southern Illinois University Edwardsville",
+    "website": "https://www.siue.edu/",
+    "city": "Edwardsville",
+    "state": "IL",
+    "computing": 76,
+    "engineering": 173,
+    "data": 0
+  },
+  {
+    "id": 149222,
+    "name": "Southern Illinois University-Carbondale",
+    "website": "https://siu.edu/",
+    "city": "Carbondale",
+    "state": "IL",
+    "computing": 69,
+    "engineering": 54,
+    "data": 0
+  },
+  {
+    "id": 228246,
+    "name": "Southern Methodist University",
+    "website": "https://www.smu.edu/",
+    "city": "Dallas",
+    "state": "TX",
+    "computing": 85,
+    "engineering": 108,
+    "data": 0
+  },
+  {
+    "id": 206862,
+    "name": "Southern Nazarene University",
+    "website": "https://www.snu.edu/",
+    "city": "Bethany",
+    "state": "OK",
+    "computing": 24,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 183026,
+    "name": "Southern New Hampshire University",
+    "website": "https://www.snhu.edu/",
+    "city": "Manchester",
+    "state": "NH",
+    "computing": 2390,
+    "engineering": 37,
+    "data": 0
+  },
+  {
+    "id": 160621,
+    "name": "Southern University and A & M College",
+    "website": "https://www.subr.edu/",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "computing": 20,
+    "engineering": 56,
+    "data": 0
+  },
+  {
+    "id": 230603,
+    "name": "Southern Utah University",
+    "website": "https://www.suu.edu/",
+    "city": "Cedar City",
+    "state": "UT",
+    "computing": 37,
+    "engineering": 36,
+    "data": 0
+  },
+  {
+    "id": 179326,
+    "name": "Southwest Baptist University",
+    "website": "https://www.sbuniv.edu/",
+    "city": "Bolivar",
+    "state": "MO",
+    "computing": 19,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 175078,
+    "name": "Southwest Minnesota State University",
+    "website": "https://www.smsu.edu/",
+    "city": "Marshall",
+    "state": "MN",
+    "computing": 20,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 155900,
+    "name": "Southwestern College",
+    "website": "https://www.sckans.edu/",
+    "city": "Winfield",
+    "state": "KS",
+    "computing": 47,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 207865,
+    "name": "Southwestern Oklahoma State University",
+    "website": "https://www.swosu.edu/",
+    "city": "Weatherford",
+    "state": "OK",
+    "computing": 30,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 141060,
+    "name": "Spelman College",
+    "website": "https://www.spelman.edu/",
+    "city": "Atlanta",
+    "state": "GA",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 236708,
+    "name": "Spokane Falls Community College",
+    "website": "https://sfcc.spokane.edu/",
+    "city": "Spokane",
+    "state": "WA",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 195216,
+    "name": "St Lawrence University",
+    "website": "https://www.stlawu.edu/",
+    "city": "Canton",
+    "state": "NY",
+    "computing": 13,
+    "engineering": 0,
+    "data": 12
+  },
+  {
+    "id": 137078,
+    "name": "St Petersburg College",
+    "website": "https://www.spcollege.edu/",
+    "city": "St. Petersburg",
+    "state": "FL",
+    "computing": 170,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 195173,
+    "name": "St. Francis College",
+    "website": "https://www.sfc.edu/",
+    "city": "Brooklyn",
+    "state": "NY",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 195720,
+    "name": "St. John Fisher University",
+    "website": "https://www.sjf.edu/",
+    "city": "Rochester",
+    "state": "NY",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 195809,
+    "name": "St. John's University-New York",
+    "website": "https://www.stjohns.edu/",
+    "city": "Queens",
+    "state": "NY",
+    "computing": 96,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 195544,
+    "name": "St. Joseph's University-New York",
+    "website": "https://www.sjny.edu/",
+    "city": "Brooklyn",
+    "state": "NY",
+    "computing": 34,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 163912,
+    "name": "St. Mary's College of Maryland",
+    "website": "https://www.smcm.edu/",
+    "city": "St. Mary's City",
+    "state": "MD",
+    "computing": 19,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 228149,
+    "name": "St. Mary's University",
+    "website": "https://www.stmarytx.edu/",
+    "city": "San Antonio",
+    "state": "TX",
+    "computing": 15,
+    "engineering": 22,
+    "data": 0
+  },
+  {
+    "id": 243744,
+    "name": "Stanford University",
+    "website": "https://www.stanford.edu/",
+    "city": "Stanford",
+    "state": "CA",
+    "computing": 341,
+    "engineering": 305,
+    "data": 4
+  },
+  {
+    "id": 196176,
+    "name": "State University of New York at New Paltz",
+    "website": "https://www.newpaltz.edu/",
+    "city": "New Paltz",
+    "state": "NY",
+    "computing": 54,
+    "engineering": 47,
+    "data": 11
+  },
+  {
+    "id": 196194,
+    "name": "State University of New York at Oswego",
+    "website": "https://www.oswego.edu/",
+    "city": "Oswego",
+    "state": "NY",
+    "computing": 46,
+    "engineering": 19,
+    "data": 0
+  },
+  {
+    "id": 196246,
+    "name": "State University of New York at Plattsburgh",
+    "website": "https://www.plattsburgh.edu/",
+    "city": "Plattsburgh",
+    "state": "NY",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 228431,
+    "name": "Stephen F Austin State University",
+    "website": "https://www.sfasu.edu/",
+    "city": "Nacogdoches",
+    "state": "TX",
+    "computing": 52,
+    "engineering": 9,
+    "data": 4
+  },
+  {
+    "id": 137546,
+    "name": "Stetson University",
+    "website": "https://www.stetson.edu/",
+    "city": "DeLand",
+    "state": "FL",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 186867,
+    "name": "Stevens Institute of Technology",
+    "website": "https://www.stevens.edu/",
+    "city": "Hoboken",
+    "state": "NJ",
+    "computing": 205,
+    "engineering": 375,
+    "data": 0
+  },
+  {
+    "id": 164173,
+    "name": "Stevenson University",
+    "website": "https://www.stevenson.edu/",
+    "city": "Owings Mills",
+    "state": "MD",
+    "computing": 65,
+    "engineering": 3,
+    "data": 0
+  },
+  {
+    "id": 186876,
+    "name": "Stockton University",
+    "website": "https://www.stockton.edu/",
+    "city": "Galloway",
+    "state": "NJ",
+    "computing": 97,
+    "engineering": 0,
+    "data": 10
+  },
+  {
+    "id": 167996,
+    "name": "Stonehill College",
+    "website": "https://www.stonehill.edu/",
+    "city": "Easton",
+    "state": "MA",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 196097,
+    "name": "Stony Brook University",
+    "website": "https://www.stonybrook.edu/",
+    "city": "Stony Brook",
+    "state": "NY",
+    "computing": 390,
+    "engineering": 342,
+    "data": 0
+  },
+  {
+    "id": 168005,
+    "name": "Suffolk University",
+    "website": "https://www.suffolk.edu/",
+    "city": "Boston",
+    "state": "MA",
+    "computing": 55,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 196413,
+    "name": "Syracuse University",
+    "website": "https://www.syracuse.edu/",
+    "city": "Syracuse",
+    "state": "NY",
+    "computing": 240,
+    "engineering": 223,
+    "data": 76
+  },
+  {
+    "id": 102298,
+    "name": "Talladega College",
+    "website": "https://www.talladega.edu/",
+    "city": "Talladega",
+    "state": "AL",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 228529,
+    "name": "Tarleton State University",
+    "website": "https://www.tarleton.edu/",
+    "city": "Stephenville",
+    "state": "TX",
+    "computing": 86,
+    "engineering": 60,
+    "data": 0
+  },
+  {
+    "id": 152530,
+    "name": "Taylor University",
+    "website": "https://www.taylor.edu/",
+    "city": "Upland",
+    "state": "IN",
+    "computing": 16,
+    "engineering": 10,
+    "data": 0
+  },
+  {
+    "id": 216339,
+    "name": "Temple University",
+    "website": "https://www.temple.edu/",
+    "city": "Philadelphia",
+    "state": "PA",
+    "computing": 325,
+    "engineering": 186,
+    "data": 0
+  },
+  {
+    "id": 221838,
+    "name": "Tennessee State University",
+    "website": "https://www.tnstate.edu/",
+    "city": "Nashville",
+    "state": "TN",
+    "computing": 23,
+    "engineering": 42,
+    "data": 0
+  },
+  {
+    "id": 221847,
+    "name": "Tennessee Technological University",
+    "website": "https://www.tntech.edu/",
+    "city": "Cookeville",
+    "state": "TN",
+    "computing": 112,
+    "engineering": 288,
+    "data": 0
+  },
+  {
+    "id": 226152,
+    "name": "Texas A & M International University",
+    "website": "https://www.tamiu.edu/",
+    "city": "Laredo",
+    "state": "TX",
+    "computing": 0,
+    "engineering": 44,
+    "data": 0
+  },
+  {
+    "id": 224147,
+    "name": "Texas A & M University-Corpus Christi",
+    "website": "https://www.tamucc.edu/",
+    "city": "Corpus Christi",
+    "state": "TX",
+    "computing": 42,
+    "engineering": 57,
+    "data": 0
+  },
+  {
+    "id": 483036,
+    "name": "Texas A&M University-Central Texas",
+    "website": "https://tamuct.edu/",
+    "city": "Killeen",
+    "state": "TX",
+    "computing": 71,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 228723,
+    "name": "Texas A&M University-College Station",
+    "website": "https://www.tamu.edu/",
+    "city": "College Station",
+    "state": "TX",
+    "computing": 576,
+    "engineering": 2447,
+    "data": 0
+  },
+  {
+    "id": 228705,
+    "name": "Texas A&M University-Kingsville",
+    "website": "https://www.tamuk.edu/",
+    "city": "Kingsville",
+    "state": "TX",
+    "computing": 25,
+    "engineering": 147,
+    "data": 0
+  },
+  {
+    "id": 459949,
+    "name": "Texas A&M University-San Antonio",
+    "website": "https://www.tamusa.edu/",
+    "city": "San Antonio",
+    "state": "TX",
+    "computing": 22,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 224545,
+    "name": "Texas A&M University-Texarkana",
+    "website": "https://www.tamut.edu/",
+    "city": "Texarkana",
+    "state": "TX",
+    "computing": 16,
+    "engineering": 25,
+    "data": 0
+  },
+  {
+    "id": 228875,
+    "name": "Texas Christian University",
+    "website": "https://www.tcu.edu/",
+    "city": "Fort Worth",
+    "state": "TX",
+    "computing": 67,
+    "engineering": 49,
+    "data": 0
+  },
+  {
+    "id": 229063,
+    "name": "Texas Southern University",
+    "website": "https://www.tsu.edu/",
+    "city": "Houston",
+    "state": "TX",
+    "computing": 25,
+    "engineering": 29,
+    "data": 0
+  },
+  {
+    "id": 228459,
+    "name": "Texas State University",
+    "website": "https://www.txst.edu/",
+    "city": "San Marcos",
+    "state": "TX",
+    "computing": 337,
+    "engineering": 166,
+    "data": 0
+  },
+  {
+    "id": 229115,
+    "name": "Texas Tech University",
+    "website": "https://www.ttu.edu/",
+    "city": "Lubbock",
+    "state": "TX",
+    "computing": 294,
+    "engineering": 681,
+    "data": 0
+  },
+  {
+    "id": 229179,
+    "name": "Texas Woman's University",
+    "website": "https://www.twu.edu/",
+    "city": "Denton",
+    "state": "TX",
+    "computing": 35,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 131283,
+    "name": "The Catholic University of America",
+    "website": "https://www.catholic.edu/",
+    "city": "Washington",
+    "state": "DC",
+    "computing": 15,
+    "engineering": 41,
+    "data": 0
+  },
+  {
+    "id": 187134,
+    "name": "The College of New Jersey",
+    "website": "https://www.tcnj.edu/",
+    "city": "Ewing",
+    "state": "NJ",
+    "computing": 31,
+    "engineering": 110,
+    "data": 0
+  },
+  {
+    "id": 174899,
+    "name": "The College of Saint Scholastica",
+    "website": "https://www.css.edu/",
+    "city": "Duluth",
+    "state": "MN",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 206589,
+    "name": "The College of Wooster",
+    "website": "https://wooster.edu/",
+    "city": "Wooster",
+    "state": "OH",
+    "computing": 25,
+    "engineering": 0,
+    "data": 9
+  },
+  {
+    "id": 190372,
+    "name": "The Cooper Union for the Advancement of Science and Art",
+    "website": "https://www.cooper.edu/",
+    "city": "New York",
+    "state": "NY",
+    "computing": 0,
+    "engineering": 127,
+    "data": 0
+  },
+  {
+    "id": 193654,
+    "name": "The New School",
+    "website": "https://www.newschool.edu/",
+    "city": "New York",
+    "state": "NY",
+    "computing": 160,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 180489,
+    "name": "The University of Montana",
+    "website": "https://www.umt.edu/",
+    "city": "Missoula",
+    "state": "MT",
+    "computing": 79,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 137847,
+    "name": "The University of Tampa",
+    "website": "https://www.ut.edu/",
+    "city": "Tampa",
+    "state": "FL",
+    "computing": 71,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 221740,
+    "name": "The University of Tennessee-Chattanooga",
+    "website": "https://utc.edu/",
+    "city": "Chattanooga",
+    "state": "TN",
+    "computing": 85,
+    "engineering": 123,
+    "data": 0
+  },
+  {
+    "id": 221759,
+    "name": "The University of Tennessee-Knoxville",
+    "website": "https://www.utk.edu/",
+    "city": "Knoxville",
+    "state": "TN",
+    "computing": 178,
+    "engineering": 601,
+    "data": 0
+  },
+  {
+    "id": 221768,
+    "name": "The University of Tennessee-Martin",
+    "website": "https://www.utm.edu/",
+    "city": "Martin",
+    "state": "TN",
+    "computing": 16,
+    "engineering": 22,
+    "data": 0
+  },
+  {
+    "id": 229018,
+    "name": "The University of Texas Permian Basin",
+    "website": "https://www.utpb.edu/",
+    "city": "Odessa",
+    "state": "TX",
+    "computing": 32,
+    "engineering": 70,
+    "data": 0
+  },
+  {
+    "id": 227368,
+    "name": "The University of Texas Rio Grande Valley",
+    "website": "https://www.utrgv.edu/",
+    "city": "Edinburg",
+    "state": "TX",
+    "computing": 186,
+    "engineering": 388,
+    "data": 0
+  },
+  {
+    "id": 228769,
+    "name": "The University of Texas at Arlington",
+    "website": "https://www.uta.edu/",
+    "city": "Arlington",
+    "state": "TX",
+    "computing": 366,
+    "engineering": 648,
+    "data": 9
+  },
+  {
+    "id": 228778,
+    "name": "The University of Texas at Austin",
+    "website": "https://www.utexas.edu/",
+    "city": "Austin",
+    "state": "TX",
+    "computing": 525,
+    "engineering": 1225,
+    "data": 22
+  },
+  {
+    "id": 228787,
+    "name": "The University of Texas at Dallas",
+    "website": "https://www.utdallas.edu/",
+    "city": "Richardson",
+    "state": "TX",
+    "computing": 1215,
+    "engineering": 559,
+    "data": 59
+  },
+  {
+    "id": 228796,
+    "name": "The University of Texas at El Paso",
+    "website": "https://www.utep.edu/",
+    "city": "El Paso",
+    "state": "TX",
+    "computing": 176,
+    "engineering": 410,
+    "data": 0
+  },
+  {
+    "id": 229027,
+    "name": "The University of Texas at San Antonio",
+    "website": "https://www.utsa.edu/",
+    "city": "San Antonio",
+    "state": "TX",
+    "computing": 738,
+    "engineering": 444,
+    "data": 17
+  },
+  {
+    "id": 228802,
+    "name": "The University of Texas at Tyler",
+    "website": "https://www.uttyler.edu/",
+    "city": "Tyler",
+    "state": "TX",
+    "computing": 62,
+    "engineering": 131,
+    "data": 0
+  },
+  {
+    "id": 161563,
+    "name": "Thomas College",
+    "website": "https://www.thomas.edu/",
+    "city": "Waterville",
+    "state": "ME",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 216366,
+    "name": "Thomas Jefferson University",
+    "website": "https://www.jefferson.edu/",
+    "city": "Philadelphia",
+    "state": "PA",
+    "computing": 13,
+    "engineering": 21,
+    "data": 0
+  },
+  {
+    "id": 206048,
+    "name": "Tiffin University",
+    "website": "https://www.tiffin.edu/",
+    "city": "Tiffin",
+    "state": "OH",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 196592,
+    "name": "Touro University",
+    "website": "https://www.touro.edu/",
+    "city": "New York",
+    "state": "NY",
+    "computing": 69,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 164076,
+    "name": "Towson University",
+    "website": "https://www.towson.edu/",
+    "city": "Towson",
+    "state": "MD",
+    "computing": 420,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 221892,
+    "name": "Trevecca Nazarene University",
+    "website": "https://www.trevecca.edu/",
+    "city": "Nashville",
+    "state": "TN",
+    "computing": 24,
+    "engineering": 4,
+    "data": 0
+  },
+  {
+    "id": 152567,
+    "name": "Trine University",
+    "website": "https://www.trine.edu/",
+    "city": "Angola",
+    "state": "IN",
+    "computing": 9,
+    "engineering": 155,
+    "data": 0
+  },
+  {
+    "id": 130590,
+    "name": "Trinity College",
+    "website": "https://www.trincoll.edu/",
+    "city": "Hartford",
+    "state": "CT",
+    "computing": 19,
+    "engineering": 27,
+    "data": 0
+  },
+  {
+    "id": 229267,
+    "name": "Trinity University",
+    "website": "https://new.trinity.edu/",
+    "city": "San Antonio",
+    "state": "TX",
+    "computing": 30,
+    "engineering": 42,
+    "data": 0
+  },
+  {
+    "id": 102368,
+    "name": "Troy University",
+    "website": "https://www.troy.edu/",
+    "city": "Troy",
+    "state": "AL",
+    "computing": 94,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 178615,
+    "name": "Truman State University",
+    "website": "https://www.truman.edu/",
+    "city": "Kirksville",
+    "state": "MO",
+    "computing": 27,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 168148,
+    "name": "Tufts University",
+    "website": "https://www.tufts.edu/",
+    "city": "Medford",
+    "state": "MA",
+    "computing": 177,
+    "engineering": 217,
+    "data": 17
+  },
+  {
+    "id": 160755,
+    "name": "Tulane University of Louisiana",
+    "website": "https://tulane.edu/",
+    "city": "New Orleans",
+    "state": "LA",
+    "computing": 15,
+    "engineering": 55,
+    "data": 0
+  },
+  {
+    "id": 102377,
+    "name": "Tuskegee University",
+    "website": "https://www.tuskegee.edu/",
+    "city": "Tuskegee",
+    "state": "AL",
+    "computing": 10,
+    "engineering": 50,
+    "data": 0
+  },
+  {
+    "id": 196866,
+    "name": "Union College",
+    "website": "https://www.union.edu/",
+    "city": "Schenectady",
+    "state": "NY",
+    "computing": 26,
+    "engineering": 89,
+    "data": 0
+  },
+  {
+    "id": 221971,
+    "name": "Union University",
+    "website": "https://www.uu.edu/",
+    "city": "Jackson",
+    "state": "TN",
+    "computing": 14,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 128328,
+    "name": "United States Air Force Academy",
+    "website": "https://www.usafa.edu/",
+    "city": "USAF Academy",
+    "state": "CO",
+    "computing": 26,
+    "engineering": 345,
+    "data": 33
+  },
+  {
+    "id": 130624,
+    "name": "United States Coast Guard Academy",
+    "website": "https://www.uscga.edu/",
+    "city": "New London",
+    "state": "CT",
+    "computing": 17,
+    "engineering": 100,
+    "data": 0
+  },
+  {
+    "id": 197027,
+    "name": "United States Merchant Marine Academy",
+    "website": "https://www.usmma.edu/",
+    "city": "Kings Point",
+    "state": "NY",
+    "computing": 0,
+    "engineering": 127,
+    "data": 0
+  },
+  {
+    "id": 197036,
+    "name": "United States Military Academy",
+    "website": "https://www.westpoint.edu/",
+    "city": "West  Point",
+    "state": "NY",
+    "computing": 55,
+    "engineering": 258,
+    "data": 0
+  },
+  {
+    "id": 164155,
+    "name": "United States Naval Academy",
+    "website": "https://www.usna.edu/",
+    "city": "Annapolis",
+    "state": "MD",
+    "computing": 44,
+    "engineering": 439,
+    "data": 0
+  },
+  {
+    "id": 243601,
+    "name": "Universidad Ana G. Mendez-Gurabo Campus",
+    "website": "https://uagm.edu/",
+    "city": "Gurabo",
+    "state": "PR",
+    "computing": 18,
+    "engineering": 132,
+    "data": 0
+  },
+  {
+    "id": 243577,
+    "name": "Universidad Politecnica de Puerto Rico",
+    "website": "https://www.pupr.edu/",
+    "city": "Hato Rey",
+    "state": "PR",
+    "computing": 16,
+    "engineering": 297,
+    "data": 0
+  },
+  {
+    "id": 196060,
+    "name": "University at Albany",
+    "website": "https://www.albany.edu/",
+    "city": "Albany",
+    "state": "NY",
+    "computing": 298,
+    "engineering": 41,
+    "data": 0
+  },
+  {
+    "id": 196088,
+    "name": "University at Buffalo",
+    "website": "https://www.buffalo.edu/",
+    "city": "Buffalo",
+    "state": "NY",
+    "computing": 321,
+    "engineering": 695,
+    "data": 0
+  },
+  {
+    "id": 200800,
+    "name": "University of Akron Main Campus",
+    "website": "https://www.uakron.edu/",
+    "city": "Akron",
+    "state": "OH",
+    "computing": 122,
+    "engineering": 345,
+    "data": 0
+  },
+  {
+    "id": 100663,
+    "name": "University of Alabama at Birmingham",
+    "website": "https://www.uab.edu/",
+    "city": "Birmingham",
+    "state": "AL",
+    "computing": 108,
+    "engineering": 166,
+    "data": 0
+  },
+  {
+    "id": 100706,
+    "name": "University of Alabama in Huntsville",
+    "website": "https://www.uah.edu/",
+    "city": "Huntsville",
+    "state": "AL",
+    "computing": 111,
+    "engineering": 466,
+    "data": 0
+  },
+  {
+    "id": 102553,
+    "name": "University of Alaska Anchorage",
+    "website": "https://www.uaa.alaska.edu/",
+    "city": "Anchorage",
+    "state": "AK",
+    "computing": 24,
+    "engineering": 51,
+    "data": 0
+  },
+  {
+    "id": 102614,
+    "name": "University of Alaska Fairbanks",
+    "website": "https://www.uaf.edu/",
+    "city": "Fairbanks",
+    "state": "AK",
+    "computing": 12,
+    "engineering": 40,
+    "data": 0
+  },
+  {
+    "id": 106397,
+    "name": "University of Arkansas",
+    "website": "https://www.uark.edu/",
+    "city": "Fayetteville",
+    "state": "AR",
+    "computing": 127,
+    "engineering": 391,
+    "data": 0
+  },
+  {
+    "id": 442569,
+    "name": "University of Arkansas Grantham",
+    "website": "https://www.uagrantham.edu/",
+    "city": "LIttle Rock",
+    "state": "AR",
+    "computing": 41,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 106245,
+    "name": "University of Arkansas at Little Rock",
+    "website": "https://ualr.edu/www/",
+    "city": "Little Rock",
+    "state": "AR",
+    "computing": 33,
+    "engineering": 30,
+    "data": 0
+  },
+  {
+    "id": 108092,
+    "name": "University of Arkansas-Fort Smith",
+    "website": "https://uafs.edu/",
+    "city": "Fort Smith",
+    "state": "AR",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 161873,
+    "name": "University of Baltimore",
+    "website": "https://www.ubalt.edu/",
+    "city": "Baltimore",
+    "state": "MD",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 128744,
+    "name": "University of Bridgeport",
+    "website": "https://www.bridgeport.edu/",
+    "city": "Bridgeport",
+    "state": "CT",
+    "computing": 10,
+    "engineering": 17,
+    "data": 0
+  },
+  {
+    "id": 110635,
+    "name": "University of California-Berkeley",
+    "website": "https://www.berkeley.edu/",
+    "city": "Berkeley",
+    "state": "CA",
+    "computing": 1567,
+    "engineering": 1180,
+    "data": 0
+  },
+  {
+    "id": 110644,
+    "name": "University of California-Davis",
+    "website": "https://ucdavis.edu/",
+    "city": "Davis",
+    "state": "CA",
+    "computing": 401,
+    "engineering": 700,
+    "data": 2
+  },
+  {
+    "id": 110653,
+    "name": "University of California-Irvine",
+    "website": "https://www.uci.edu/",
+    "city": "Irvine",
+    "state": "CA",
+    "computing": 773,
+    "engineering": 842,
+    "data": 0
+  },
+  {
+    "id": 110662,
+    "name": "University of California-Los Angeles",
+    "website": "https://www.ucla.edu/",
+    "city": "Los Angeles",
+    "state": "CA",
+    "computing": 352,
+    "engineering": 753,
+    "data": 0
+  },
+  {
+    "id": 445188,
+    "name": "University of California-Merced",
+    "website": "https://ucmerced.edu/",
+    "city": "Merced",
+    "state": "CA",
+    "computing": 0,
+    "engineering": 384,
+    "data": 0
+  },
+  {
+    "id": 110671,
+    "name": "University of California-Riverside",
+    "website": "https://www.ucr.edu/",
+    "city": "Riverside",
+    "state": "CA",
+    "computing": 386,
+    "engineering": 390,
+    "data": 0
+  },
+  {
+    "id": 110680,
+    "name": "University of California-San Diego",
+    "website": "https://www.ucsd.edu/",
+    "city": "La Jolla",
+    "state": "CA",
+    "computing": 649,
+    "engineering": 1033,
+    "data": 0
+  },
+  {
+    "id": 110705,
+    "name": "University of California-Santa Barbara",
+    "website": "https://www.ucsb.edu/",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "computing": 168,
+    "engineering": 270,
+    "data": 0
+  },
+  {
+    "id": 110714,
+    "name": "University of California-Santa Cruz",
+    "website": "https://www.ucsc.edu/",
+    "city": "Santa Cruz",
+    "state": "CA",
+    "computing": 758,
+    "engineering": 207,
+    "data": 0
+  },
+  {
+    "id": 106704,
+    "name": "University of Central Arkansas",
+    "website": "https://www.uca.edu/",
+    "city": "Conway",
+    "state": "AR",
+    "computing": 70,
+    "engineering": 4,
+    "data": 0
+  },
+  {
+    "id": 132903,
+    "name": "University of Central Florida",
+    "website": "https://www.ucf.edu/",
+    "city": "Orlando",
+    "state": "FL",
+    "computing": 850,
+    "engineering": 1203,
+    "data": 15
+  },
+  {
+    "id": 176965,
+    "name": "University of Central Missouri",
+    "website": "https://www.ucmo.edu/",
+    "city": "Warrensburg",
+    "state": "MO",
+    "computing": 134,
+    "engineering": 5,
+    "data": 0
+  },
+  {
+    "id": 206941,
+    "name": "University of Central Oklahoma",
+    "website": "https://www.uco.edu/",
+    "city": "Edmond",
+    "state": "OK",
+    "computing": 75,
+    "engineering": 60,
+    "data": 6
+  },
+  {
+    "id": 201885,
+    "name": "University of Cincinnati-Main Campus",
+    "website": "https://www.uc.edu/",
+    "city": "Cincinnati",
+    "state": "OH",
+    "computing": 487,
+    "engineering": 816,
+    "data": 0
+  },
+  {
+    "id": 126614,
+    "name": "University of Colorado Boulder",
+    "website": "https://www.colorado.edu/",
+    "city": "Boulder",
+    "state": "CO",
+    "computing": 434,
+    "engineering": 938,
+    "data": 0
+  },
+  {
+    "id": 126580,
+    "name": "University of Colorado Colorado Springs",
+    "website": "https://www.uccs.edu/",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "computing": 123,
+    "engineering": 97,
+    "data": 0
+  },
+  {
+    "id": 126562,
+    "name": "University of Colorado Denver/Anschutz Medical Campus",
+    "website": "https://www.ucdenver.edu/",
+    "city": "Denver",
+    "state": "CO",
+    "computing": 98,
+    "engineering": 164,
+    "data": 0
+  },
+  {
+    "id": 129020,
+    "name": "University of Connecticut",
+    "website": "https://uconn.edu/",
+    "city": "Storrs",
+    "state": "CT",
+    "computing": 281,
+    "engineering": 638,
+    "data": 0
+  },
+  {
+    "id": 202480,
+    "name": "University of Dayton",
+    "website": "https://udayton.edu/",
+    "city": "Dayton",
+    "state": "OH",
+    "computing": 45,
+    "engineering": 338,
+    "data": 0
+  },
+  {
+    "id": 130943,
+    "name": "University of Delaware",
+    "website": "https://www.udel.edu/",
+    "city": "Newark",
+    "state": "DE",
+    "computing": 124,
+    "engineering": 427,
+    "data": 34
+  },
+  {
+    "id": 127060,
+    "name": "University of Denver",
+    "website": "https://www.du.edu/",
+    "city": "Denver",
+    "state": "CO",
+    "computing": 74,
+    "engineering": 53,
+    "data": 0
+  },
+  {
+    "id": 169716,
+    "name": "University of Detroit Mercy",
+    "website": "https://www.udmercy.edu/",
+    "city": "Detroit",
+    "state": "MI",
+    "computing": 17,
+    "engineering": 276,
+    "data": 0
+  },
+  {
+    "id": 134130,
+    "name": "University of Florida",
+    "website": "https://www.ufl.edu/",
+    "city": "Gainesville",
+    "state": "FL",
+    "computing": 469,
+    "engineering": 1157,
+    "data": 0
+  },
+  {
+    "id": 139959,
+    "name": "University of Georgia",
+    "website": "https://www.uga.edu/",
+    "city": "Athens",
+    "state": "GA",
+    "computing": 280,
+    "engineering": 435,
+    "data": 0
+  },
+  {
+    "id": 240754,
+    "name": "University of Guam",
+    "website": "https://www.uog.edu/",
+    "city": "Mangilao",
+    "state": "GU",
+    "computing": 10,
+    "engineering": 4,
+    "data": 0
+  },
+  {
+    "id": 129525,
+    "name": "University of Hartford",
+    "website": "https://www.hartford.edu/",
+    "city": "West Hartford",
+    "state": "CT",
+    "computing": 33,
+    "engineering": 100,
+    "data": 0
+  },
+  {
+    "id": 141574,
+    "name": "University of Hawaii at Manoa",
+    "website": "https://manoa.hawaii.edu/",
+    "city": "Honolulu",
+    "state": "HI",
+    "computing": 80,
+    "engineering": 228,
+    "data": 0
+  },
+  {
+    "id": 225511,
+    "name": "University of Houston",
+    "website": "https://www.uh.edu/",
+    "city": "Houston",
+    "state": "TX",
+    "computing": 802,
+    "engineering": 549,
+    "data": 0
+  },
+  {
+    "id": 225414,
+    "name": "University of Houston-Clear Lake",
+    "website": "https://www.uhcl.edu/",
+    "city": "Houston",
+    "state": "TX",
+    "computing": 97,
+    "engineering": 64,
+    "data": 0
+  },
+  {
+    "id": 225432,
+    "name": "University of Houston-Downtown",
+    "website": "https://www.uhd.edu/",
+    "city": "Houston",
+    "state": "TX",
+    "computing": 116,
+    "engineering": 0,
+    "data": 27
+  },
+  {
+    "id": 225502,
+    "name": "University of Houston-Victoria",
+    "website": "https://uhv.edu/",
+    "city": "Victoria",
+    "state": "TX",
+    "computing": 54,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 142285,
+    "name": "University of Idaho",
+    "website": "https://www.uidaho.edu/",
+    "city": "Moscow",
+    "state": "ID",
+    "computing": 52,
+    "engineering": 131,
+    "data": 0
+  },
+  {
+    "id": 145600,
+    "name": "University of Illinois Chicago",
+    "website": "https://www.uic.edu/",
+    "city": "Chicago",
+    "state": "IL",
+    "computing": 500,
+    "engineering": 531,
+    "data": 0
+  },
+  {
+    "id": 148654,
+    "name": "University of Illinois Springfield",
+    "website": "https://www.uis.edu/",
+    "city": "Springfield",
+    "state": "IL",
+    "computing": 108,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 145637,
+    "name": "University of Illinois Urbana-Champaign",
+    "website": "https://www.illinois.edu/",
+    "city": "Champaign",
+    "state": "IL",
+    "computing": 669,
+    "engineering": 1857,
+    "data": 21
+  },
+  {
+    "id": 151263,
+    "name": "University of Indianapolis",
+    "website": "https://uindy.edu/",
+    "city": "Indianapolis",
+    "state": "IN",
+    "computing": 5,
+    "engineering": 9,
+    "data": 3
+  },
+  {
+    "id": 153658,
+    "name": "University of Iowa",
+    "website": "https://uiowa.edu/",
+    "city": "Iowa City",
+    "state": "IA",
+    "computing": 102,
+    "engineering": 392,
+    "data": 11
+  },
+  {
+    "id": 157085,
+    "name": "University of Kentucky",
+    "website": "https://www.uky.edu/",
+    "city": "Lexington",
+    "state": "KY",
+    "computing": 201,
+    "engineering": 455,
+    "data": 0
+  },
+  {
+    "id": 117140,
+    "name": "University of La Verne",
+    "website": "https://www.laverne.edu/",
+    "city": "La Verne",
+    "state": "CA",
+    "computing": 29,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 160658,
+    "name": "University of Louisiana at Lafayette",
+    "website": "https://www.louisiana.edu/",
+    "city": "Lafayette",
+    "state": "LA",
+    "computing": 86,
+    "engineering": 207,
+    "data": 0
+  },
+  {
+    "id": 159993,
+    "name": "University of Louisiana at Monroe",
+    "website": "https://www.ulm.edu/",
+    "city": "Monroe",
+    "state": "LA",
+    "computing": 26,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 157289,
+    "name": "University of Louisville",
+    "website": "https://www.louisville.edu/",
+    "city": "Louisville",
+    "state": "KY",
+    "computing": 83,
+    "engineering": 330,
+    "data": 0
+  },
+  {
+    "id": 161253,
+    "name": "University of Maine",
+    "website": "https://www.umaine.edu/",
+    "city": "Orono",
+    "state": "ME",
+    "computing": 46,
+    "engineering": 228,
+    "data": 0
+  },
+  {
+    "id": 161217,
+    "name": "University of Maine at Augusta",
+    "website": "https://www.uma.edu/",
+    "city": "Augusta",
+    "state": "ME",
+    "computing": 32,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 200217,
+    "name": "University of Mary",
+    "website": "https://www.umary.edu/",
+    "city": "Bismarck",
+    "state": "ND",
+    "computing": 9,
+    "engineering": 18,
+    "data": 0
+  },
+  {
+    "id": 226471,
+    "name": "University of Mary Hardin-Baylor",
+    "website": "https://go.umhb.edu/",
+    "city": "Belton",
+    "state": "TX",
+    "computing": 8,
+    "engineering": 12,
+    "data": 0
+  },
+  {
+    "id": 232681,
+    "name": "University of Mary Washington",
+    "website": "https://www.umw.edu/",
+    "city": "Fredericksburg",
+    "state": "VA",
+    "computing": 69,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 163338,
+    "name": "University of Maryland Eastern Shore",
+    "website": "https://wwwcp.umes.edu/",
+    "city": "Princess Anne",
+    "state": "MD",
+    "computing": 8,
+    "engineering": 16,
+    "data": 0
+  },
+  {
+    "id": 163204,
+    "name": "University of Maryland Global Campus",
+    "website": "https://www.umgc.edu/",
+    "city": "Adelphi",
+    "state": "MD",
+    "computing": 3193,
+    "engineering": 0,
+    "data": 81
+  },
+  {
+    "id": 163268,
+    "name": "University of Maryland-Baltimore County",
+    "website": "https://umbc.edu/",
+    "city": "Baltimore",
+    "state": "MD",
+    "computing": 604,
+    "engineering": 179,
+    "data": 0
+  },
+  {
+    "id": 163286,
+    "name": "University of Maryland-College Park",
+    "website": "https://www.umd.edu/",
+    "city": "College Park",
+    "state": "MD",
+    "computing": 1678,
+    "engineering": 917,
+    "data": 0
+  },
+  {
+    "id": 262086,
+    "name": "University of Massachusetts Global",
+    "website": "https://www.umassglobal.edu/",
+    "city": "Aliso Viejo",
+    "state": "CA",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 166629,
+    "name": "University of Massachusetts-Amherst",
+    "website": "https://www.umass.edu/",
+    "city": "Amherst",
+    "state": "MA",
+    "computing": 489,
+    "engineering": 510,
+    "data": 0
+  },
+  {
+    "id": 166638,
+    "name": "University of Massachusetts-Boston",
+    "website": "https://www.umb.edu/",
+    "city": "Boston",
+    "state": "MA",
+    "computing": 216,
+    "engineering": 26,
+    "data": 0
+  },
+  {
+    "id": 167987,
+    "name": "University of Massachusetts-Dartmouth",
+    "website": "https://www.umassd.edu/",
+    "city": "North Dartmouth",
+    "state": "MA",
+    "computing": 49,
+    "engineering": 117,
+    "data": 2
+  },
+  {
+    "id": 166513,
+    "name": "University of Massachusetts-Lowell",
+    "website": "https://www.uml.edu/",
+    "city": "Lowell",
+    "state": "MA",
+    "computing": 341,
+    "engineering": 517,
+    "data": 0
+  },
+  {
+    "id": 220862,
+    "name": "University of Memphis",
+    "website": "https://www.memphis.edu/",
+    "city": "Memphis",
+    "state": "TN",
+    "computing": 79,
+    "engineering": 172,
+    "data": 0
+  },
+  {
+    "id": 135726,
+    "name": "University of Miami",
+    "website": "https://www.miami.edu/",
+    "city": "Coral Gables",
+    "state": "FL",
+    "computing": 75,
+    "engineering": 158,
+    "data": 0
+  },
+  {
+    "id": 170976,
+    "name": "University of Michigan-Ann Arbor",
+    "website": "https://umich.edu/",
+    "city": "Ann Arbor",
+    "state": "MI",
+    "computing": 1354,
+    "engineering": 1164,
+    "data": 103
+  },
+  {
+    "id": 171137,
+    "name": "University of Michigan-Dearborn",
+    "website": "https://umdearborn.edu/",
+    "city": "Dearborn",
+    "state": "MI",
+    "computing": 178,
+    "engineering": 315,
+    "data": 0
+  },
+  {
+    "id": 171146,
+    "name": "University of Michigan-Flint",
+    "website": "https://www.umflint.edu/",
+    "city": "Flint",
+    "state": "MI",
+    "computing": 40,
+    "engineering": 26,
+    "data": 1
+  },
+  {
+    "id": 174066,
+    "name": "University of Minnesota-Twin Cities",
+    "website": "https://twin-cities.umn.edu/",
+    "city": "Minneapolis",
+    "state": "MN",
+    "computing": 751,
+    "engineering": 700,
+    "data": 26
+  },
+  {
+    "id": 178396,
+    "name": "University of Missouri-Columbia",
+    "website": "https://missouri.edu/",
+    "city": "Columbia",
+    "state": "MO",
+    "computing": 216,
+    "engineering": 428,
+    "data": 0
+  },
+  {
+    "id": 178402,
+    "name": "University of Missouri-Kansas City",
+    "website": "https://www.umkc.edu/",
+    "city": "Kansas City",
+    "state": "MO",
+    "computing": 106,
+    "engineering": 118,
+    "data": 0
+  },
+  {
+    "id": 178420,
+    "name": "University of Missouri-St Louis",
+    "website": "https://www.umsl.edu/",
+    "city": "Saint Louis",
+    "state": "MO",
+    "computing": 108,
+    "engineering": 49,
+    "data": 7
+  },
+  {
+    "id": 204185,
+    "name": "University of Mount Union",
+    "website": "https://www.mountunion.edu/",
+    "city": "Alliance",
+    "state": "OH",
+    "computing": 10,
+    "engineering": 26,
+    "data": 4
+  },
+  {
+    "id": 181215,
+    "name": "University of Nebraska at Kearney",
+    "website": "https://www.unk.edu/",
+    "city": "Kearney",
+    "state": "NE",
+    "computing": 17,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 181394,
+    "name": "University of Nebraska at Omaha",
+    "website": "https://www.unomaha.edu/",
+    "city": "Omaha",
+    "state": "NE",
+    "computing": 192,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 181464,
+    "name": "University of Nebraska-Lincoln",
+    "website": "https://www.unl.edu/",
+    "city": "Lincoln",
+    "state": "NE",
+    "computing": 115,
+    "engineering": 400,
+    "data": 0
+  },
+  {
+    "id": 182281,
+    "name": "University of Nevada-Las Vegas",
+    "website": "https://www.unlv.edu/",
+    "city": "Las Vegas",
+    "state": "NV",
+    "computing": 239,
+    "engineering": 239,
+    "data": 0
+  },
+  {
+    "id": 182290,
+    "name": "University of Nevada-Reno",
+    "website": "https://www.unr.edu/",
+    "city": "Reno",
+    "state": "NV",
+    "computing": 225,
+    "engineering": 317,
+    "data": 0
+  },
+  {
+    "id": 183044,
+    "name": "University of New Hampshire-Main Campus",
+    "website": "https://www.unh.edu/",
+    "city": "Durham",
+    "state": "NH",
+    "computing": 78,
+    "engineering": 209,
+    "data": 0
+  },
+  {
+    "id": 129941,
+    "name": "University of New Haven",
+    "website": "https://www.newhaven.edu/",
+    "city": "West Haven",
+    "state": "CT",
+    "computing": 32,
+    "engineering": 62,
+    "data": 0
+  },
+  {
+    "id": 187985,
+    "name": "University of New Mexico-Main Campus",
+    "website": "https://www.unm.edu/",
+    "city": "Albuquerque",
+    "state": "NM",
+    "computing": 58,
+    "engineering": 165,
+    "data": 0
+  },
+  {
+    "id": 159939,
+    "name": "University of New Orleans",
+    "website": "https://new.uno.edu/",
+    "city": "New Orleans",
+    "state": "LA",
+    "computing": 41,
+    "engineering": 109,
+    "data": 0
+  },
+  {
+    "id": 101879,
+    "name": "University of North Alabama",
+    "website": "https://www.una.edu/",
+    "city": "Florence",
+    "state": "AL",
+    "computing": 37,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 199111,
+    "name": "University of North Carolina Asheville",
+    "website": "https://new.unca.edu/",
+    "city": "Asheville",
+    "state": "NC",
+    "computing": 23,
+    "engineering": 25,
+    "data": 0
+  },
+  {
+    "id": 199218,
+    "name": "University of North Carolina Wilmington",
+    "website": "https://www.uncw.edu/",
+    "city": "Wilmington",
+    "state": "NC",
+    "computing": 142,
+    "engineering": 13,
+    "data": 0
+  },
+  {
+    "id": 199120,
+    "name": "University of North Carolina at Chapel Hill",
+    "website": "https://www.unc.edu/",
+    "city": "Chapel Hill",
+    "state": "NC",
+    "computing": 435,
+    "engineering": 147,
+    "data": 0
+  },
+  {
+    "id": 199139,
+    "name": "University of North Carolina at Charlotte",
+    "website": "https://www.charlotte.edu/",
+    "city": "Charlotte",
+    "state": "NC",
+    "computing": 755,
+    "engineering": 453,
+    "data": 44
+  },
+  {
+    "id": 199148,
+    "name": "University of North Carolina at Greensboro",
+    "website": "https://www.uncg.edu/",
+    "city": "Greensboro",
+    "state": "NC",
+    "computing": 186,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 199281,
+    "name": "University of North Carolina at Pembroke",
+    "website": "https://www.uncp.edu/",
+    "city": "Pembroke",
+    "state": "NC",
+    "computing": 43,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 200280,
+    "name": "University of North Dakota",
+    "website": "https://und.edu/",
+    "city": "Grand Forks",
+    "state": "ND",
+    "computing": 33,
+    "engineering": 193,
+    "data": 2
+  },
+  {
+    "id": 136172,
+    "name": "University of North Florida",
+    "website": "https://www.unf.edu/",
+    "city": "Jacksonville",
+    "state": "FL",
+    "computing": 218,
+    "engineering": 139,
+    "data": 0
+  },
+  {
+    "id": 482680,
+    "name": "University of North Georgia",
+    "website": "https://www.ung.edu/",
+    "city": "Dahlonega",
+    "state": "GA",
+    "computing": 237,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 227216,
+    "name": "University of North Texas",
+    "website": "https://www.unt.edu/",
+    "city": "Denton",
+    "state": "TX",
+    "computing": 469,
+    "engineering": 195,
+    "data": 104
+  },
+  {
+    "id": 484905,
+    "name": "University of North Texas at Dallas",
+    "website": "https://untdallas.edu/",
+    "city": "Dallas",
+    "state": "TX",
+    "computing": 20,
+    "engineering": 0,
+    "data": 13
+  },
+  {
+    "id": 127741,
+    "name": "University of Northern Colorado",
+    "website": "https://www.unco.edu/",
+    "city": "Greeley",
+    "state": "CO",
+    "computing": 0,
+    "engineering": 17,
+    "data": 0
+  },
+  {
+    "id": 154095,
+    "name": "University of Northern Iowa",
+    "website": "https://www.uni.edu/",
+    "city": "Cedar Falls",
+    "state": "IA",
+    "computing": 30,
+    "engineering": 0,
+    "data": 3
+  },
+  {
+    "id": 174491,
+    "name": "University of Northwestern-St Paul",
+    "website": "https://www.unwsp.edu/",
+    "city": "Saint Paul",
+    "state": "MN",
+    "computing": 22,
+    "engineering": 18,
+    "data": 0
+  },
+  {
+    "id": 207500,
+    "name": "University of Oklahoma-Norman Campus",
+    "website": "https://www.ou.edu/",
+    "city": "Norman",
+    "state": "OK",
+    "computing": 156,
+    "engineering": 469,
+    "data": 0
+  },
+  {
+    "id": 209551,
+    "name": "University of Oregon",
+    "website": "https://www.uoregon.edu/",
+    "city": "Eugene",
+    "state": "OR",
+    "computing": 75,
+    "engineering": 0,
+    "data": 29
+  },
+  {
+    "id": 215062,
+    "name": "University of Pennsylvania",
+    "website": "https://www.upenn.edu/",
+    "city": "Philadelphia",
+    "state": "PA",
+    "computing": 240,
+    "engineering": 222,
+    "data": 332
+  },
+  {
+    "id": 215293,
+    "name": "University of Pittsburgh-Pittsburgh Campus",
+    "website": "https://www.pitt.edu/",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "computing": 459,
+    "engineering": 642,
+    "data": 8
+  },
+  {
+    "id": 209825,
+    "name": "University of Portland",
+    "website": "https://www.up.edu/",
+    "city": "Portland",
+    "state": "OR",
+    "computing": 33,
+    "engineering": 79,
+    "data": 0
+  },
+  {
+    "id": 243212,
+    "name": "University of Puerto Rico at Ponce",
+    "website": "https://www.uprp.edu/",
+    "city": "Ponce",
+    "state": "PR",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 243115,
+    "name": "University of Puerto Rico-Arecibo",
+    "website": "https://www.upra.edu/",
+    "city": "Arecibo",
+    "state": "PR",
+    "computing": 21,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 243133,
+    "name": "University of Puerto Rico-Bayamon",
+    "website": "https://www.uprb.edu/",
+    "city": "Bayamon",
+    "state": "PR",
+    "computing": 25,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 243197,
+    "name": "University of Puerto Rico-Mayaguez",
+    "website": "https://www.uprm.edu/",
+    "city": "Mayaguez",
+    "state": "PR",
+    "computing": 22,
+    "engineering": 587,
+    "data": 0
+  },
+  {
+    "id": 243221,
+    "name": "University of Puerto Rico-Rio Piedras",
+    "website": "https://www.uprrp.edu/",
+    "city": "San Juan",
+    "state": "PR",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 236328,
+    "name": "University of Puget Sound",
+    "website": "https://www.pugetsound.edu/",
+    "city": "Tacoma",
+    "state": "WA",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 217484,
+    "name": "University of Rhode Island",
+    "website": "https://web.uri.edu/",
+    "city": "Kingston",
+    "state": "RI",
+    "computing": 125,
+    "engineering": 316,
+    "data": 1
+  },
+  {
+    "id": 122436,
+    "name": "University of San Diego",
+    "website": "https://www.sandiego.edu/",
+    "city": "San Diego",
+    "state": "CA",
+    "computing": 53,
+    "engineering": 107,
+    "data": 22
+  },
+  {
+    "id": 122612,
+    "name": "University of San Francisco",
+    "website": "https://www.usfca.edu/",
+    "city": "San Francisco",
+    "state": "CA",
+    "computing": 70,
+    "engineering": 9,
+    "data": 18
+  },
+  {
+    "id": 215929,
+    "name": "University of Scranton",
+    "website": "https://www.scranton.edu/",
+    "city": "Scranton",
+    "state": "PA",
+    "computing": 20,
+    "engineering": 14,
+    "data": 0
+  },
+  {
+    "id": 102094,
+    "name": "University of South Alabama",
+    "website": "https://www.southalabama.edu/",
+    "city": "Mobile",
+    "state": "AL",
+    "computing": 76,
+    "engineering": 140,
+    "data": 0
+  },
+  {
+    "id": 218645,
+    "name": "University of South Carolina Aiken",
+    "website": "https://www.usca.edu/",
+    "city": "Aiken",
+    "state": "SC",
+    "computing": 38,
+    "engineering": 15,
+    "data": 0
+  },
+  {
+    "id": 218654,
+    "name": "University of South Carolina Beaufort",
+    "website": "https://www.uscb.edu/",
+    "city": "Bluffton",
+    "state": "SC",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 218663,
+    "name": "University of South Carolina-Columbia",
+    "website": "https://www.sc.edu/",
+    "city": "Columbia",
+    "state": "SC",
+    "computing": 236,
+    "engineering": 369,
+    "data": 0
+  },
+  {
+    "id": 218742,
+    "name": "University of South Carolina-Upstate",
+    "website": "https://www.uscupstate.edu/",
+    "city": "Spartanburg",
+    "state": "SC",
+    "computing": 81,
+    "engineering": 7,
+    "data": 0
+  },
+  {
+    "id": 219471,
+    "name": "University of South Dakota",
+    "website": "https://www.usd.edu/",
+    "city": "Vermillion",
+    "state": "SD",
+    "computing": 9,
+    "engineering": 10,
+    "data": 0
+  },
+  {
+    "id": 123961,
+    "name": "University of Southern California",
+    "website": "https://www.usc.edu/",
+    "city": "Los Angeles",
+    "state": "CA",
+    "computing": 415,
+    "engineering": 446,
+    "data": 0
+  },
+  {
+    "id": 151306,
+    "name": "University of Southern Indiana",
+    "website": "https://www.usi.edu/",
+    "city": "Evansville",
+    "state": "IN",
+    "computing": 47,
+    "engineering": 70,
+    "data": 0
+  },
+  {
+    "id": 161554,
+    "name": "University of Southern Maine",
+    "website": "https://usm.maine.edu/",
+    "city": "Portland",
+    "state": "ME",
+    "computing": 32,
+    "engineering": 27,
+    "data": 0
+  },
+  {
+    "id": 174914,
+    "name": "University of St Thomas",
+    "website": "https://www.stthomas.edu/",
+    "city": "Saint Paul",
+    "state": "MN",
+    "computing": 76,
+    "engineering": 135,
+    "data": 0
+  },
+  {
+    "id": 206084,
+    "name": "University of Toledo",
+    "website": "https://www.utoledo.edu/",
+    "city": "Toledo",
+    "state": "OH",
+    "computing": 60,
+    "engineering": 409,
+    "data": 12
+  },
+  {
+    "id": 207971,
+    "name": "University of Tulsa",
+    "website": "https://utulsa.edu/",
+    "city": "Tulsa",
+    "state": "OK",
+    "computing": 69,
+    "engineering": 96,
+    "data": 0
+  },
+  {
+    "id": 230764,
+    "name": "University of Utah",
+    "website": "https://www.utah.edu/",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "computing": 532,
+    "engineering": 464,
+    "data": 0
+  },
+  {
+    "id": 231174,
+    "name": "University of Vermont",
+    "website": "https://www.uvm.edu/",
+    "city": "Burlington",
+    "state": "VT",
+    "computing": 105,
+    "engineering": 193,
+    "data": 15
+  },
+  {
+    "id": 234076,
+    "name": "University of Virginia-Main Campus",
+    "website": "https://www.virginia.edu/",
+    "city": "Charlottesville",
+    "state": "VA",
+    "computing": 337,
+    "engineering": 436,
+    "data": 0
+  },
+  {
+    "id": 377555,
+    "name": "University of Washington-Bothell Campus",
+    "website": "https://www.uwb.edu/",
+    "city": "Bothell",
+    "state": "WA",
+    "computing": 303,
+    "engineering": 139,
+    "data": 25
+  },
+  {
+    "id": 236948,
+    "name": "University of Washington-Seattle Campus",
+    "website": "https://www.washington.edu/",
+    "city": "Seattle",
+    "state": "WA",
+    "computing": 1061,
+    "engineering": 879,
+    "data": 0
+  },
+  {
+    "id": 377564,
+    "name": "University of Washington-Tacoma Campus",
+    "website": "https://www.tacoma.uw.edu/",
+    "city": "Tacoma",
+    "state": "WA",
+    "computing": 270,
+    "engineering": 68,
+    "data": 0
+  },
+  {
+    "id": 138354,
+    "name": "University of West Florida",
+    "website": "https://uwf.edu/",
+    "city": "Pensacola",
+    "state": "FL",
+    "computing": 122,
+    "engineering": 98,
+    "data": 0
+  },
+  {
+    "id": 141334,
+    "name": "University of West Georgia",
+    "website": "https://www.westga.edu/",
+    "city": "Carrollton",
+    "state": "GA",
+    "computing": 17,
+    "engineering": 0,
+    "data": 4
+  },
+  {
+    "id": 240268,
+    "name": "University of Wisconsin-Eau Claire",
+    "website": "https://www.uwec.edu/",
+    "city": "Eau Claire",
+    "state": "WI",
+    "computing": 61,
+    "engineering": 25,
+    "data": 0
+  },
+  {
+    "id": 240277,
+    "name": "University of Wisconsin-Green Bay",
+    "website": "https://www.uwgb.edu/",
+    "city": "Green Bay",
+    "state": "WI",
+    "computing": 48,
+    "engineering": 26,
+    "data": 0
+  },
+  {
+    "id": 240329,
+    "name": "University of Wisconsin-La Crosse",
+    "website": "https://www.uwlax.edu/",
+    "city": "La Crosse",
+    "state": "WI",
+    "computing": 35,
+    "engineering": 4,
+    "data": 9
+  },
+  {
+    "id": 240444,
+    "name": "University of Wisconsin-Madison",
+    "website": "https://www.wisc.edu/",
+    "city": "Madison",
+    "state": "WI",
+    "computing": 691,
+    "engineering": 959,
+    "data": 246
+  },
+  {
+    "id": 240453,
+    "name": "University of Wisconsin-Milwaukee",
+    "website": "https://uwm.edu/",
+    "city": "Milwaukee",
+    "state": "WI",
+    "computing": 244,
+    "engineering": 220,
+    "data": 20
+  },
+  {
+    "id": 491288,
+    "name": "University of Wisconsin-Milwaukee Flex",
+    "website": "https://flex.wisconsin.edu/",
+    "city": "Milwaukee",
+    "state": "WI",
+    "computing": 18,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 240365,
+    "name": "University of Wisconsin-Oshkosh",
+    "website": "https://www.uwosh.edu/",
+    "city": "Oshkosh",
+    "state": "WI",
+    "computing": 34,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 240374,
+    "name": "University of Wisconsin-Parkside",
+    "website": "https://www.uwp.edu/",
+    "city": "Kenosha",
+    "state": "WI",
+    "computing": 27,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 240462,
+    "name": "University of Wisconsin-Platteville",
+    "website": "https://www.uwplatt.edu/",
+    "city": "Platteville",
+    "state": "WI",
+    "computing": 34,
+    "engineering": 368,
+    "data": 3
+  },
+  {
+    "id": 240471,
+    "name": "University of Wisconsin-River Falls",
+    "website": "https://www.uwrf.edu/",
+    "city": "River Falls",
+    "state": "WI",
+    "computing": 32,
+    "engineering": 4,
+    "data": 3
+  },
+  {
+    "id": 240480,
+    "name": "University of Wisconsin-Stevens Point",
+    "website": "https://www.uwsp.edu/",
+    "city": "Stevens Point",
+    "state": "WI",
+    "computing": 45,
+    "engineering": 12,
+    "data": 7
+  },
+  {
+    "id": 240417,
+    "name": "University of Wisconsin-Stout",
+    "website": "https://www.uwstout.edu/",
+    "city": "Menomonie",
+    "state": "WI",
+    "computing": 155,
+    "engineering": 121,
+    "data": 0
+  },
+  {
+    "id": 240189,
+    "name": "University of Wisconsin-Whitewater",
+    "website": "https://www.uww.edu/",
+    "city": "Whitewater",
+    "state": "WI",
+    "computing": 67,
+    "engineering": 0,
+    "data": 20
+  },
+  {
+    "id": 240727,
+    "name": "University of Wyoming",
+    "website": "https://www.uwyo.edu/",
+    "city": "Laramie",
+    "state": "WY",
+    "computing": 34,
+    "engineering": 168,
+    "data": 0
+  },
+  {
+    "id": 156541,
+    "name": "University of the Cumberlands",
+    "website": "https://www.ucumberlands.edu/",
+    "city": "Williamsburg",
+    "state": "KY",
+    "computing": 60,
+    "engineering": 1,
+    "data": 0
+  },
+  {
+    "id": 131399,
+    "name": "University of the District of Columbia",
+    "website": "https://www.udc.edu/",
+    "city": "Washington",
+    "state": "DC",
+    "computing": 26,
+    "engineering": 20,
+    "data": 0
+  },
+  {
+    "id": 225627,
+    "name": "University of the Incarnate Word",
+    "website": "https://www.uiw.edu/",
+    "city": "San Antonio",
+    "state": "TX",
+    "computing": 10,
+    "engineering": 10,
+    "data": 1
+  },
+  {
+    "id": 120883,
+    "name": "University of the Pacific",
+    "website": "https://www.pacific.edu/",
+    "city": "Stockton",
+    "state": "CA",
+    "computing": 44,
+    "engineering": 63,
+    "data": 0
+  },
+  {
+    "id": 488846,
+    "name": "University of the People",
+    "website": "https://www.uopeople.edu/",
+    "city": "Pasadena",
+    "state": "CA",
+    "computing": 554,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 216524,
+    "name": "Ursinus College",
+    "website": "https://www.ursinus.edu/",
+    "city": "Collegeville",
+    "state": "PA",
+    "computing": 13,
+    "engineering": 1,
+    "data": 0
+  },
+  {
+    "id": 230728,
+    "name": "Utah State University",
+    "website": "https://www.usu.edu/",
+    "city": "Logan",
+    "state": "UT",
+    "computing": 190,
+    "engineering": 334,
+    "data": 0
+  },
+  {
+    "id": 230171,
+    "name": "Utah Tech University",
+    "website": "https://utahtech.edu/",
+    "city": "Saint George",
+    "state": "UT",
+    "computing": 42,
+    "engineering": 26,
+    "data": 0
+  },
+  {
+    "id": 230737,
+    "name": "Utah Valley University",
+    "website": "https://www.uvu.edu/",
+    "city": "Orem",
+    "state": "UT",
+    "computing": 272,
+    "engineering": 141,
+    "data": 4
+  },
+  {
+    "id": 141264,
+    "name": "Valdosta State University",
+    "website": "https://www.valdosta.edu/",
+    "city": "Valdosta",
+    "state": "GA",
+    "computing": 52,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 138187,
+    "name": "Valencia College",
+    "website": "https://valenciacollege.edu/",
+    "city": "Orlando",
+    "state": "FL",
+    "computing": 89,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 152600,
+    "name": "Valparaiso University",
+    "website": "https://www.valpo.edu/",
+    "city": "Valparaiso",
+    "state": "IN",
+    "computing": 13,
+    "engineering": 89,
+    "data": 3
+  },
+  {
+    "id": 197133,
+    "name": "Vassar College",
+    "website": "https://www.vassar.edu/",
+    "city": "Poughkeepsie",
+    "state": "NY",
+    "computing": 35,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 188340,
+    "name": "Vaughn College of Aeronautics and Technology",
+    "website": "https://www.vaughn.edu/",
+    "city": "Flushing",
+    "state": "NY",
+    "computing": 0,
+    "engineering": 34,
+    "data": 0
+  },
+  {
+    "id": 231165,
+    "name": "Vermont State University",
+    "website": "https://vermontstate.edu/",
+    "city": "Randolph",
+    "state": "VT",
+    "computing": 9,
+    "engineering": 9,
+    "data": 0
+  },
+  {
+    "id": 216597,
+    "name": "Villanova University",
+    "website": "https://www.villanova.edu/",
+    "city": "Villanova",
+    "state": "PA",
+    "computing": 60,
+    "engineering": 264,
+    "data": 0
+  },
+  {
+    "id": 234030,
+    "name": "Virginia Commonwealth University",
+    "website": "https://www.vcu.edu/",
+    "city": "Richmond",
+    "state": "VA",
+    "computing": 265,
+    "engineering": 213,
+    "data": 0
+  },
+  {
+    "id": 234085,
+    "name": "Virginia Military Institute",
+    "website": "https://www.vmi.edu/",
+    "city": "Lexington",
+    "state": "VA",
+    "computing": 26,
+    "engineering": 84,
+    "data": 0
+  },
+  {
+    "id": 233921,
+    "name": "Virginia Polytechnic Institute and State University",
+    "website": "https://www.vt.edu/",
+    "city": "Blacksburg",
+    "state": "VA",
+    "computing": 517,
+    "engineering": 1568,
+    "data": 158
+  },
+  {
+    "id": 234155,
+    "name": "Virginia State University",
+    "website": "https://www.vsu.edu/",
+    "city": "Petersburg",
+    "state": "VA",
+    "computing": 24,
+    "engineering": 12,
+    "data": 0
+  },
+  {
+    "id": 234164,
+    "name": "Virginia Union University",
+    "website": "https://www.vuu.edu/",
+    "city": "Richmond",
+    "state": "VA",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 199847,
+    "name": "Wake Forest University",
+    "website": "https://www.wfu.edu/",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "computing": 40,
+    "engineering": 36,
+    "data": 0
+  },
+  {
+    "id": 236896,
+    "name": "Walla Walla University",
+    "website": "https://www.wallawalla.edu/",
+    "city": "College Place",
+    "state": "WA",
+    "computing": 9,
+    "engineering": 28,
+    "data": 0
+  },
+  {
+    "id": 172608,
+    "name": "Walsh College",
+    "website": "https://walshcollege.edu/",
+    "city": "Troy",
+    "state": "MI",
+    "computing": 35,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 154527,
+    "name": "Wartburg College",
+    "website": "https://www.wartburg.edu/",
+    "city": "Waverly",
+    "state": "IA",
+    "computing": 11,
+    "engineering": 13,
+    "data": 0
+  },
+  {
+    "id": 156082,
+    "name": "Washburn University",
+    "website": "https://www.washburn.edu/",
+    "city": "Topeka",
+    "state": "KS",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 216667,
+    "name": "Washington & Jefferson College",
+    "website": "https://www.washjeff.edu/",
+    "city": "Washington",
+    "state": "PA",
+    "computing": 14,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 236939,
+    "name": "Washington State University",
+    "website": "https://wsu.edu/",
+    "city": "Pullman",
+    "state": "WA",
+    "computing": 295,
+    "engineering": 541,
+    "data": 0
+  },
+  {
+    "id": 179867,
+    "name": "Washington University in St Louis",
+    "website": "https://washu.edu/",
+    "city": "St. Louis",
+    "state": "MO",
+    "computing": 235,
+    "engineering": 292,
+    "data": 0
+  },
+  {
+    "id": 181783,
+    "name": "Wayne State College",
+    "website": "https://www.wsc.edu/",
+    "city": "Wayne",
+    "state": "NE",
+    "computing": 36,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 172644,
+    "name": "Wayne State University",
+    "website": "https://wayne.edu/",
+    "city": "Detroit",
+    "state": "MI",
+    "computing": 184,
+    "engineering": 266,
+    "data": 0
+  },
+  {
+    "id": 197221,
+    "name": "Webb Institute",
+    "website": "https://www.webb.edu/",
+    "city": "Glen Cove",
+    "state": "NY",
+    "computing": 0,
+    "engineering": 25,
+    "data": 0
+  },
+  {
+    "id": 230782,
+    "name": "Weber State University",
+    "website": "https://www.weber.edu/",
+    "city": "Ogden",
+    "state": "UT",
+    "computing": 202,
+    "engineering": 48,
+    "data": 0
+  },
+  {
+    "id": 179894,
+    "name": "Webster University",
+    "website": "https://www.webster.edu/",
+    "city": "Saint Louis",
+    "state": "MO",
+    "computing": 39,
+    "engineering": 2,
+    "data": 0
+  },
+  {
+    "id": 168227,
+    "name": "Wentworth Institute of Technology",
+    "website": "https://wit.edu/",
+    "city": "Boston",
+    "state": "MA",
+    "computing": 188,
+    "engineering": 284,
+    "data": 0
+  },
+  {
+    "id": 216764,
+    "name": "West Chester University of Pennsylvania",
+    "website": "https://www.wcupa.edu/",
+    "city": "West Chester",
+    "state": "PA",
+    "computing": 79,
+    "engineering": 11,
+    "data": 1
+  },
+  {
+    "id": 229814,
+    "name": "West Texas A & M University",
+    "website": "https://www.wtamu.edu/",
+    "city": "Canyon",
+    "state": "TX",
+    "computing": 17,
+    "engineering": 69,
+    "data": 0
+  },
+  {
+    "id": 238032,
+    "name": "West Virginia University",
+    "website": "https://www.wvu.edu/",
+    "city": "Morgantown",
+    "state": "WV",
+    "computing": 90,
+    "engineering": 507,
+    "data": 0
+  },
+  {
+    "id": 237950,
+    "name": "West Virginia University Institute of Technology",
+    "website": "https://www.wvutech.edu/",
+    "city": "Beckley",
+    "state": "WV",
+    "computing": 11,
+    "engineering": 32,
+    "data": 0
+  },
+  {
+    "id": 200004,
+    "name": "Western Carolina University",
+    "website": "https://www.wcu.edu/",
+    "city": "Cullowhee",
+    "state": "NC",
+    "computing": 22,
+    "engineering": 53,
+    "data": 0
+  },
+  {
+    "id": 128391,
+    "name": "Western Colorado University",
+    "website": "https://www.western.edu/",
+    "city": "Gunnison",
+    "state": "CO",
+    "computing": 20,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 433387,
+    "name": "Western Governors University",
+    "website": "https://www.wgu.edu/",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "computing": 5845,
+    "engineering": 388,
+    "data": 0
+  },
+  {
+    "id": 149772,
+    "name": "Western Illinois University",
+    "website": "https://www.wiu.edu/",
+    "city": "Macomb",
+    "state": "IL",
+    "computing": 37,
+    "engineering": 19,
+    "data": 0
+  },
+  {
+    "id": 157951,
+    "name": "Western Kentucky University",
+    "website": "https://www.wku.edu/",
+    "city": "Bowling Green",
+    "state": "KY",
+    "computing": 79,
+    "engineering": 95,
+    "data": 31
+  },
+  {
+    "id": 172699,
+    "name": "Western Michigan University",
+    "website": "https://wmich.edu/",
+    "city": "Kalamazoo",
+    "state": "MI",
+    "computing": 61,
+    "engineering": 251,
+    "data": 26
+  },
+  {
+    "id": 168254,
+    "name": "Western New England University",
+    "website": "https://wne.edu/",
+    "city": "Springfield",
+    "state": "MA",
+    "computing": 25,
+    "engineering": 75,
+    "data": 0
+  },
+  {
+    "id": 210429,
+    "name": "Western Oregon University",
+    "website": "https://wou.edu/",
+    "city": "Monmouth",
+    "state": "OR",
+    "computing": 33,
+    "engineering": 0,
+    "data": 2
+  },
+  {
+    "id": 237011,
+    "name": "Western Washington University",
+    "website": "https://wwu.edu/",
+    "city": "Bellingham",
+    "state": "WA",
+    "computing": 130,
+    "engineering": 69,
+    "data": 14
+  },
+  {
+    "id": 168263,
+    "name": "Westfield State University",
+    "website": "https://www.westfield.ma.edu/",
+    "city": "Westfield",
+    "state": "MA",
+    "computing": 15,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 125727,
+    "name": "Westmont College",
+    "website": "https://www.westmont.edu/",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "computing": 11,
+    "engineering": 11,
+    "data": 0
+  },
+  {
+    "id": 149781,
+    "name": "Wheaton College",
+    "website": "https://www.wheaton.edu/",
+    "city": "Wheaton",
+    "state": "IL",
+    "computing": 16,
+    "engineering": 14,
+    "data": 0
+  },
+  {
+    "id": 237057,
+    "name": "Whitman College",
+    "website": "https://www.whitman.edu/",
+    "city": "Walla Walla",
+    "state": "WA",
+    "computing": 16,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 237066,
+    "name": "Whitworth University",
+    "website": "https://www.whitworth.edu/",
+    "city": "Spokane",
+    "state": "WA",
+    "computing": 24,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 156125,
+    "name": "Wichita State University",
+    "website": "https://www.wichita.edu/",
+    "city": "Wichita",
+    "state": "KS",
+    "computing": 108,
+    "engineering": 236,
+    "data": 0
+  },
+  {
+    "id": 216852,
+    "name": "Widener University",
+    "website": "https://www.widener.edu/",
+    "city": "Chester",
+    "state": "PA",
+    "computing": 22,
+    "engineering": 98,
+    "data": 0
+  },
+  {
+    "id": 216931,
+    "name": "Wilkes University",
+    "website": "https://www.wilkes.edu/",
+    "city": "Wilkes-Barre",
+    "state": "PA",
+    "computing": 7,
+    "engineering": 41,
+    "data": 0
+  },
+  {
+    "id": 210401,
+    "name": "Willamette University",
+    "website": "https://www.willamette.edu/",
+    "city": "Salem",
+    "state": "OR",
+    "computing": 13,
+    "engineering": 0,
+    "data": 11
+  },
+  {
+    "id": 231624,
+    "name": "William & Mary",
+    "website": "https://www.wm.edu/",
+    "city": "Williamsburg",
+    "state": "VA",
+    "computing": 93,
+    "engineering": 0,
+    "data": 42
+  },
+  {
+    "id": 179955,
+    "name": "William Jewell College",
+    "website": "https://www.jewell.edu/",
+    "city": "Liberty",
+    "state": "MO",
+    "computing": 0,
+    "engineering": 10,
+    "data": 4
+  },
+  {
+    "id": 187444,
+    "name": "William Paterson University of New Jersey",
+    "website": "https://www.wpunj.edu/",
+    "city": "Wayne",
+    "state": "NJ",
+    "computing": 71,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 131113,
+    "name": "Wilmington University",
+    "website": "https://www.wilmu.edu/",
+    "city": "New Castle",
+    "state": "DE",
+    "computing": 356,
+    "engineering": 0,
+    "data": 10
+  },
+  {
+    "id": 175272,
+    "name": "Winona State University",
+    "website": "https://www.winona.edu/",
+    "city": "Winona",
+    "state": "MN",
+    "computing": 53,
+    "engineering": 25,
+    "data": 16
+  },
+  {
+    "id": 199999,
+    "name": "Winston-Salem State University",
+    "website": "https://www.wssu.edu/",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "computing": 19,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 218964,
+    "name": "Winthrop University",
+    "website": "https://www.winthrop.edu/",
+    "city": "Rock Hill",
+    "state": "SC",
+    "computing": 20,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 206525,
+    "name": "Wittenberg University",
+    "website": "https://www.wittenberg.edu/",
+    "city": "Springfield",
+    "state": "OH",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 218973,
+    "name": "Wofford College",
+    "website": "https://www.wofford.edu/",
+    "city": "Spartanburg",
+    "state": "SC",
+    "computing": 13,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 125897,
+    "name": "Woodbury University",
+    "website": "https://woodbury.edu/",
+    "city": "Burbank",
+    "state": "CA",
+    "computing": 20,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 168421,
+    "name": "Worcester Polytechnic Institute",
+    "website": "https://www.wpi.edu/",
+    "city": "Worcester",
+    "state": "MA",
+    "computing": 237,
+    "engineering": 726,
+    "data": 44
+  },
+  {
+    "id": 168430,
+    "name": "Worcester State University",
+    "website": "https://www.worcester.edu/",
+    "city": "Worcester",
+    "state": "MA",
+    "computing": 28,
+    "engineering": 0,
+    "data": 0
+  },
+  {
+    "id": 206604,
+    "name": "Wright State University-Main Campus",
+    "website": "https://www.wright.edu/",
+    "city": "Dayton",
+    "state": "OH",
+    "computing": 108,
+    "engineering": 112,
+    "data": 0
+  },
+  {
+    "id": 206622,
+    "name": "Xavier University",
+    "website": "https://www.xavier.edu/",
+    "city": "Cincinnati",
+    "state": "OH",
+    "computing": 21,
+    "engineering": 1,
+    "data": 9
+  },
+  {
+    "id": 197708,
+    "name": "Yeshiva University",
+    "website": "https://www.yu.edu/",
+    "city": "New York",
+    "state": "NY",
+    "computing": 48,
+    "engineering": 0,
+    "data": 22
+  },
+  {
+    "id": 217059,
+    "name": "York College of Pennsylvania",
+    "website": "https://www.ycp.edu/",
+    "city": "York",
+    "state": "PA",
+    "computing": 43,
+    "engineering": 87,
+    "data": 0
+  },
+  {
+    "id": 206695,
+    "name": "Youngstown State University",
+    "website": "https://ysu.edu/",
+    "city": "Youngstown",
+    "state": "OH",
+    "computing": 69,
+    "engineering": 106,
+    "data": 1
+  }
+]

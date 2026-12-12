@@ -15,18 +15,24 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useApp } from "@/components/providers";
+import { UniversityMark } from "@/components/universities/university-mark";
+import { addAdvisorTasks, plannerTasks } from "@/lib/advisor/workspace";
+import { toggleCompare, toggleSaved } from "@/lib/storage/state";
 import { MascotMark } from "@/components/studio/mascot";
 import type { SchoolOption } from "@/components/studio/types";
 import type { ApplicantProfile } from "@/types/domain";
 import type {
+  Action,
   AdvisorFact,
   AdvisorFrame,
   AdvisorProfile,
   AdvisorResult,
   Dialogue,
   Language,
+  TutorContext,
 } from "@/lib/advisor/contracts";
 import { answerLanguage } from "@/lib/advisor/language";
+import { guideForContext, tutorQuestions } from "@/lib/advisor/tutor-context";
 import {
   checks,
   fieldCopy,
@@ -36,13 +42,18 @@ import {
 } from "@/lib/advisor/copy";
 import styles from "./advisor-workspace.module.css";
 
-type DemoMode = "catalogue" | "local" | "protected";
+type DemoMode = "catalogue" | "local" | "protected" | "device" | "cloud";
 type Reply = {
   question: string;
   language: Language;
   data?: AdvisorResult;
   dialogue?: Dialogue;
-  coaching?: string;
+  reply?: string;
+  priority?: Action;
+  mode?: "catalogue" | "device" | "groq" | "cloud";
+  cloudConsent?: boolean;
+  cloudIssue?: "busy" | "unavailable" | "invalid";
+  demoConsent?: boolean;
   issue?: "network" | "rate" | "cancel";
 };
 
@@ -113,6 +124,7 @@ function sharedProfile(
 
 function EvidenceDetails({ reply, index }: { reply: Reply; index: number }) {
   const { data, dialogue, language } = reply;
+  const {state, update, ready, blocked} = useApp();
   const [showProfiles, setShowProfiles] = useState(false);
   if (!data || !data.cards.length) return null;
   const t = (en: string, ru: string, kk: string) =>
@@ -151,21 +163,36 @@ function EvidenceDetails({ reply, index }: { reply: Reply; index: number }) {
       .filter((fact) => fact.value !== null)
       .flatMap((fact) => fact.refs),
   ]);
-  const source = data.evidence.find(({ id }) => id === relevantIds[0]);
+  const sources = data.evidence.filter(({id,url}, i, all) =>
+    relevantIds.includes(id) && all.findIndex((entry) => entry.url === url && relevantIds.includes(entry.id)) === i);
+  const disabled = !ready || blocked;
+  const compareIds = data.cards.map(({id}) => id).filter((id) => !state.compare.includes(id));
 
   return (
     <div className={styles.research}>
       <div className={styles.schoolLinks}>
-        {data.cards.map((school) => (
-          <Link
-            href={"/universities/" + school.id}
-            key={school.id}
-            prefetch={false}
-          >
-            {school.name}
-            <ArrowUpRight size={13} />
-          </Link>
-        ))}
+        {data.cards.map((school) => {
+          const saved = state.saved.some((item) => item.universityId === school.id);
+          return <div key={school.id} className={styles.schoolActions}>
+            <Link href={"/universities/" + school.id} prefetch={false}>
+              <UniversityMark university={school} compact />
+              {school.name}
+              <ArrowUpRight size={13} />
+            </Link>
+            {saved ? <Link href="/my-list">{t("Saved", "В списке", "Сақталды")} <Check size={13}/></Link> :
+              <button type="button" disabled={disabled} aria-label={t("Save ", "Сохранить ", "Сақтау ") + school.name}
+                onClick={() => update((current) => current.saved.some((item) => item.universityId === school.id)
+                  ? current : toggleSaved(current, school.id))}>
+                {t("Save", "Сохранить", "Сақтау")}
+              </button>}
+          </div>;
+        })}
+        {data.cards.length > 1 && (compareIds.length && state.compare.length + compareIds.length <= 4 ?
+          <button type="button" disabled={disabled} onClick={() => update((current) =>
+            compareIds.reduce((next,id) => next.compare.includes(id) ? next : toggleCompare(next,id), current))}>
+            {t("Add to Compare", "Добавить к сравнению", "Салыстыруға қосу")}
+          </button> :
+          <Link href="/compare">{t("Open Compare", "Открыть сравнение", "Салыстыруды ашу")}</Link>)}
       </div>
       <details open={compare} className={styles.disclosure}>
         <summary>
@@ -298,15 +325,29 @@ function EvidenceDetails({ reply, index }: { reply: Reply; index: number }) {
             <ChevronDown size={16} />
           </summary>
           <ol className={styles.sourceList}>
-            {data.plan.map((step) => (
+            {data.plan.toSorted((a,b) => Number(b.action === reply.priority) - Number(a.action === reply.priority)).map((step) => (
               <li key={step.action}>
                 {label(language, stepCopy[step.action])}
               </li>
             ))}
           </ol>
+          <div className={styles.planActions}>
+            {data.cards.map((school) => {
+              const tasks = plannerTasks(school, data, language, reply.priority);
+              const item = state.saved.find((entry) => entry.universityId === school.id);
+              const count = tasks.filter((task) => !item?.tasks.some((saved) => saved.id === task.id)).length;
+              return count ? <button type="button" key={school.id} className={styles.researchButton}
+                disabled={disabled} onClick={() => update((current) => addAdvisorTasks(current, school.id, tasks))}>
+                <UniversityMark university={school} compact />
+                {school.name} · {t("Add to planner", "В планировщик", "Жоспарға қосу")} (+{count})
+              </button> : <Link key={school.id} className={styles.researchButton} href="/planner">
+                <Check size={14}/>{school.name} · {t("Open planner", "Открыть планировщик", "Жоспарды ашу")}
+              </Link>;
+            })}
+          </div>
         </details>
       )}
-      {source && (
+      {sources.length > 0 && (
         <details className={styles.disclosure}>
           <summary>
             <h3>
@@ -320,7 +361,7 @@ function EvidenceDetails({ reply, index }: { reply: Reply; index: number }) {
             <ChevronDown size={16} />
           </summary>
           <ul className={styles.sourceList}>
-            <li id={`advisor-source-${index}-1`}>
+            {sources.map((source, i) => <li key={source.url} id={`advisor-source-${index}-${i+1}`}>
               <a href={source.url} target="_blank" rel="noreferrer">
                 {source.title}
                 <ArrowUpRight size={13} />
@@ -329,7 +370,7 @@ function EvidenceDetails({ reply, index }: { reply: Reply; index: number }) {
                 {t("Checked", "Проверено", "Тексерілген")} {source.checkedAt}
                 {source.cycle ? " · " + source.cycle : ""}
               </small>
-            </li>
+            </li>)}
           </ul>
         </details>
       )}
@@ -342,11 +383,13 @@ export function AdvisorWorkspace({
   options,
   selected,
   initialQuestion = "",
+  tutor,
 }: {
   language: Language;
   options: SchoolOption[];
   selected?: string;
   initialQuestion?: string;
+  tutor?: TutorContext;
 }) {
   const t = (en: string, ru: string, kk: string) =>
     label(language, [en, ru, kk]);
@@ -355,6 +398,8 @@ export function AdvisorWorkspace({
   const [attach, setAttach] = useState(false);
   const [turns, setTurns] = useState<Reply[]>([]);
   const [question, setQuestion] = useState(initialQuestion);
+  const [activeTutor, setActiveTutor] = useState(tutor);
+  const guide = activeTutor && guideForContext(activeTutor, language);
   const [demo, setDemo] = useState<DemoMode>("catalogue");
   const [consent, setConsent] = useState(false);
   const [token, setToken] = useState("");
@@ -375,13 +420,14 @@ export function AdvisorWorkspace({
           turn.dialogue.focus !== "general"),
     );
   const last = turns.at(-1);
+  const preceding = turns.slice(contextStart).at(-1);
 
   useEffect(() => {
     const controller = new AbortController();
     fetch("/api/advisor", { signal: controller.signal })
       .then((response) => response.json())
       .then(({ mode }) => {
-        if (mode === "local" || mode === "protected") setDemo(mode);
+        if (mode === "local" || mode === "protected" || mode === "device" || mode === "cloud") setDemo(mode);
       })
       .catch(() => {});
     return () => {
@@ -395,7 +441,7 @@ export function AdvisorWorkspace({
     const newest = scrollArea.current.lastElementChild;
     if (newest instanceof HTMLElement)
       scrollArea.current.scrollTop = newest.offsetTop - 10;
-  }, [turns.length, last?.dialogue]);
+  }, [turns.length, last?.dialogue, last?.reply]);
 
   function suggest(text: string) {
     setQuestion(text);
@@ -405,23 +451,25 @@ export function AdvisorWorkspace({
     event.preventDefault();
     const text = question.trim();
     if (!text || active.current) return;
-    const replyLanguage = answerLanguage(
-      text,
-      previous?.dialogue?.kind === "clarify" ? previous.language : language,
-    );
+    const replyLanguage = answerLanguage(text, preceding?.language ?? language);
     const index = turns.length;
+    const demoConsent = (demo === "local" || demo === "protected") && consent;
+    const cloudConsent = demo === "cloud" && consent;
+    const shareTurn = demo === "device" || (cloudConsent && preceding?.cloudConsent);
     const controller = new AbortController();
     active.current = controller;
     focusLatest.current = true;
     setBusy(true);
     setQuestion("");
-    setTurns((all) => [...all, { question: text, language: replyLanguage }]);
+    setTurns((all) => [
+      ...all,
+      { question: text, language: replyLanguage, demoConsent, cloudConsent },
+    ]);
     const patch = (next: Partial<Reply>) =>
       setTurns((all) =>
         all.map((item, i) => (i === index ? { ...item, ...next } : item)),
       );
     let received = false;
-    const demoConsent = demo !== "catalogue" && consent;
     try {
       const response = await fetch("/api/advisor", {
         method: "POST",
@@ -436,6 +484,14 @@ export function AdvisorWorkspace({
           conversation: true,
           question: text,
           language: replyLanguage,
+          context: activeTutor,
+          previousDirectoryId: preceding?.dialogue?.directory?.id,
+          cloudConsent,
+          previousReply: shareTurn ? (preceding?.reply ?? preceding?.dialogue?.message)?.slice(0,650) : undefined,
+          previousQuestion:
+            (shareTurn || (demoConsent && preceding?.demoConsent)) && preceding?.dialogue
+              ? preceding.question.slice(0, 350)
+              : undefined,
           universityIds: schoolIds,
           profile: attach ? sharedProfile(state.profile) : undefined,
           previous: previous?.data
@@ -468,7 +524,7 @@ export function AdvisorWorkspace({
             received = true;
             patch({ data: frame.result, dialogue: frame.dialogue });
           }
-          if (frame.type === "done") patch({ coaching: frame.coaching });
+          if (frame.type === "done") patch({ reply: frame.reply, priority:frame.priority, mode:frame.mode, cloudIssue:frame.cloudIssue });
         }
       }
       if (!received) patch({ issue: "network" });
@@ -497,7 +553,7 @@ export function AdvisorWorkspace({
               )}
             </h1>
             <p>
-              {t(
+              {demo === "device" ? t("Local AI · Qwen3 4B", "Локальный ИИ · Qwen3 4B", "Жергілікті ЖИ · Qwen3 4B") : t(
                 "Ask Maple about programmes, funding and your next step.",
                 "Спросите Мэйпл о программах, стипендиях или следующем шаге.",
                 "Мейплден бағдарламалар, шәкіртақы және келесі қадам туралы сұраңыз.",
@@ -518,6 +574,17 @@ export function AdvisorWorkspace({
             : ""}
         </button>
       </header>
+      {guide && (
+        <div className={styles.tutorContext}>
+          <BookOpen size={17} aria-hidden />
+          <Link href={guide.href}>
+            {guide.route ? guide.route + " · " : ""}
+            {guide.title}
+          </Link>
+          <button type="button" onClick={() => { setActiveTutor(undefined); setContextStart(turns.length); setQuestion(""); }}
+            aria-label={t("Clear topic","Сменить тему","Тақырыпты өзгерту")}><X size={16}/></button>
+        </div>
+      )}
       {showContext && (
         <section className={styles.context}>
           <label>
@@ -591,8 +658,20 @@ export function AdvisorWorkspace({
           )}
         </section>
       )}
-      {demo !== "catalogue" && (
-        <details className={styles.demo}>
+      {demo === "cloud" && (
+        <label className={styles.cloud}>
+          <input type="checkbox" checked={consent} disabled={busy}
+            onChange={event => { setConsent(event.target.checked); setContextStart(turns.length); }} />
+          <span>
+            <strong>{t("Use cloud AI","Включить облачный ИИ","Бұлттық ЖИ қосу")} · Qwen3 Next 80B</strong>
+            {t("Share this question, one previous exchange and any attached academic profile with Vercel AI Gateway and its model provider. Omit personal details.",
+              "Вопрос, один предыдущий обмен и прикреплённый учебный профиль отправятся в Vercel AI Gateway и провайдеру модели. Уберите личные данные.",
+              "Сұрақ, алдыңғы бір сұрақ пен жауап және тіркелген оқу профилі Vercel AI Gateway мен модель провайдеріне жіберіледі. Жеке деректерді қоспаңыз.")}
+          </span>
+        </label>
+      )}
+      {(demo === "local" || demo === "protected") && (
+        <details className={styles.demo} open={demo === "local"}>
           <summary>
             {t("Authorized AI demo", "Закрытое демо ИИ", "Жабық ЖИ демосы")}
           </summary>
@@ -603,9 +682,9 @@ export function AdvisorWorkspace({
               onChange={(event) => setConsent(event.target.checked)}
             />
             {t(
-              "I’m 18+ and my question is synthetic. I allow AidMap to send this demo question to Groq.",
-              "Мне 18+, и мой вопрос вымышленный. Разрешаю AidMap передать этот демовопрос в Groq.",
-              "Жасым 18-ден асқан, сұрағым ойдан шығарылған. AidMap осы демо сұрақты Groq-қа жібере алады.",
+              "I’m 18+ and I’m using fictional examples. Allow AidMap to send my demo questions to Groq.",
+              "Мне 18+, и я использую вымышленные примеры. Разрешаю AidMap передавать мои демовопросы в Groq.",
+              "Жасым 18-ден асқан, ойдан шығарылған мысалдарды қолданамын. AidMap демо сұрақтарымды Groq-қа жібере алады.",
             )}
           </label>
           {demo === "protected" && (
@@ -633,7 +712,7 @@ export function AdvisorWorkspace({
             )}
           </h2>
           <div className={styles.suggestions}>
-            {starters.map((copy) => (
+            {(guide ? tutorQuestions : starters).map((copy) => (
               <button
                 key={copy[0]}
                 type="button"
@@ -693,20 +772,47 @@ export function AdvisorWorkspace({
                 <div className={styles.answer}>
                   <MascotMark size={16} />
                   <div className={styles.answerBody}>
-                    {turn.dialogue && (
-                      <p className={styles.message}>{turn.dialogue.message}</p>
+                    {(turn.dialogue || turn.reply) && (
+                      <div aria-live="polite">
+                        {turn.reply && (
+                          <p className={styles.modelLabel}>
+                            {r("Maple AI", "Мэйпл · ИИ", "Мейпл · ЖИ")}
+                            {turn.mode === "cloud" && " · Qwen3 Next 80B"}
+                          </p>
+                        )}
+                        {busy && i === turns.length - 1 && (demo === "device" || turn.demoConsent || turn.cloudConsent) && !turn.mode &&
+                          <p className={styles.status} role="status">{r("Maple is thinking…","Мэйпл готовит ответ…","Мейпл жауап дайындауда…")}</p>}
+                        {turn.cloudIssue && <p role="status" className={styles.modelLabel}>
+                          {turn.cloudIssue === "busy" ? r("AI limit reached · AidMap guide","Лимит ИИ исчерпан · Справка AidMap","ЖИ шегіне жеттіңіз · AidMap нұсқаулығы") :
+                            turn.cloudIssue === "invalid" ? r("AI reply failed checks · AidMap guide","Ответ ИИ не прошёл проверку · Справка AidMap","ЖИ жауабы тексеруден өтпеді · AidMap нұсқаулығы") :
+                            r("Cloud AI unavailable · AidMap guide","Облако недоступно · Справка AidMap","Бұлттық ЖИ қолжетімсіз · AidMap нұсқаулығы")}
+                        </p>}
+                        {turn.mode === "catalogue" && (demo === "device" || turn.demoConsent) &&
+                            !["welcome","thanks","directory"].includes(turn.dialogue?.kind ?? "") &&
+                          <p className={styles.modelLabel}>{r("AI unavailable · AidMap guide","ИИ недоступен · Справка AidMap","ЖИ қолжетімсіз · AidMap нұсқаулығы")}</p>}
+                        <p className={styles.message}>
+                          {turn.reply ?? turn.dialogue?.message}
+                        </p>
+                      </div>
                     )}
-                    {turn.coaching && (
-                      <p className={styles.coaching}>
-                        <strong>
-                          {r(
-                            "Maple’s AI suggestion",
-                            "Совет ИИ от Мэйпл",
-                            "Мейплдің ЖИ кеңесі",
-                          )}
-                        </strong>
-                        {turn.coaching}
-                      </p>
+                    {turn.dialogue?.directory && <Link className={styles.researchButton}
+                      href={"/explore/directory?q="+encodeURIComponent(turn.dialogue.directory.name)}>
+                      {r("View directory record","Открыть в справочнике","Анықтамалықтан ашу")} <ArrowRight size={14}/>
+                    </Link>}
+                    {turn.dialogue?.source && (
+                      <a
+                        className={styles.researchButton}
+                        href={turn.dialogue.source}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {turn.dialogue.directory ? r("University website","Сайт вуза","Университет сайты") : r(
+                          "Official instructions",
+                          "Официальная инструкция",
+                          "Ресми нұсқаулық",
+                        )}
+                        <ArrowUpRight size={14} aria-hidden />
+                      </a>
                     )}
                     {turn.dialogue?.library ? (
                       <Link
@@ -847,9 +953,9 @@ export function AdvisorWorkspace({
       <p className={styles.note}>
         <Check size={13} />
         {t(
-          "Official sources appear under each answer. Review private drafts in Essays.",
-          "Официальные ссылки под ответами. Личные черновики проверяйте в разделе «Эссе».",
-          "Ресми сілтемелер жауап астында. Жеке жобаларды «Эссе» бөлімінде тексеріңіз.",
+          "Review private drafts in Essays.",
+          "Личные черновики проверяйте в разделе «Эссе».",
+          "Жеке жобаларды «Эссе» бөлімінде тексеріңіз.",
         )}
       </p>
     </div>

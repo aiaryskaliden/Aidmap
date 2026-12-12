@@ -1,4 +1,5 @@
 "use client";
+import { UniversityMark } from "@/components/universities/university-mark";
 import { useState } from "react";
 import Link from "next/link";
 import type { AdmissionsDossier } from "@/types/admissions";
@@ -304,6 +305,7 @@ export function RequirementMatrix() {
                 <tr key={s.universityId}>
                   <th scope="row">
                     <Link href={`/universities/${s.universityId}#checklist`}>
+                      <UniversityMark university={{id:s.universityId}} compact />
                       {findUniversity(s.universityId)?.shortName}
                     </Link>
                     <small>{s.applicationType || "Round not selected"}</small>

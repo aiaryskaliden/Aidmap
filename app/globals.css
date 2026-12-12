@@ -6693,7 +6693,8 @@ button.catalogue-expand:hover { background: var(--accent-soft); color: var(--acc
   .catalogue-quick-filters > button { font-size: 11px; gap: 4px; padding-inline: 6px; }
   .catalogue-quick-filters > button svg { width: 13px; }
   .catalogue-heading { margin-bottom: 14px; }
-  .catalogue-heading :is(p, .cycle-label) { display: none; }
+  .catalogue-heading .cycle-label { display: none; }
+  .catalogue-heading p { font-size: 13px; line-height: 1.5; }
   .explore-page .results-controls > :is(select, .view-toggle) { display: none; }
 }
 .catalogue-drawer-sort { margin-top: 12px; }

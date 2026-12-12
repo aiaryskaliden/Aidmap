@@ -1,4 +1,5 @@
 "use client";
+import { UniversityMark } from "@/components/universities/university-mark";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { ArrowRight, Bookmark, CheckCircle2, CircleHelp, Sparkles } from "lucide-react";
@@ -119,16 +120,19 @@ export default function MatchPage() {
               const studentSat = profile.sat;
               return (
                 <article className="university-card" key={u.id} style={{ display: "grid", gap: "0.8rem", alignContent: "start" }}>
-                  <div className="card-identity">
-                    <h3><Link href={`/universities/${u.id}`}>{u.name}</Link></h3>
-                    <p className="location">{u.city} · {u.country}</p>
+                  <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
+                    <UniversityMark university={u} />
+                    <div className="card-identity">
+                      <h3><Link href={`/universities/${u.id}`}>{u.name}</Link></h3>
+                      <p className="location">{u.city} · {u.country}</p>
+                    </div>
                   </div>
                   <div>
                     <strong style={{ fontSize: "1.35rem" }}>
                       {fit.score === null ? "Not enough verified data" : `${fit.score}/100 points`}
                     </strong>
                     <p className="tiny-note">
-                      {fit.coverage}/100 criteria points checked against published evidence. NOT an admission probability.
+                      Evidence coverage · {fit.coverage}/100. Admission odds are not calculated.
                     </p>
                     <div
                       aria-label={`Evidence coverage ${fit.coverage} out of 100`}

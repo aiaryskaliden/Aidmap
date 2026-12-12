@@ -1,4 +1,5 @@
 "use client";
+import { UniversityMark } from "@/components/universities/university-mark";
 
 import Link from "next/link";
 import {
@@ -152,7 +153,7 @@ export function FinalReview({
           <section className={style.panel}>
             <div className={style.listHeading}>
               <div className={style.sectionHeading}>
-                <ClipboardCheck size={19} />
+                <UniversityMark university={school} />
                 <h2>{school.name}</h2>
               </div>
               <Link

@@ -296,7 +296,7 @@ function FiltersPanel({
     </>
   );
 }
-export default function Explorer({ initialSearch }: { initialSearch: string }) {
+export default function Explorer({ initialSearch, directorySize }: { initialSearch: string; directorySize: number }) {
   const { state, ready } = useApp();
   // Keep controlled inputs synchronous while Next updates its navigation state.
   const search = useSyncExternalStore(
@@ -383,7 +383,16 @@ export default function Explorer({ initialSearch }: { initialSearch: string }) {
       <header className="catalogue-heading">
         <div>
           <h1>Universities</h1>
-          <p>Explore undergraduate programs, admission rates and funding.</p>
+          <p>
+            {universities.length} admissions profiles ·{" "}
+            <Link
+              prefetch={false}
+              style={{ color: "var(--accent)", fontWeight: 600 }}
+              href={"/explore/directory" + (filters.q ? "?q=" + encodeURIComponent(filters.q) : "")}
+            >
+              Search {directorySize} more US universities →
+            </Link>
+          </p>
         </div>
         <span className="cycle-label">{countries.length} countries</span>
       </header>
