@@ -24,11 +24,11 @@ export function AdmissionRateStat({
   return (
     <div className={profile ? "admit-stat admit-stat-profile" : "admit-stat"}>
       <span>
-        {rate?.metric === "offer"
+        {rate.shortLabel ?? (rate.metric === "offer"
           ? "Offer rate"
           : rate?.scope === "undergraduate · all entry years"
             ? "Undergrad admit rate"
-            : "Acceptance rate"}
+            : "Acceptance rate")}
       </span>
       <strong>{rate ? formatAdmissionRate(rate) : "—"}</strong>
       {rate && <small>{formatAdmissionCycle(rate)}</small>}

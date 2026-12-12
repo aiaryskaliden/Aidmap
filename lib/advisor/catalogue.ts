@@ -1,3 +1,4 @@
+import { getTuition, quoteAmount, quoteLabel } from "@/lib/tuition";
 import { universityAliases } from "@/lib/university-aliases";
 import {
   opportunities,
@@ -509,10 +510,14 @@ function schoolFacts(
     },
     cost: () =>
       f("cost", u.annualCost, (v) => money(u.costCurrency, v, language)),
-    tuition: () =>
-      f("tuition", tuitionFor(u), (v) => money(u.costCurrency, v, language) +
+    tuition: () => {
+      const fee = getTuition(u.id);
+      if (fee) return f("tuition", { ...tuitionFor(u), value: fee.value },
+        () => [quoteLabel(fee), quoteAmount(fee), fee.note].join(" · "));
+      return f("tuition", tuitionFor(u), (v) => money(u.costCurrency, v, language) +
           (u.sources.some(s=>u.costSourceIds.includes(s.id)&&s.url.startsWith("https://collegescorecard.ed.gov/"))
-            ? label(language, [" (out-of-state, fees included)", " (для нерезидентов штата, со сборами)", " (штаттан тыс, алымдармен)"]) : "")),
+            ? label(language, [" (out-of-state, fees included)", " (для нерезидентов штата, со сборами)", " (штаттан тыс, алымдармен)"]) : ""));
+    },
     admissionDeadline: () => f("admissionDeadline", deadlineFact(u, false)),
     aidDeadline: () => f("aidDeadline", deadlineFact(u, true)),
     aidForms: () => f("aidForms", u.aidForms),

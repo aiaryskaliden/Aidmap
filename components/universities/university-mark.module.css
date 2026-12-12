@@ -18,3 +18,17 @@
   height: 22px;
   border-radius: 6px;
 }
+
+.tile.tile[data-variant="reverse"] {
+  background: #152f49;
+  border-color: #25405d;
+  padding: 3px;
+}
+.tile.tile[data-variant="native"] {
+  background: radial-gradient(circle, #fff 44%, #edf3fa);
+  box-shadow: inset 0 0 0 2px white;
+  border-color: #d5dfeb;
+}
+.tile.tile[data-variant="native"] img {
+  object-fit: scale-down;
+}

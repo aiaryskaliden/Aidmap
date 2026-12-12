@@ -6752,3 +6752,16 @@ button.catalogue-expand:hover { background: var(--accent-soft); color: var(--acc
     display: none;
   }
 }
+
+.catalogue-tuition a.catalogue-price {
+  display: grid;
+  min-width: 0;
+  color: inherit;
+  font-weight: inherit;
+  overflow-wrap: anywhere;
+}
+.catalogue-price span {
+  color: var(--muted);
+  font-size: 11px;
+}
+.catalogue-price strong { white-space: normal; font-size: 14px; }

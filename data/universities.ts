@@ -13,6 +13,7 @@ import internationalExpansion from "./research-expansion-international.json";
 import catalogueExpansion from "./research-expansion-100.json";
 import ukExpansion from "./research-uk-2027.json";
 import additionalInternationalExpansion from "./research-expansion-150.json";
+import { getTuition, annualTuition, quoteLabel } from "@/lib/tuition";
 import profileRechecks from "./research-rechecked-2026-11.json";
 import {
   emptyCosts,
@@ -131,6 +132,7 @@ const research: Research[] = (
   ...r,
   findings: [
     ...r.findings,
+    ...tuitionEvidence(r.slug),
     ...(scorecardBySlug.has(r.slug) && !r.findings.some(f=>f.field==="tuition") ? [tuitionFinding(scorecardBySlug.get(r.slug)!)] : []),
     ...((testingUpdates.find((x) => x.slug === r.slug)?.findings ??
       []) as Finding[]),
@@ -138,6 +140,14 @@ const research: Research[] = (
       []) as Finding[]),
   ],
 }));
+function tuitionEvidence(id: string): Finding[] {
+  const fee = getTuition(id);
+  if (!fee) return [];
+  return [{
+    field: "tuition", sourceUrl: fee.url, title: quoteLabel(fee) + " · undergraduate",
+    value: annualTuition(fee), checkedAt: fee.checkedAt, cycle: fee.cycle, note: fee.note,
+  }];
+}
 const baseUniversities = research.map((r): University => {
     const sources: EvidenceSource[] = r.findings.map((f, i) => ({
       id: `${r.slug}-${i + 1}`,
@@ -146,7 +156,7 @@ const baseUniversities = research.map((r): University => {
       checkedAt: f.checkedAt,
       cycle: f.cycle,
       type: "official",
-      status: f.value === null ? "needs-rechecking" : "verified",
+      status: f.value === null && !(f.field === "tuition" && getTuition(r.slug)?.url === f.sourceUrl) ? "needs-rechecking" : "verified",
       fields: [
         f.field,
         ...(f.field === "aidFormsDetail" ? ["aidForms"] : []),
@@ -337,7 +347,7 @@ const baseUniversities = research.map((r): University => {
       feeWaiver: get<boolean>("feeWaiver"),
       applicationFee: get<number>("applicationFee"),
       costs: { ...emptyCosts, tuition: tuition.value },
-      costCurrency: r.costCurrency ?? (region === "United States" ? "USD" : region === "Europe" ? "EUR" : r.country === "China" ? "CNY" : r.country === "Hong Kong" ? "HKD" : r.country === "Kazakhstan" ? "KZT" : r.country === "United Arab Emirates" ? "AED" : "USD"),
+      costCurrency: (tuition.value !== null ? getTuition(r.slug)?.currency : undefined) ?? r.costCurrency ?? (region === "United States" ? "USD" : region === "Europe" ? "EUR" : r.country === "China" ? "CNY" : r.country === "Hong Kong" ? "HKD" : r.country === "Kazakhstan" ? "KZT" : r.country === "United Arab Emirates" ? "AED" : "USD"),
       costCycle: tuition.cycle ?? annualCost.cycle,
       costSourceIds: tuition.sourceIds,
       sources,

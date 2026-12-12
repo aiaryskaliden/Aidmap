@@ -2,7 +2,9 @@
 
 AidMap helps international undergraduate applicants find universities, research funding, and prepare applications. It connects published admissions and aid sources with a browser-local workspace for shortlists, comparisons, essays, tasks, and deadlines.
 
-**1,000 universities · 27 countries and territories · 110 funding options · 3,070 source-linked evidence records**
+**1,000 universities · 27 countries and territories · 110 funding options · 3,139 source-linked evidence records**
+
+See the [December evidence review](docs/CATALOGUE-2026-12.md) for admissions coverage, fee qualifications and unresolved data gaps.
 
 Explore combines 150 individually researched profiles with 850 [US institutions](docs/IPEDS.md) in one search, shortlist, comparison and planner. The 850 profiles cover historical subject areas, tuition with fees and admissions data. Confirm international eligibility, current programmes and aid with each institution.
 

@@ -16,6 +16,16 @@ test("pricing leaves the workspace and offers a direct return to the library", a
   await expect(
     page.getByText("2 student profile guides", { exact: true }),
   ).toBeVisible();
+  for (const title of [
+    "Essay reading guides",
+    "Student profiles",
+    "University workspaces",
+  ]) {
+    const button = page.getByRole("button", { name: title, exact: true });
+    await button.click();
+    await expect(button).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator("#pro-demo h3")).toHaveText(title);
+  }
   await page.getByRole("button", { name: "Yearly", exact: true }).click();
   await expect(page.getByText("$84", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Try Pro preview" }).click();
@@ -44,6 +54,16 @@ test("a university plan opens with Pro and keeps drafts and tasks across plan ch
     page.getByRole("button", { name: "Checklist", exact: true }),
   ).toHaveCount(0);
   await page.getByRole("link", { name: "Compare plans" }).click();
+  for (const title of [
+    "Essay reading guides",
+    "Student profiles",
+    "University workspaces",
+  ]) {
+    const button = page.getByRole("button", { name: title, exact: true });
+    await button.click();
+    await expect(button).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator("#pro-demo h3")).toHaveText(title);
+  }
   await page.getByRole("button", { name: "Yearly", exact: true }).click();
   await expect(page.getByText("$84", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Try Pro preview" }).click();

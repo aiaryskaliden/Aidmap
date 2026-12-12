@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { libraryPreviews } from "@/lib/discovery/catalogue";
 import { PricingPlans } from "@/components/billing/pricing-plans";
 import { getMembership } from "@/lib/billing/membership";
 import { billingReturnPath } from "@/lib/billing/plans";
@@ -23,6 +24,8 @@ export default async function PricingPage({
   ]);
   return (
     <PricingPlans
+      essays={libraryPreviews("essay").length}
+      profiles={libraryPreviews("profile").length}
       plan={membership.plan}
       mode={membership.mode}
       canManage={membership.canManage}

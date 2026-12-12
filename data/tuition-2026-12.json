@@ -1,0 +1,627 @@
+{
+  "bologna": {
+    "value": 1000,
+    "cycle": "2026–27",
+    "note": "Reduced first-cycle fee for qualifying first-year applicants from eligible countries. Add €157.04 in charges. Not the standard rate.",
+    "kind": "reduced",
+    "currency": "EUR",
+    "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries",
+    "checkedAt": "2026-12-12"
+  },
+  "sciences-po": {
+    "value": 14900,
+    "cycle": "2026–27",
+    "note": "Undergraduate students whose parents are tax residents outside the EEA, before exemptions.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://www.sciencespo.fr/en/admissions-and-financial-aid/tuition-fees/",
+    "checkedAt": "2026-12-12"
+  },
+  "amsterdam": {
+    "value": 19100,
+    "cycle": "2026–27",
+    "note": "Politics, Psychology, Law and Economics (PPLE), non-EU/EEA.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://pple.uva.nl/how-to-apply/fees-and-costs/tuition-fees-and-costs.html",
+    "checkedAt": "2026-12-12"
+  },
+  "corvinus-budapest": {
+    "value": 7000,
+    "cycle": "2027–28",
+    "note": "Applied Economics BSc, non-EEA.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://www.uni-corvinus.hu/post/landing-page/bachelors/bsc-in-applied-economics/?lang=en",
+    "checkedAt": "2026-12-12"
+  },
+  "debrecen": {
+    "value": 7000,
+    "cycle": "Published rate",
+    "note": "Computer Science BSc, annual tuition in USD. Check the intake before applying.",
+    "kind": "annual",
+    "currency": "USD",
+    "url": "https://edu.unideb.hu/p/computer-science-bsc",
+    "checkedAt": "2026-12-12"
+  },
+  "szeged": {
+    "value": 6400,
+    "cycle": "2026–27",
+    "note": "Computer Science BSc, two semesters at €3,200. Application and exam charges excluded.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://u-szeged.hu/download.php?docID=177350#page=1",
+    "checkedAt": "2026-12-12"
+  },
+  "rhine-waal": {
+    "value": 0,
+    "cycle": "Published rate",
+    "note": "International Relations BA. Semester contributions still apply. Confirm for the intended intake.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://www.hochschule-rhein-waal.de/fileadmin/upload_redaktion/Fakult%C3%A4ten/G%C3%96/Studiengangsflyer/IR_Flyer.pdf#page=2",
+    "checkedAt": "2026-12-12"
+  },
+  "cuhk-shenzhen": {
+    "value": 162000,
+    "cycle": "2027–28",
+    "note": "International undergraduate entry. Housing and incidental charges excluded.",
+    "kind": "annual",
+    "currency": "CNY",
+    "url": "https://intladmissions.cuhk.edu.cn/en/page/54",
+    "checkedAt": "2026-12-12"
+  },
+  "mbzuai": {
+    "value": 45000,
+    "cycle": "Published rate",
+    "note": "BSc in AI, annual tuition in USD before scholarships. Confirm the intake.",
+    "kind": "usd",
+    "currency": "USD",
+    "url": "https://mbzuai.ac.ae/research/divisions/undergraduate-studies-division/admissions",
+    "checkedAt": "2026-12-12"
+  },
+  "nazarbayev-university": {
+    "value": 15000,
+    "cycle": "Published rate",
+    "note": "Standard fee-paying undergraduate programme in USD. Confirm the intake and resident rate.",
+    "kind": "annual",
+    "currency": "USD",
+    "url": "https://nu.edu.kz/admissions/fees-and-funding/",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-british-columbia": {
+    "value": 53082,
+    "cycle": "2026–27",
+    "note": "Vancouver, international Computer Science, 30 credits.",
+    "kind": "annual",
+    "currency": "CAD",
+    "url": "https://students.ubc.ca/finances/tuition-fees/undergraduate-tuition-fees/",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-toronto": {
+    "value": 66110,
+    "cycle": "2026–27",
+    "note": "Scarborough, international first-year Computer Science. Upper-year fees differ.",
+    "kind": "annual",
+    "currency": "CAD",
+    "url": "https://www.utsc.utoronto.ca/admissions/sites/utsc.utoronto.ca.admissions/files/docs/UTSC-Viewbook_2026-27_FINAL-digital.pdf#page=11",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-alberta": {
+    "value": 39792,
+    "cycle": "2026–27",
+    "note": "International Faculty of Science, first-year estimate.",
+    "kind": "estimate",
+    "currency": "CAD",
+    "url": "https://www.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2026-27/viewbook-international-2026-27-web.pdf#page=17",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-waterloo": {
+    "value": 73000,
+    "cycle": "2026–27",
+    "note": "International Computer Science, two terms including incidental fees. Books excluded.",
+    "kind": "fees",
+    "currency": "CAD",
+    "url": "https://uwaterloo.ca/future-students/financing/tuition",
+    "checkedAt": "2026-12-12"
+  },
+  "hong-kong-university-of-science-and-technology": {
+    "value": 260000,
+    "cycle": "2027–28",
+    "note": "Non-local undergraduate students, excluding visiting students.",
+    "kind": "annual",
+    "currency": "HKD",
+    "url": "https://join.hkust.edu.hk/fees-and-scholarships",
+    "checkedAt": "2026-12-12"
+  },
+  "city-university-of-hong-kong": {
+    "value": 240000,
+    "cycle": "2027–28",
+    "note": "Non-local undergraduate, excluding veterinary medicine and any other programme exceptions.",
+    "kind": "annual",
+    "currency": "HKD",
+    "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=local",
+    "checkedAt": "2026-12-12"
+  },
+  "kaist": {
+    "value": 6866000,
+    "cycle": "Published rate",
+    "note": "Annual undergraduate tuition before KAIST scholarship. Confirm intake and renewal rules.",
+    "kind": "annual",
+    "currency": "KRW",
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa",
+    "checkedAt": "2026-12-12"
+  },
+  "qatar-university": {
+    "value": 1400,
+    "cycle": "2023–26",
+    "note": "Engineering, per credit hour for entrants from fall 2023 to summer 2026. Other subject rates may apply.",
+    "kind": "credit",
+    "currency": "QAR",
+    "url": "https://www.cse.qu.edu.qa/en-us/students/admission/undergraduate/Pages/tuition-fees.aspx",
+    "checkedAt": "2026-12-12"
+  },
+  "tampere-university": {
+    "value": 12000,
+    "cycle": "2027–28",
+    "note": "Bachelor's in Software Engineering, non-EU/EEA.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/software-engineering",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-oulu": {
+    "value": 10000,
+    "cycle": "2027–28",
+    "note": "Computer Science and Engineering, non-EU/EEA, before discounts.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://tietoturva.oulu.fi/en/apply/bachelors-computer-science-and-engineering",
+    "checkedAt": "2026-12-12"
+  },
+  "national-university-of-singapore": {
+    "value": 39200,
+    "cycle": "2024–25",
+    "note": "Computing, annual non-subsidised international tuition for the 2024 cohort.",
+    "kind": "annual",
+    "currency": "SGD",
+    "url": "https://nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf#page=6",
+    "checkedAt": "2026-12-12"
+  },
+  "nanyang-technological-university": {
+    "value": 40600,
+    "cycle": "2026–27",
+    "note": "Standard lab-based undergraduate programme without subsidy, inclusive of GST. Programme exceptions apply.",
+    "kind": "annual",
+    "currency": "SGD",
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-aizu": {
+    "value": 520800,
+    "cycle": "Published rate",
+    "note": "School of Computer Science and Engineering, annual tuition only. Check entrant year and separate admission fee.",
+    "kind": "annual",
+    "currency": "JPY",
+    "url": "https://u-aizu.ac.jp/en/admissions/tuition/",
+    "checkedAt": "2026-12-12"
+  },
+  "kyushu-university": {
+    "value": 535800,
+    "cycle": "Published rate",
+    "note": "International undergraduate engineering, published full amount before any first-year exemption.",
+    "kind": "annual",
+    "currency": "JPY",
+    "url": "https://www.eng.kyushu-u.ac.jp/en/undergraduate/undergraduate-international-programs/",
+    "checkedAt": "2026-12-12"
+  },
+  "monash-university": {
+    "value": 58940,
+    "cycle": "2027",
+    "note": "Bachelor of Computer Science, full-time international course load.",
+    "kind": "annual",
+    "currency": "AUD",
+    "url": "https://www.monash.edu/study/courses/find-a-course/computer-science-c2001?international=true",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-auckland": {
+    "value": 49581.6,
+    "cycle": "2027",
+    "note": "Bachelor of Science, international 120-point estimate. Depends on courses. Student services excluded.",
+    "kind": "range",
+    "currency": "NZD",
+    "upper": 60909.6,
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-canterbury": {
+    "value": 45000,
+    "cycle": "2027",
+    "note": "Bachelor of Computer Science, international 120-point estimate.",
+    "kind": "estimate",
+    "currency": "NZD",
+    "url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/bachelor-of-computer-science",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-edinburgh": {
+    "value": 38900,
+    "cycle": "2026–27",
+    "note": "International undergraduate AI and Computer Science, four-year programme.",
+    "kind": "annual",
+    "currency": "GBP",
+    "url": "https://study.ed.ac.uk/programmes/undergraduate-fees?programme_code=UTAICSC&year=2026",
+    "checkedAt": "2026-12-12"
+  },
+  "trinity-college-dublin": {
+    "value": 30450,
+    "cycle": "2027–28",
+    "note": "Computer Science, first-year total for non-EU students.",
+    "kind": "fees",
+    "currency": "EUR",
+    "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+    "checkedAt": "2026-12-12"
+  },
+  "kth-royal-institute-of-technology": {
+    "value": 151000,
+    "cycle": "Published rate",
+    "note": "Information and Communication Technology BSc. Three-year average of SEK 453,000 for non-EU/EEA/Swiss students.",
+    "kind": "average",
+    "currency": "SEK",
+    "url": "https://www.kth.se/en/studies/bachelor/fees-1.646274",
+    "checkedAt": "2026-12-12"
+  },
+  "linnaeus-university": {
+    "value": 175000,
+    "cycle": "From spring 2026",
+    "note": "Fee-paying students, natural sciences and engineering, category B.",
+    "kind": "annual",
+    "currency": "SEK",
+    "url": "https://www.lnu.se/en/education/study-at-linnaeus-university/tuition-fees/",
+    "checkedAt": "2026-12-12"
+  },
+  "technical-university-of-denmark": {
+    "value": 15000,
+    "cycle": "Published rate",
+    "note": "BSc General Engineering, fee-paying students. Confirm year before enrolment.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-southern-denmark": {
+    "value": 17300,
+    "cycle": "Published rate",
+    "note": "Computer Science BSc, non-EU/EEA. Confirm year before enrolment.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://www.sdu.dk/en/uddannelse/bachelor/computer-science",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-tartu": {
+    "value": 6000,
+    "cycle": "2027–28",
+    "note": "Science and Technology BSc, fee-paying students before reductions.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://st.ut.ee/apply-now/",
+    "checkedAt": "2026-12-12"
+  },
+  "tallinn-university-of-technology": {
+    "value": 6000,
+    "cycle": "Published rate",
+    "note": "Integrated Engineering, non-EU/EEA. Check intended year.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://taltech.ee/en/bachelors-programmes/integrated-engineering",
+    "checkedAt": "2026-12-12"
+  },
+  "ku-leuven": {
+    "value": 9493.9,
+    "cycle": "2025 briefing",
+    "note": "Bachelor of Engineering Technology, Group T Leuven, non-EEA. Check current fee calculator.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://www.kuleuven.be/english/campuses/group-t-leuven-campus/study/future-students/online-infosession-december/webinar-day-bet-2025.pdf#page=21",
+    "checkedAt": "2026-12-12"
+  },
+  "johannes-kepler-university-linz": {
+    "value": 1453.44,
+    "cycle": "2026–27",
+    "note": "Third-country nationals at the standard rate, two semesters at €726.72. Add union dues.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://www.jku.at/en/degree-programs/students/start-your-studies/pay-austrian-student-union-fees-and-tuition/",
+    "checkedAt": "2026-12-12"
+  },
+  "politecnico-di-torino": {
+    "value": 921,
+    "cycle": "2025–26",
+    "note": "Politecnico Annex 2, non-EU students abroad from countries outside the table, continuing students. Other rates apply to new enrolments.",
+    "kind": "conditional",
+    "currency": "EUR",
+    "url": "https://www.polito.it/sites/default/files/2025-07/ENGL_2026_%20Regolamento%20contribuz_iscritti.pdf#page=24",
+    "checkedAt": "2026-12-12"
+  },
+  "saarland-university": {
+    "value": 0,
+    "cycle": "2026–27",
+    "note": "Public Cybersecurity bachelor's programme. Semester contributions still apply.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://cysec.uni-saarland.de/bachelor/cybersecurity/",
+    "checkedAt": "2026-12-12"
+  },
+  "ulsan-national-institute-of-science-and-technology": {
+    "value": 3316500,
+    "cycle": "Published rate",
+    "note": "Science and engineering, standard term registration before scholarships. Check the academic year.",
+    "kind": "semester",
+    "currency": "KRW",
+    "url": "https://www.unist.ac.kr/unist/education/academic/registration.do",
+    "checkedAt": "2026-12-12"
+  },
+  "imperial": {
+    "value": 47800,
+    "cycle": "2027–28",
+    "note": "Computing international programme of study, standard overseas year. Year abroad differs.",
+    "kind": "annual",
+    "currency": "GBP",
+    "url": "https://www.imperial.ac.uk/study/courses/undergraduate/computing-international-programme-of-study/",
+    "checkedAt": "2026-12-12"
+  },
+  "warwick": {
+    "value": 35530,
+    "cycle": "2026–27",
+    "note": "International Computer Science BSc G400, Band 2.",
+    "kind": "annual",
+    "currency": "GBP",
+    "url": "https://warwick.ac.uk/services/finance/studentfinance/fees/overseasfees/",
+    "checkedAt": "2026-12-12"
+  },
+  "bath": {
+    "value": 32000,
+    "cycle": "2026–27",
+    "note": "BSc Computer Science, overseas students.",
+    "kind": "annual",
+    "currency": "GBP",
+    "url": "https://www.bath.ac.uk/courses/undergraduate-2026/computer-science/bsc-computer-science/",
+    "checkedAt": "2026-12-12"
+  },
+  "southampton": {
+    "value": 33000,
+    "cycle": "2027–28",
+    "note": "UK campus, international Computer Science BSc.",
+    "kind": "annual",
+    "currency": "GBP",
+    "url": "https://www.southampton.ac.uk/courses/computer-science-degree-bsc?tab-course=fees",
+    "checkedAt": "2026-12-12"
+  },
+  "sheffield": {
+    "value": 27650,
+    "cycle": "2027–28",
+    "note": "Standard overseas undergraduate range excluding medicine and dentistry. Check the specific course.",
+    "kind": "range",
+    "currency": "GBP",
+    "upper": 34670,
+    "url": "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas",
+    "checkedAt": "2026-12-12"
+  },
+  "glasgow": {
+    "value": 33210,
+    "cycle": "2026–27",
+    "note": "International science and engineering undergraduate programmes.",
+    "kind": "annual",
+    "currency": "GBP",
+    "url": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
+    "checkedAt": "2026-12-12"
+  },
+  "durham": {
+    "value": 35000,
+    "cycle": "2027–28",
+    "note": "International full-time Computer Science G400.",
+    "kind": "annual",
+    "currency": "GBP",
+    "url": "https://www.durham.ac.uk/study/courses/computer-science-g400/",
+    "checkedAt": "2026-12-12"
+  },
+  "queens-belfast": {
+    "value": 28500,
+    "cycle": "2027–28",
+    "note": "International Computer Science BEng G403.",
+    "kind": "annual",
+    "currency": "GBP",
+    "url": "https://dialin.qub.ac.uk/courses/undergraduate/computer-science-beng-g403/",
+    "checkedAt": "2026-12-12"
+  },
+  "mcgill-university": {
+    "value": 64785.9,
+    "cycle": "2026–27",
+    "note": "International Bachelor of Science, new fall 2026 cohort.",
+    "kind": "annual",
+    "currency": "CAD",
+    "url": "https://www.mcgill.ca/student-accounts/tuition-charges/fallwinter-term-tuition-and-fees/undergraduate-fees?field_fee_academic_year_tid=174&field_fee_degree_tid%5B%5D=75&field_fee_residency_status_tid=141",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-manitoba": {
+    "value": 28000,
+    "cycle": "Published estimate",
+    "note": "International Science student, estimated tuition for one academic year.",
+    "kind": "estimate",
+    "currency": "CAD",
+    "url": "https://www.umanitoba.ca/explore/student-experience/tuition-and-financial-supports",
+    "checkedAt": "2026-12-12"
+  },
+  "simon-fraser-university": {
+    "value": 38944,
+    "cycle": "2026–27",
+    "note": "Estimated international tuition and fees for Arts or Science, including transit.",
+    "kind": "fees",
+    "currency": "CAD",
+    "url": "https://www.sfu.ca/students/admission/fees-scholarships/",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-victoria": {
+    "value": 40841,
+    "cycle": "2025–26",
+    "note": "International Computer Science estimate based on May 2025 to January 2026 rates.",
+    "kind": "estimate",
+    "currency": "CAD",
+    "url": "https://www.uvic.ca/undergraduate/_assets/docs/uvic_international_students_guide.pdf#page=12",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-calgary": {
+    "value": 30782,
+    "cycle": "2026–27",
+    "note": "International tuition for a full course load of ten courses, transfer viewbook. General fees excluded.",
+    "kind": "range",
+    "currency": "CAD",
+    "upper": 40283,
+    "url": "https://www.ucalgary.ca/sites/default/files/teams/15/viewbook-transfer.pdf#page=15",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-ottawa": {
+    "value": 63164.3,
+    "cycle": "2026–27",
+    "note": "Illustrative international first-year undergraduate example, two terms of CAD 31,582.15. Programme charges can differ.",
+    "kind": "estimate",
+    "currency": "CAD",
+    "url": "https://www.uottawa.ca/study/fees-financial-support/university-fees/estimating-total-university-fees",
+    "checkedAt": "2026-12-12"
+  },
+  "carleton-university": {
+    "value": 57397.12,
+    "cycle": "2026–27",
+    "note": "First-year Bachelor of Computer Science, international fall and winter charges.",
+    "kind": "fees",
+    "currency": "CAD",
+    "url": "https://carleton.ca/studentaccounts/tuition-fees/fw-ug/f26w27-ug-international/",
+    "checkedAt": "2026-12-12"
+  },
+  "york-university": {
+    "value": 39137,
+    "cycle": "2026–27",
+    "note": "International tuition for 30 credits plus compulsory supplementary fees. Varies by programme.",
+    "kind": "range",
+    "currency": "CAD",
+    "upper": 48784,
+    "url": "https://www.futurestudents.yorku.ca/sites/futurestudents/files/viewbooks/YorkU-2027-28-INTL-handbook.pdf#page=15",
+    "checkedAt": "2026-12-12"
+  },
+  "concordia-university": {
+    "value": 41343.9,
+    "cycle": "2026–27",
+    "note": "International Computer Science, fall and winter tuition and fees, excluding personal expenses.",
+    "kind": "fees",
+    "currency": "CAD",
+    "url": "https://www.concordia.ca/content/dam/concordia/offices/advocacy/iso/letters/fall/Fall-ENCS-UG-120.pdf#page=1",
+    "checkedAt": "2026-12-12"
+  },
+  "dalhousie-university": {
+    "value": 41688,
+    "cycle": "2026–27",
+    "note": "Faculty of Computer Science, international guaranteed tuition.",
+    "kind": "annual",
+    "currency": "CAD",
+    "url": "https://www.dal.ca/admissions/cost-and-payment/tuition/international-tuition-guarantee.html",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-melbourne": {
+    "value": 52944,
+    "cycle": "Published estimate",
+    "note": "International Bachelor of Science. Average over three full-time years at AUD 158,832 in total. Check the intake.",
+    "kind": "average",
+    "currency": "AUD",
+    "url": "https://search.studyaustralia.gov.au/course/bachelor-of-science/ae7c7bb84729cd8a03d58b74ca426e87",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-sydney": {
+    "value": 63600,
+    "cycle": "2027",
+    "note": "International engineering and computer science undergraduate fee guide, full time.",
+    "kind": "estimate",
+    "currency": "AUD",
+    "url": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+    "checkedAt": "2026-12-12"
+  },
+  "university-of-technology-sydney": {
+    "value": 58579.25,
+    "cycle": "Published estimate",
+    "note": "Computing Science (Honours). Average over four full-time years at AUD 234,317 in total. Check the intake.",
+    "kind": "average",
+    "currency": "AUD",
+    "url": "https://search.studyaustralia.gov.au/course/bachelor-of-computing-science-honours/bf76edd56158256f51caf0813372c681",
+    "checkedAt": "2026-12-12"
+  },
+  "deakin-university": {
+    "value": 43800,
+    "cycle": "2027",
+    "note": "Bachelor of Computer Science, estimated annual international full-time fee.",
+    "kind": "estimate",
+    "currency": "AUD",
+    "url": "https://www.deakin.edu.au/course/bachelor-computer-science-international",
+    "checkedAt": "2026-12-12"
+  },
+  "griffith-university": {
+    "value": 40500,
+    "cycle": "Published estimate",
+    "note": "Information Technology. Average over three full-time years at AUD 121,500 in total. Check the intake.",
+    "kind": "average",
+    "currency": "AUD",
+    "url": "https://search.studyaustralia.gov.au/provider/griffith-university/9913698ce35520ccad496fe81bd9d75a/courses?organisation_ids=9913698ce35520ccad496fe81bd9d75a&page=4",
+    "checkedAt": "2026-12-12"
+  },
+  "swinburne-university-of-technology": {
+    "value": 44300,
+    "cycle": "2027",
+    "note": "Bachelor of Computer Science, international annual estimate.",
+    "kind": "estimate",
+    "currency": "AUD",
+    "url": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science.html",
+    "checkedAt": "2026-12-12"
+  },
+  "delft-university-of-technology": {
+    "value": 17310,
+    "cycle": "2025–26",
+    "note": "Non-EU/EFTA bachelor tuition. Fees for newer entrants can differ.",
+    "kind": "annual",
+    "currency": "EUR",
+    "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/computer-science-and-engineering/bachelor-of-computer-science-and-engineering/from-application-to-enrollment/tuition-and-fees",
+    "checkedAt": "2026-12-12"
+  },
+  "eindhoven-university-of-technology": {
+    "value": 2694,
+    "cycle": "2026–27",
+    "note": "Computer Science and Engineering, EU/EEA rate only. Non-EEA tuition differs.",
+    "kind": "eea",
+    "currency": "EUR",
+    "url": "https://www.studyinnl.org/dutch-education/studies/computer-science-and-engineering-840-eindhoven-university-of-technology",
+    "checkedAt": "2026-12-12"
+  },
+  "singapore-management-university": {
+    "value": 47700,
+    "cycle": "2026–27",
+    "note": "Computer Science, international undergraduate rate without the tuition grant, inclusive of GST.",
+    "kind": "annual",
+    "currency": "SGD",
+    "url": "https://www.smu.edu.sg/campus-life/financial-matters/tuition-fees",
+    "checkedAt": "2026-12-12"
+  },
+  "singapore-institute-of-technology": {
+    "value": 38913,
+    "cycle": "2027",
+    "note": "Computing Science with Glasgow, non-subsidised three-year average of SGD 116,739 for 180 credits. Credit loads vary.",
+    "kind": "average",
+    "currency": "SGD",
+    "url": "https://www.singaporetech.edu.sg/undergraduate-programmes/computing-science",
+    "checkedAt": "2026-12-12"
+  },
+  "university-college-dublin": {
+    "value": 22600,
+    "currency": "EUR",
+    "kind": "example",
+    "note": "Illustration of undergraduate fees in the UCD Federal Aid handbook. This example is not a published course price. Check the fee schedule for your programme.",
+    "cycle": "2025–26",
+    "checkedAt": "2026-12-12",
+    "url": "https://www.ucd.ie/global/t4media/2025-26%20Federal%20Aid%20Handbook%20F.pdf#page=22"
+  }
+}

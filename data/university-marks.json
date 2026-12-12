@@ -225,7 +225,8 @@
   },
   "ipeds-102094": {
     "source": "https://www.google.com/s2/favicons?domain=www.southalabama.edu&sz=128",
-    "officialPage": "https://www.southalabama.edu/"
+    "officialPage": "https://www.southalabama.edu/",
+    "variant": "native"
   },
   "ipeds-102298": {
     "source": "https://www.google.com/s2/favicons?domain=www.talladega.edu&sz=128",
@@ -264,7 +265,7 @@
     "officialPage": "https://www.lyon.edu/"
   },
   "ipeds-106397": {
-    "source": "https://www.google.com/s2/favicons?domain=www.uark.edu&sz=128",
+    "source": "https://www.uark.edu/_resources/includes-22/assets/icons/apple-touch-icon-120x120.png",
     "officialPage": "https://www.uark.edu/"
   },
   "ipeds-106458": {
@@ -333,7 +334,8 @@
   },
   "ipeds-110486": {
     "source": "https://www.google.com/s2/favicons?domain=www.csub.edu&sz=128",
-    "officialPage": "https://www.csub.edu/"
+    "officialPage": "https://www.csub.edu/",
+    "variant": "native"
   },
   "ipeds-110495": {
     "source": "https://www.google.com/s2/favicons?domain=www.csustan.edu&sz=128",
@@ -361,10 +363,11 @@
   },
   "ipeds-110565": {
     "source": "https://www.google.com/s2/favicons?domain=www.fullerton.edu&sz=128",
-    "officialPage": "https://www.fullerton.edu/"
+    "officialPage": "https://www.fullerton.edu/",
+    "variant": "native"
   },
   "ipeds-110574": {
-    "source": "https://www.csueastbay.edu/favicon.ico",
+    "source": "https://www.csueastbay.edu/apple-touch-icon.png",
     "officialPage": "https://www.csueastbay.edu/"
   },
   "ipeds-110583": {
@@ -401,7 +404,8 @@
   },
   "ipeds-110671": {
     "source": "https://www.google.com/s2/favicons?domain=www.ucr.edu&sz=128",
-    "officialPage": "https://www.ucr.edu/"
+    "officialPage": "https://www.ucr.edu/",
+    "variant": "native"
   },
   "ipeds-110680": {
     "source": "https://www.google.com/s2/favicons?domain=www.ucsd.edu&sz=128",
@@ -457,7 +461,8 @@
   },
   "ipeds-120254": {
     "source": "https://www.google.com/s2/favicons?domain=www.oxy.edu&sz=128",
-    "officialPage": "https://www.oxy.edu/"
+    "officialPage": "https://www.oxy.edu/",
+    "variant": "native"
   },
   "ipeds-120883": {
     "source": "https://www.google.com/s2/favicons?domain=www.pacific.edu&sz=128",
@@ -472,7 +477,7 @@
     "officialPage": "https://www.sdsu.edu/"
   },
   "ipeds-122436": {
-    "source": "https://www.google.com/s2/favicons?domain=www.sandiego.edu&sz=128",
+    "source": "https://www.sandiego.edu/assets/global/images/logos/logo-200x200.png",
     "officialPage": "https://www.sandiego.edu/"
   },
   "ipeds-122597": {
@@ -533,7 +538,8 @@
   },
   "ipeds-126818": {
     "source": "https://icons.duckduckgo.com/ip3/colostate.edu.ico",
-    "officialPage": "https://colostate.edu/"
+    "officialPage": "https://colostate.edu/",
+    "variant": "native"
   },
   "ipeds-127060": {
     "source": "https://www.google.com/s2/favicons?domain=www.du.edu&sz=128",
@@ -584,7 +590,7 @@
     "officialPage": "https://www.conncoll.edu/"
   },
   "ipeds-129020": {
-    "source": "https://www.google.com/s2/favicons?domain=uconn.edu&sz=128",
+    "source": "https://uconn.edu/wp-content/uploads/sites/23/2019/09/cropped-uconn-white-favicon-192x192.jpg",
     "officialPage": "https://uconn.edu/"
   },
   "ipeds-129215": {
@@ -681,7 +687,8 @@
   },
   "ipeds-133553": {
     "source": "https://www.google.com/s2/favicons?sz=64&domain=daytonabeach.erau.edu",
-    "officialPage": "https://daytonabeach.erau.edu/"
+    "officialPage": "https://daytonabeach.erau.edu/",
+    "variant": "native"
   },
   "ipeds-133650": {
     "source": "https://www.google.com/s2/favicons?domain=www.famu.edu&sz=128",
@@ -700,7 +707,7 @@
     "officialPage": "https://www.fit.edu/"
   },
   "ipeds-133951": {
-    "source": "https://www.google.com/s2/favicons?domain=www.fiu.edu&sz=128",
+    "source": "https://digicdn.fiu.edu/v1/_assets/images/fiu-main-logo.png",
     "officialPage": "https://www.fiu.edu/"
   },
   "ipeds-134079": {
@@ -729,7 +736,8 @@
   },
   "ipeds-135717": {
     "source": "https://www.google.com/s2/favicons?domain=www.mdc.edu&sz=128",
-    "officialPage": "https://www.mdc.edu/"
+    "officialPage": "https://www.mdc.edu/",
+    "variant": "native"
   },
   "ipeds-135726": {
     "source": "https://www.miami.edu/_assets/images/um-icon.ico",
@@ -745,7 +753,8 @@
   },
   "ipeds-136358": {
     "source": "https://www.palmbeachstate.edu/favicon.ico",
-    "officialPage": "https://www.palmbeachstate.edu/"
+    "officialPage": "https://www.palmbeachstate.edu/",
+    "variant": "native"
   },
   "ipeds-136473": {
     "source": "https://www.google.com/s2/favicons?domain=www.pensacolastate.edu&sz=128",
@@ -761,7 +770,8 @@
   },
   "ipeds-137078": {
     "source": "https://www.spcollege.edu/prebuilt/img/favicon.png",
-    "officialPage": "https://www.spcollege.edu/"
+    "officialPage": "https://www.spcollege.edu/",
+    "variant": "native"
   },
   "ipeds-137096": {
     "source": "https://www.google.com/s2/favicons?domain=www.sfcollege.edu&sz=128",
@@ -833,7 +843,8 @@
   },
   "ipeds-139940": {
     "source": "https://www.google.com/s2/favicons?domain=www.gsu.edu&sz=128",
-    "officialPage": "https://www.gsu.edu/"
+    "officialPage": "https://www.gsu.edu/",
+    "variant": "native"
   },
   "ipeds-139959": {
     "source": "https://www.google.com/s2/favicons?domain=uga.edu&sz=128",
@@ -844,19 +855,21 @@
     "officialPage": "https://www.mercer.edu/"
   },
   "ipeds-140553": {
-    "source": "https://www.google.com/s2/favicons?domain=www.morehouse.edu&sz=128",
-    "officialPage": "https://www.morehouse.edu/"
+    "source": "https://morehouse.edu/hs-fs/hubfs/Morehouse_Cupola_logo_Square_400x400_white.png?width=332&height=96&name=Morehouse_Cupola_logo_Square_400x400_white.png",
+    "officialPage": "https://www.morehouse.edu/",
+    "variant": "reverse"
   },
   "ipeds-140951": {
     "source": "https://www.scad.edu/favicon.ico",
-    "officialPage": "https://www.scad.edu/"
+    "officialPage": "https://www.scad.edu/",
+    "variant": "native"
   },
   "ipeds-140960": {
     "source": "https://www.google.com/s2/favicons?domain=www.savannahstate.edu&sz=128",
     "officialPage": "https://www.savannahstate.edu/"
   },
   "ipeds-141060": {
-    "source": "https://www.google.com/s2/favicons?domain=www.spelman.edu&sz=128",
+    "source": "https://www.spelman.edu/_2-Images/branding-images/generic-spelman-logo-300x300.jpg",
     "officialPage": "https://www.spelman.edu/"
   },
   "ipeds-141264": {
@@ -969,11 +982,13 @@
   },
   "ipeds-147013": {
     "source": "https://www.google.com/s2/favicons?domain=www.mckendree.edu&sz=128",
-    "officialPage": "https://www.mckendree.edu/"
+    "officialPage": "https://www.mckendree.edu/",
+    "variant": "native"
   },
   "ipeds-147536": {
     "source": "https://www.nl.edu/favicon.ico",
-    "officialPage": "https://www.nl.edu/"
+    "officialPage": "https://www.nl.edu/",
+    "variant": "native"
   },
   "ipeds-147660": {
     "source": "https://www.google.com/s2/favicons?domain=northcentralcollege.edu&sz=64",
@@ -997,7 +1012,8 @@
   },
   "ipeds-148496": {
     "source": "https://www.google.com/s2/favicons?domain=www.dom.edu&sz=128",
-    "officialPage": "https://www.dom.edu/"
+    "officialPage": "https://www.dom.edu/",
+    "variant": "native"
   },
   "ipeds-148627": {
     "source": "https://www.google.com/s2/favicons?domain=www.sxu.edu&sz=128",
@@ -1008,12 +1024,13 @@
     "officialPage": "https://www.uis.edu/"
   },
   "ipeds-149222": {
-    "source": "https://www.google.com/s2/favicons?domain=siu.edu&sz=128",
+    "source": "https://siu.edu/apple-touch-icon.png",
     "officialPage": "https://siu.edu/"
   },
   "ipeds-149231": {
     "source": "https://www.google.com/s2/favicons?domain=www.siue.edu&sz=128",
-    "officialPage": "https://www.siue.edu/"
+    "officialPage": "https://www.siue.edu/",
+    "variant": "native"
   },
   "ipeds-149772": {
     "source": "https://www.google.com/s2/favicons?domain=www.wiu.edu&sz=128",
@@ -1040,7 +1057,7 @@
     "officialPage": "https://www.depauw.edu/"
   },
   "ipeds-150534": {
-    "source": "https://www.evansville.edu/images/favicons/favicon-16x16.png",
+    "source": "https://www.evansville.edu/images/favicons/apple-touch-icon.png",
     "officialPage": "https://www.evansville.edu/"
   },
   "ipeds-150756": {
@@ -1073,7 +1090,8 @@
   },
   "ipeds-151786": {
     "source": "https://www.marian.edu/_global/images/favicon.png",
-    "officialPage": "https://www.marian.edu/"
+    "officialPage": "https://www.marian.edu/",
+    "variant": "native"
   },
   "ipeds-152318": {
     "source": "https://www.google.com/s2/favicons?domain=www.rose-hulman.edu&sz=128",
@@ -1117,7 +1135,8 @@
   },
   "ipeds-153834": {
     "source": "https://www.luther.edu/wp-content/themes/luther/favicon.ico",
-    "officialPage": "https://www.luther.edu/"
+    "officialPage": "https://www.luther.edu/",
+    "variant": "native"
   },
   "ipeds-154095": {
     "source": "https://www.google.com/s2/favicons?domain=www.uni.edu&sz=128",
@@ -1156,12 +1175,13 @@
     "officialPage": "https://www.k-state.edu/"
   },
   "ipeds-155681": {
-    "source": "https://www.google.com/s2/favicons?domain=www.pittstate.edu&sz=128",
+    "source": "https://global.pittstate.edu/_assets/images/splitface_2color.png",
     "officialPage": "https://www.pittstate.edu/"
   },
   "ipeds-155900": {
     "source": "https://www.sckans.edu/favicon.ico",
-    "officialPage": "https://www.sckans.edu/"
+    "officialPage": "https://www.sckans.edu/",
+    "variant": "native"
   },
   "ipeds-156082": {
     "source": "https://www.google.com/s2/favicons?domain=www.washburn.edu&sz=128",
@@ -1197,7 +1217,8 @@
   },
   "ipeds-157289": {
     "source": "https://www.louisville.edu/themes/custom/uofl_standard/favicon.ico",
-    "officialPage": "https://www.louisville.edu/"
+    "officialPage": "https://www.louisville.edu/",
+    "variant": "native"
   },
   "ipeds-157386": {
     "source": "https://www.google.com/s2/favicons?domain=www.moreheadstate.edu&sz=128",
@@ -1212,7 +1233,7 @@
     "officialPage": "https://www.nku.edu/"
   },
   "ipeds-157951": {
-    "source": "https://www.wku.edu/_resources/images/favicons/favicon-16x16.png",
+    "source": "https://www.wku.edu/_resources/images/favicons/apple-touch-icon-120x120.png",
     "officialPage": "https://www.wku.edu/"
   },
   "ipeds-159009": {
@@ -1225,7 +1246,8 @@
   },
   "ipeds-159391": {
     "source": "https://www.lsu.edu/_resources_fierce/img/favicon-16x16.png",
-    "officialPage": "https://www.lsu.edu/"
+    "officialPage": "https://www.lsu.edu/",
+    "variant": "native"
   },
   "ipeds-159416": {
     "source": "https://www.google.com/s2/favicons?domain=www.lsus.edu&sz=128",
@@ -1261,11 +1283,13 @@
   },
   "ipeds-160621": {
     "source": "https://www.google.com/s2/favicons?domain=www.subr.edu&sz=128",
-    "officialPage": "https://www.subr.edu/"
+    "officialPage": "https://www.subr.edu/",
+    "variant": "native"
   },
   "ipeds-160658": {
     "source": "https://www.google.com/s2/favicons?domain=www.louisiana.edu&sz=128",
-    "officialPage": "https://www.louisiana.edu/"
+    "officialPage": "https://www.louisiana.edu/",
+    "variant": "native"
   },
   "ipeds-160755": {
     "source": "https://www.google.com/s2/favicons?domain=tulane.edu&sz=128",
@@ -1292,11 +1316,11 @@
     "officialPage": "https://www.thomas.edu/"
   },
   "ipeds-161873": {
-    "source": "https://www.ubalt.edu/_resources/assets/favicon/favicon-16x16.png",
+    "source": "https://www.ubalt.edu/_resources/assets/favicon/apple-touch-icon.png",
     "officialPage": "https://www.ubalt.edu/"
   },
   "ipeds-162007": {
-    "source": "https://www.google.com/s2/favicons?domain=www.bowiestate.edu&sz=128",
+    "source": "https://bowiestate.edu/events/calendar-default.jpg",
     "officialPage": "https://www.bowiestate.edu/"
   },
   "ipeds-162061": {
@@ -1345,7 +1369,8 @@
   },
   "ipeds-163912": {
     "source": "https://www.google.com/s2/favicons?domain=www.smcm.edu&sz=128",
-    "officialPage": "https://www.smcm.edu/"
+    "officialPage": "https://www.smcm.edu/",
+    "variant": "native"
   },
   "ipeds-164076": {
     "source": "https://www.google.com/s2/favicons?domain=www.towson.edu&sz=128",
@@ -1384,7 +1409,7 @@
     "officialPage": "https://www.brandeis.edu/"
   },
   "ipeds-165024": {
-    "source": "https://www.bridgew.edu/themes/custom/bridgewater/favicon.ico",
+    "source": "https://upload.wikimedia.org/wikipedia/en/7/74/Bridgewater_State_University_seal.jpg",
     "officialPage": "https://www.bridgew.edu/"
   },
   "ipeds-165699": {
@@ -1536,11 +1561,11 @@
     "officialPage": "https://www.gvsu.edu/"
   },
   "ipeds-170301": {
-    "source": "https://www.google.com/s2/favicons?domain=hope.edu&sz=128",
+    "source": "https://hope.edu/apple-touch-icon.png",
     "officialPage": "https://hope.edu/"
   },
   "ipeds-170532": {
-    "source": "https://www.google.com/s2/favicons?domain=www.kzoo.edu&sz=128",
+    "source": "https://www.kzoo.edu/apple-touch-icon.png",
     "officialPage": "https://www.kzoo.edu/"
   },
   "ipeds-170639": {
@@ -1561,7 +1586,8 @@
   },
   "ipeds-171137": {
     "source": "https://www.google.com/s2/favicons?domain=umdearborn.edu&sz=128",
-    "officialPage": "https://umdearborn.edu/"
+    "officialPage": "https://umdearborn.edu/",
+    "variant": "native"
   },
   "ipeds-171146": {
     "source": "https://www.google.com/s2/favicons?domain=www.umflint.edu&sz=128",
@@ -1620,7 +1646,7 @@
     "officialPage": "https://www.metrostate.edu/"
   },
   "ipeds-174066": {
-    "source": "https://www.google.com/s2/favicons?domain=twin-cities.umn.edu&sz=64",
+    "source": "https://twin-cities.umn.edu/apple-touch-icon.png",
     "officialPage": "https://twin-cities.umn.edu/"
   },
   "ipeds-174358": {
@@ -1632,7 +1658,7 @@
     "officialPage": "https://www.unwsp.edu/"
   },
   "ipeds-174783": {
-    "source": "https://www.google.com/s2/favicons?domain=www.stcloudstate.edu&sz=128",
+    "source": "https://www.stcloudstate.edu/_files/images/resources/st_c_300x300.png",
     "officialPage": "https://www.stcloudstate.edu/"
   },
   "ipeds-174792": {
@@ -1644,7 +1670,7 @@
     "officialPage": "https://www.smumn.edu/"
   },
   "ipeds-174899": {
-    "source": "https://www.css.edu/favicon-16x16.png",
+    "source": "https://www.css.edu/apple-touch-icon.png",
     "officialPage": "https://www.css.edu/"
   },
   "ipeds-174914": {
@@ -1668,19 +1694,20 @@
     "officialPage": "https://www.belhaven.edu/"
   },
   "ipeds-175856": {
-    "source": "https://www.google.com/s2/favicons?domain=www.jsums.edu&sz=128",
+    "source": "https://www.jsums.edu/apple-touch-icon.png",
     "officialPage": "https://www.jsums.edu/"
   },
   "ipeds-176080": {
     "source": "https://www.msstate.edu/themes/msstatedrupal_v1/favicon.ico",
-    "officialPage": "https://www.msstate.edu/"
+    "officialPage": "https://www.msstate.edu/",
+    "variant": "native"
   },
   "ipeds-176965": {
     "source": "https://www.google.com/s2/favicons?domain=www.ucmo.edu&sz=128",
     "officialPage": "https://www.ucmo.edu/"
   },
   "ipeds-177065": {
-    "source": "https://www.google.com/s2/favicons?domain=www.ccis.edu&sz=128",
+    "source": "https://www.ccis.edu/_images/_logos/175thanniversary.png",
     "officialPage": "https://www.ccis.edu/"
   },
   "ipeds-177214": {
@@ -1697,7 +1724,8 @@
   },
   "ipeds-178341": {
     "source": "https://www.google.com/s2/favicons?domain=www.mssu.edu&sz=128",
-    "officialPage": "https://www.mssu.edu/"
+    "officialPage": "https://www.mssu.edu/",
+    "variant": "native"
   },
   "ipeds-178387": {
     "source": "https://www.google.com/s2/favicons?domain=www.missouriwestern.edu&sz=128",
@@ -1709,7 +1737,8 @@
   },
   "ipeds-178402": {
     "source": "https://www.umkc.edu/favicon.ico",
-    "officialPage": "https://www.umkc.edu/"
+    "officialPage": "https://www.umkc.edu/",
+    "variant": "native"
   },
   "ipeds-178411": {
     "source": "https://www.google.com/s2/favicons?domain=www.mst.edu&sz=128",
@@ -1724,7 +1753,7 @@
     "officialPage": "https://www.truman.edu/"
   },
   "ipeds-178624": {
-    "source": "https://www.google.com/s2/favicons?domain=www.nwmissouri.edu&sz=128",
+    "source": "https://upload.wikimedia.org/wikipedia/en/3/32/NW_Missouri_State_seal.png",
     "officialPage": "https://www.nwmissouri.edu/"
   },
   "ipeds-178697": {
@@ -1781,7 +1810,8 @@
   },
   "ipeds-180814": {
     "source": "https://www.google.com/s2/favicons?domain=www.bellevue.edu&sz=128",
-    "officialPage": "https://www.bellevue.edu/"
+    "officialPage": "https://www.bellevue.edu/",
+    "variant": "native"
   },
   "ipeds-181002": {
     "source": "https://www.google.com/s2/favicons?domain=www.creighton.edu&sz=128",
@@ -1792,8 +1822,9 @@
     "officialPage": "https://www.doane.edu/"
   },
   "ipeds-181215": {
-    "source": "https://www.google.com/s2/favicons?domain=www.unk.edu&sz=128",
-    "officialPage": "https://www.unk.edu/"
+    "source": "https://www.unk.edu/_files/redesign/images/univ-logo-white.png",
+    "officialPage": "https://www.unk.edu/",
+    "variant": "reverse"
   },
   "ipeds-181394": {
     "source": "https://www.google.com/s2/favicons?domain=www.unomaha.edu&sz=128",
@@ -1840,7 +1871,7 @@
     "officialPage": "https://www.fdu.edu/"
   },
   "ipeds-184782": {
-    "source": "https://www.google.com/s2/favicons?domain=www.rowan.edu&sz=128",
+    "source": "https://www.rowan.edu/favicon.ico",
     "officialPage": "https://www.rowan.edu/"
   },
   "ipeds-185129": {
@@ -1861,7 +1892,8 @@
   },
   "ipeds-185828": {
     "source": "https://www.google.com/s2/favicons?domain=www.njit.edu&sz=128",
-    "officialPage": "https://www.njit.edu/"
+    "officialPage": "https://www.njit.edu/",
+    "variant": "native"
   },
   "ipeds-186201": {
     "source": "https://www.google.com/s2/favicons?domain=www.ramapo.edu&sz=128",
@@ -1900,7 +1932,7 @@
     "officialPage": "https://www.wpunj.edu/"
   },
   "ipeds-187967": {
-    "source": "https://www.google.com/s2/favicons?domain=www.nmt.edu&sz=128",
+    "source": "https://upload.wikimedia.org/wikipedia/en/3/34/New_Mexico_Institute_of_Mining_and_Technology_seal.png",
     "officialPage": "https://www.nmt.edu/"
   },
   "ipeds-187985": {
@@ -1928,7 +1960,7 @@
     "officialPage": "https://www.barnard.edu/"
   },
   "ipeds-190044": {
-    "source": "https://www.google.com/s2/favicons?domain=www.clarkson.edu&sz=128",
+    "source": "https://www.clarkson.edu/themes/custom/clarkson_theme/dist/img/logo.png",
     "officialPage": "https://www.clarkson.edu/"
   },
   "ipeds-190150": {
@@ -1937,7 +1969,8 @@
   },
   "ipeds-190372": {
     "source": "https://www.google.com/s2/favicons?domain=www.cooper.edu&sz=128",
-    "officialPage": "https://www.cooper.edu/"
+    "officialPage": "https://www.cooper.edu/",
+    "variant": "native"
   },
   "ipeds-190415": {
     "source": "https://www.google.com/s2/favicons?domain=www.cornell.edu&sz=128",
@@ -1945,7 +1978,8 @@
   },
   "ipeds-190549": {
     "source": "https://www.brooklyn.edu/wp-content/themes/mast/dist/img/favicon.ico",
-    "officialPage": "https://www.brooklyn.edu/"
+    "officialPage": "https://www.brooklyn.edu/",
+    "variant": "native"
   },
   "ipeds-190567": {
     "source": "https://www.google.com/s2/favicons?domain=www.ccny.cuny.edu&sz=128",
@@ -1953,7 +1987,8 @@
   },
   "ipeds-190637": {
     "source": "https://www.google.com/s2/favicons?domain=www.lehman.edu&sz=128",
-    "officialPage": "https://www.lehman.edu/"
+    "officialPage": "https://www.lehman.edu/",
+    "variant": "native"
   },
   "ipeds-191241": {
     "source": "https://www.google.com/s2/favicons?domain=www.fordham.edu&sz=128",
@@ -1980,7 +2015,7 @@
     "officialPage": "https://www.liu.edu/"
   },
   "ipeds-192703": {
-    "source": "https://www.manhattan.edu/themes/custom/jasper/icons/favicons/favicon.ico",
+    "source": "https://www.manhattan.edu/themes/custom/jasper/icons/favicons/apple-touch-icon.png",
     "officialPage": "https://www.manhattan.edu/"
   },
   "ipeds-192819": {
@@ -1997,7 +2032,8 @@
   },
   "ipeds-193900": {
     "source": "https://www.nyu.edu/favicon.ico",
-    "officialPage": "https://www.nyu.edu/"
+    "officialPage": "https://www.nyu.edu/",
+    "variant": "native"
   },
   "ipeds-193973": {
     "source": "https://www.google.com/s2/favicons?domain=www.niagara.edu&sz=128",
@@ -2037,11 +2073,13 @@
   },
   "ipeds-195544": {
     "source": "https://www.google.com/s2/favicons?domain=www.sjny.edu&sz=128",
-    "officialPage": "https://www.sjny.edu/"
+    "officialPage": "https://www.sjny.edu/",
+    "variant": "native"
   },
   "ipeds-195720": {
-    "source": "https://www.sjf.edu/media/global/site-assets/images/favicon.ico",
-    "officialPage": "https://www.sjf.edu/"
+    "source": "https://www.sjf.edu/media/global/site-assets/images/SJFLgo_Stk_Wht.png",
+    "officialPage": "https://www.sjf.edu/",
+    "variant": "reverse"
   },
   "ipeds-195809": {
     "source": "https://www.google.com/s2/favicons?domain=www.stjohns.edu&sz=128",
@@ -2061,14 +2099,15 @@
   },
   "ipeds-196042": {
     "source": "https://fsc-main.b-cdn.net/images/favicon-green.png",
-    "officialPage": "https://www.farmingdale.edu/"
+    "officialPage": "https://www.farmingdale.edu/",
+    "variant": "native"
   },
   "ipeds-196060": {
-    "source": "https://www.google.com/s2/favicons?domain=www.albany.edu&sz=128",
+    "source": "https://www.albany.edu/sites/default/files/minerva-mark.png",
     "officialPage": "https://www.albany.edu/"
   },
   "ipeds-196079": {
-    "source": "https://www.google.com/s2/favicons?domain=www.binghamton.edu&sz=128",
+    "source": "https://www.binghamton.edu/apple-touch-icon.png",
     "officialPage": "https://www.binghamton.edu/"
   },
   "ipeds-196088": {
@@ -2080,7 +2119,7 @@
     "officialPage": "https://www.stonybrook.edu/"
   },
   "ipeds-196103": {
-    "source": "https://www.esf.edu/favicon.ico",
+    "source": "https://www.esf.edu/apple-touch-icon.png",
     "officialPage": "https://www.esf.edu/"
   },
   "ipeds-196112": {
@@ -2088,20 +2127,23 @@
     "officialPage": "https://www.sunypoly.edu/"
   },
   "ipeds-196121": {
-    "source": "https://www.google.com/s2/favicons?domain=www.brockport.edu&sz=128",
+    "source": "https://www.brockport.edu/favicon.ico",
     "officialPage": "https://www.brockport.edu/"
   },
   "ipeds-196130": {
     "source": "https://www.google.com/s2/favicons?domain=suny.buffalostate.edu&sz=128",
-    "officialPage": "https://suny.buffalostate.edu/"
+    "officialPage": "https://suny.buffalostate.edu/",
+    "variant": "native"
   },
   "ipeds-196158": {
     "source": "https://www.google.com/s2/favicons?domain=www.fredonia.edu&sz=128",
-    "officialPage": "https://www.fredonia.edu/"
+    "officialPage": "https://www.fredonia.edu/",
+    "variant": "native"
   },
   "ipeds-196176": {
-    "source": "https://www.google.com/s2/favicons?domain=www.newpaltz.edu&sz=128",
-    "officialPage": "https://www.newpaltz.edu/"
+    "source": "https://www.newpaltz.edu/media/web-assets/logos-images-and-icons/new-paltz-white-knockout.png",
+    "officialPage": "https://www.newpaltz.edu/",
+    "variant": "reverse"
   },
   "ipeds-196185": {
     "source": "https://www.google.com/s2/favicons?domain=suny.oneonta.edu&sz=128",
@@ -2117,7 +2159,8 @@
   },
   "ipeds-196246": {
     "source": "https://www.google.com/s2/favicons?domain=www.plattsburgh.edu&sz=128",
-    "officialPage": "https://www.plattsburgh.edu/"
+    "officialPage": "https://www.plattsburgh.edu/",
+    "variant": "native"
   },
   "ipeds-196291": {
     "source": "https://www.google.com/s2/favicons?domain=www.sunymaritime.edu&sz=128",
@@ -2145,7 +2188,8 @@
   },
   "ipeds-197133": {
     "source": "https://www.google.com/s2/favicons?domain=www.vassar.edu&sz=128",
-    "officialPage": "https://www.vassar.edu/"
+    "officialPage": "https://www.vassar.edu/",
+    "variant": "native"
   },
   "ipeds-197221": {
     "source": "https://www.google.com/s2/favicons?domain=www.webb.edu&sz=128",
@@ -2177,7 +2221,8 @@
   },
   "ipeds-198543": {
     "source": "https://www.uncfsu.edu/prebuilt/favicon.png",
-    "officialPage": "https://www.uncfsu.edu/"
+    "officialPage": "https://www.uncfsu.edu/",
+    "variant": "native"
   },
   "ipeds-198613": {
     "source": "https://www.google.com/s2/favicons?domain=www.guilford.edu&sz=128",
@@ -2228,12 +2273,13 @@
     "officialPage": "https://www.ncsu.edu/"
   },
   "ipeds-199209": {
-    "source": "https://www.google.com/s2/favicons?domain=www.ncwu.edu&sz=128",
+    "source": "https://upload.wikimedia.org/wikipedia/en/8/89/Nc_wesleyan_seal.png",
     "officialPage": "https://www.ncwu.edu/"
   },
   "ipeds-199218": {
     "source": "https://www.uncw.edu/_global/img/favicon.ico",
-    "officialPage": "https://www.uncw.edu/"
+    "officialPage": "https://www.uncw.edu/",
+    "variant": "native"
   },
   "ipeds-199281": {
     "source": "https://www.uncp.edu/_resources/images/favicon.ico",
@@ -2245,11 +2291,13 @@
   },
   "ipeds-199999": {
     "source": "https://www.wssu.edu/resources/images/favicon.ico",
-    "officialPage": "https://www.wssu.edu/"
+    "officialPage": "https://www.wssu.edu/",
+    "variant": "native"
   },
   "ipeds-200004": {
     "source": "https://www.google.com/s2/favicons?domain=www.wcu.edu&sz=128",
-    "officialPage": "https://www.wcu.edu/"
+    "officialPage": "https://www.wcu.edu/",
+    "variant": "native"
   },
   "ipeds-200217": {
     "source": "https://www.google.com/s2/favicons?domain=www.umary.edu&sz=128",
@@ -2332,7 +2380,7 @@
     "officialPage": "https://www.onu.edu/"
   },
   "ipeds-204796": {
-    "source": "https://www.google.com/s2/favicons?domain=www.osu.edu&sz=128",
+    "source": "https://www.osu.edu/apple-touch-icon.png",
     "officialPage": "https://www.osu.edu/"
   },
   "ipeds-204857": {
@@ -2345,7 +2393,8 @@
   },
   "ipeds-205443": {
     "source": "https://www.google.com/s2/favicons?domain=www.shawnee.edu&sz=128",
-    "officialPage": "https://www.shawnee.edu/"
+    "officialPage": "https://www.shawnee.edu/",
+    "variant": "native"
   },
   "ipeds-205957": {
     "source": "https://www.google.com/s2/favicons?domain=www.franciscan.edu&sz=128",
@@ -2376,7 +2425,7 @@
     "officialPage": "https://www.xavier.edu/"
   },
   "ipeds-206695": {
-    "source": "https://www.google.com/s2/favicons?domain=ysu.edu&sz=128",
+    "source": "https://ysu.edu/favicon-32x32.png",
     "officialPage": "https://ysu.edu/"
   },
   "ipeds-206862": {
@@ -2392,12 +2441,13 @@
     "officialPage": "https://www.uco.edu/"
   },
   "ipeds-207041": {
-    "source": "https://www.ecok.edu/favicon-16x16.png",
+    "source": "https://www.ecok.edu/apple-touch-icon.png",
     "officialPage": "https://www.ecok.edu/"
   },
   "ipeds-207263": {
     "source": "https://www.nsuok.edu/favicon.ico",
-    "officialPage": "https://www.nsuok.edu/"
+    "officialPage": "https://www.nsuok.edu/",
+    "variant": "native"
   },
   "ipeds-207324": {
     "source": "https://www.google.com/s2/favicons?domain=www.oc.edu&sz=128",
@@ -2416,8 +2466,9 @@
     "officialPage": "https://osuit.edu/"
   },
   "ipeds-207582": {
-    "source": "https://www.google.com/s2/favicons?domain=oru.edu&sz=128",
-    "officialPage": "https://oru.edu/"
+    "source": "https://xab3h1j8dc.cloudimg.io/oru.edu/_resources/images/Oral-Roberts-University-Logo-Tan-udpated.png",
+    "officialPage": "https://oru.edu/",
+    "variant": "reverse"
   },
   "ipeds-207847": {
     "source": "https://www.google.com/s2/favicons?domain=www.se.edu&sz=128",
@@ -2457,7 +2508,8 @@
   },
   "ipeds-209807": {
     "source": "https://www.google.com/s2/favicons?domain=www.pdx.edu&sz=128",
-    "officialPage": "https://www.pdx.edu/"
+    "officialPage": "https://www.pdx.edu/",
+    "variant": "native"
   },
   "ipeds-209825": {
     "source": "https://www.up.edu/_assets/favicon.ico",
@@ -2501,7 +2553,8 @@
   },
   "ipeds-212054": {
     "source": "https://www.google.com/s2/favicons?domain=drexel.edu&sz=128",
-    "officialPage": "https://drexel.edu/"
+    "officialPage": "https://drexel.edu/",
+    "variant": "native"
   },
   "ipeds-212106": {
     "source": "https://templates.duq.edu/_resources/assets/favicons/favicon.ico",
@@ -2537,7 +2590,8 @@
   },
   "ipeds-213251": {
     "source": "https://www.juniata.edu/favicon.ico",
-    "officialPage": "https://www.juniata.edu/"
+    "officialPage": "https://www.juniata.edu/",
+    "variant": "native"
   },
   "ipeds-213321": {
     "source": "https://www.google.com/s2/favicons?domain=www.kings.edu&sz=128",
@@ -2549,11 +2603,13 @@
   },
   "ipeds-213367": {
     "source": "https://www.lasalle.edu/favicon.ico",
-    "officialPage": "https://www.lasalle.edu/"
+    "officialPage": "https://www.lasalle.edu/",
+    "variant": "native"
   },
   "ipeds-213598": {
     "source": "https://www.google.com/s2/favicons?domain=www.lincoln.edu&sz=128",
-    "officialPage": "https://www.lincoln.edu/"
+    "officialPage": "https://www.lincoln.edu/",
+    "variant": "native"
   },
   "ipeds-213987": {
     "source": "https://www.google.com/s2/favicons?domain=www.mercyhurst.edu&sz=128",
@@ -2576,7 +2632,7 @@
     "officialPage": "https://www.muhlenberg.edu/"
   },
   "ipeds-214272": {
-    "source": "https://www.google.com/s2/favicons?domain=www.neumann.edu&sz=128",
+    "source": "https://www.neumann.edu/hubfs/ApplyNow/nu-reg-logo.png",
     "officialPage": "https://www.neumann.edu/"
   },
   "ipeds-214777": {
@@ -2628,12 +2684,14 @@
     "officialPage": "https://www.ship.edu/"
   },
   "ipeds-216038": {
-    "source": "https://www.google.com/s2/favicons?domain=www.sru.edu&sz=128",
-    "officialPage": "https://www.sru.edu/"
+    "source": "https://www.sru.edu/images/logos/sru-seal-white.png",
+    "officialPage": "https://www.sru.edu/",
+    "variant": "reverse"
   },
   "ipeds-216339": {
     "source": "https://www.temple.edu/modules/custom/tu_layout/images/brand/favicon.ico",
-    "officialPage": "https://www.temple.edu/"
+    "officialPage": "https://www.temple.edu/",
+    "variant": "native"
   },
   "ipeds-216366": {
     "source": "https://www.google.com/s2/favicons?domain=www.jefferson.edu&sz=128",
@@ -2645,7 +2703,8 @@
   },
   "ipeds-216597": {
     "source": "https://www.villanova.edu/etc/designs/villanova/favicon.ico",
-    "officialPage": "https://www.villanova.edu/"
+    "officialPage": "https://www.villanova.edu/",
+    "variant": "native"
   },
   "ipeds-216667": {
     "source": "https://www.google.com/s2/favicons?domain=www.washjeff.edu&sz=128",
@@ -2665,7 +2724,8 @@
   },
   "ipeds-217059": {
     "source": "https://www.google.com/s2/favicons?domain=www.ycp.edu&sz=128",
-    "officialPage": "https://www.ycp.edu/"
+    "officialPage": "https://www.ycp.edu/",
+    "variant": "native"
   },
   "ipeds-217235": {
     "source": "https://www.google.com/s2/favicons?domain=www.jwu.edu&sz=128",
@@ -2721,7 +2781,8 @@
   },
   "ipeds-217882": {
     "source": "https://www.google.com/s2/favicons?domain=www.clemson.edu&sz=128",
-    "officialPage": "https://www.clemson.edu/"
+    "officialPage": "https://www.clemson.edu/",
+    "variant": "native"
   },
   "ipeds-218061": {
     "source": "https://www.google.com/s2/favicons?domain=www.fmarion.edu&sz=128",
@@ -2732,8 +2793,9 @@
     "officialPage": "https://www.furman.edu/"
   },
   "ipeds-218229": {
-    "source": "https://www.google.com/s2/favicons?domain=www.lander.edu&sz=128",
-    "officialPage": "https://www.lander.edu/"
+    "source": "https://www.lander.edu/_files/images/landerlogo_digital_white.webp",
+    "officialPage": "https://www.lander.edu/",
+    "variant": "reverse"
   },
   "ipeds-218645": {
     "source": "https://www.google.com/s2/favicons?domain=www.usca.edu&sz=128",
@@ -2760,7 +2822,7 @@
     "officialPage": "https://www.uscupstate.edu/"
   },
   "ipeds-218964": {
-    "source": "https://www.google.com/s2/favicons?domain=www.winthrop.edu&sz=128",
+    "source": "https://www.winthrop.edu/_resources/images/desktop_logo.png",
     "officialPage": "https://www.winthrop.edu/"
   },
   "ipeds-218973": {
@@ -2769,7 +2831,8 @@
   },
   "ipeds-219082": {
     "source": "https://www.google.com/s2/favicons?domain=dsu.edu&sz=128",
-    "officialPage": "https://dsu.edu/"
+    "officialPage": "https://dsu.edu/",
+    "variant": "native"
   },
   "ipeds-219347": {
     "source": "https://icons.duckduckgo.com/ip3/www.sdsmt.edu.ico",
@@ -2825,7 +2888,8 @@
   },
   "ipeds-221351": {
     "source": "https://www.google.com/s2/favicons?domain=www.rhodes.edu&sz=128",
-    "officialPage": "https://www.rhodes.edu/"
+    "officialPage": "https://www.rhodes.edu/",
+    "variant": "native"
   },
   "ipeds-221740": {
     "source": "https://www.google.com/s2/favicons?domain=utc.edu&sz=128",
@@ -2941,11 +3005,13 @@
   },
   "ipeds-227216": {
     "source": "https://www.google.com/s2/favicons?domain=www.unt.edu&sz=128",
-    "officialPage": "https://www.unt.edu/"
+    "officialPage": "https://www.unt.edu/",
+    "variant": "native"
   },
   "ipeds-227331": {
     "source": "https://favicon.im/ollusa.edu?larger=true",
-    "officialPage": "https://www.ollusa.edu/"
+    "officialPage": "https://www.ollusa.edu/",
+    "variant": "native"
   },
   "ipeds-227368": {
     "source": "https://www.google.com/s2/favicons?domain=www.utrgv.edu&sz=128",
@@ -2968,7 +3034,7 @@
     "officialPage": "https://schreiner.edu/"
   },
   "ipeds-228149": {
-    "source": "https://www.google.com/s2/favicons?domain=www.stmarytx.edu&sz=128",
+    "source": "https://cdn.stmarytx.edu/wp-content/uploads/2023/05/new-logo.png",
     "officialPage": "https://www.stmarytx.edu/"
   },
   "ipeds-228246": {
@@ -3041,7 +3107,8 @@
   },
   "ipeds-229267": {
     "source": "https://www.google.com/s2/favicons?domain=trinity.edu",
-    "officialPage": "https://new.trinity.edu/"
+    "officialPage": "https://new.trinity.edu/",
+    "variant": "native"
   },
   "ipeds-229814": {
     "source": "https://www.google.com/s2/favicons?domain=www.wtamu.edu&sz=128",
@@ -3056,7 +3123,7 @@
     "officialPage": "https://www.byuh.edu/"
   },
   "ipeds-230171": {
-    "source": "https://utahtech.edu/wp-content/themes/dixie-state-university/assets/media/favicons/favicon-16x16.png",
+    "source": "https://utahtech.edu/wp-content/themes/dixie-state-university/assets/media/favicons/apple-icon-120x120.png",
     "officialPage": "https://utahtech.edu/"
   },
   "ipeds-230418": {
@@ -3073,7 +3140,8 @@
   },
   "ipeds-230737": {
     "source": "https://www.google.com/s2/favicons?domain=www.uvu.edu&sz=128",
-    "officialPage": "https://www.uvu.edu/"
+    "officialPage": "https://www.uvu.edu/",
+    "variant": "native"
   },
   "ipeds-230764": {
     "source": "https://templates.utah.edu/_main-v3-1/images/template/apple-touch-icon.png",
@@ -3153,11 +3221,13 @@
   },
   "ipeds-232937": {
     "source": "https://www.nsu.edu/favicon.ico",
-    "officialPage": "https://www.nsu.edu/"
+    "officialPage": "https://www.nsu.edu/",
+    "variant": "native"
   },
   "ipeds-232982": {
     "source": "https://www.google.com/s2/favicons?domain=www.odu.edu&sz=128",
-    "officialPage": "https://www.odu.edu/"
+    "officialPage": "https://www.odu.edu/",
+    "variant": "native"
   },
   "ipeds-233277": {
     "source": "https://www.google.com/s2/favicons?domain=www.radford.edu&sz=128",
@@ -3188,7 +3258,7 @@
     "officialPage": "https://www.vmi.edu/"
   },
   "ipeds-234155": {
-    "source": "https://www.google.com/s2/favicons?domain=www.vsu.edu&sz=128",
+    "source": "https://www.vsu.edu/files/images/vsu-greater-happens-here-logo.jpg",
     "officialPage": "https://www.vsu.edu/"
   },
   "ipeds-234164": {
@@ -3228,12 +3298,14 @@
     "officialPage": "https://www.greenriver.edu/"
   },
   "ipeds-235431": {
-    "source": "https://www.highline.edu/_resources/images/favicon.png",
-    "officialPage": "https://www.highline.edu/"
+    "source": "https://www.highline.edu/_resources/images/HC-seal-white-no-bg.png",
+    "officialPage": "https://www.highline.edu/",
+    "variant": "reverse"
   },
   "ipeds-235699": {
     "source": "https://www.lwtech.edu/favicon.ico",
-    "officialPage": "https://www.lwtech.edu/"
+    "officialPage": "https://www.lwtech.edu/",
+    "variant": "native"
   },
   "ipeds-236072": {
     "source": "https://www.google.com/s2/favicons?domain=www.northseattle.edu&sz=128",
@@ -3244,12 +3316,14 @@
     "officialPage": "https://www.plu.edu/"
   },
   "ipeds-236328": {
-    "source": "https://www.pugetsound.edu/themes/custom/puget/favicon.ico",
-    "officialPage": "https://www.pugetsound.edu/"
+    "source": "https://www.pugetsound.edu/themes/custom/puget/images/logo.png",
+    "officialPage": "https://www.pugetsound.edu/",
+    "variant": "reverse"
   },
   "ipeds-236382": {
     "source": "https://www.google.com/s2/favicons?domain=www.rtc.edu&sz=64",
-    "officialPage": "https://www.rtc.edu/"
+    "officialPage": "https://www.rtc.edu/",
+    "variant": "native"
   },
   "ipeds-236452": {
     "source": "https://www.google.com/s2/favicons?domain=www.stmartin.edu&sz=128",
@@ -3276,7 +3350,7 @@
     "officialPage": "https://wsu.edu/"
   },
   "ipeds-236948": {
-    "source": "https://uw.edu/static/hometemp/wp-content/themes/uw_wp_theme/favicon.ico",
+    "source": "https://www.washington.edu/apple-touch-icon.png",
     "officialPage": "https://www.washington.edu/"
   },
   "ipeds-237011": {
@@ -3317,14 +3391,15 @@
   },
   "ipeds-238458": {
     "source": "https://www.google.com/s2/favicons?domain=www.carrollu.edu&sz=128",
-    "officialPage": "https://www.carrollu.edu/"
+    "officialPage": "https://www.carrollu.edu/",
+    "variant": "native"
   },
   "ipeds-238476": {
     "source": "https://www.google.com/s2/favicons?domain=www.carthage.edu&sz=128",
     "officialPage": "https://www.carthage.edu/"
   },
   "ipeds-238980": {
-    "source": "https://www.google.com/s2/favicons?domain=www.lakeland.edu&sz=128",
+    "source": "https://www.lakeland.edu/apple-touch-icon.png",
     "officialPage": "https://www.lakeland.edu/"
   },
   "ipeds-239017": {
@@ -3333,7 +3408,8 @@
   },
   "ipeds-239105": {
     "source": "https://www.google.com/s2/favicons?domain=www.marquette.edu&sz=128",
-    "officialPage": "https://www.marquette.edu/"
+    "officialPage": "https://www.marquette.edu/",
+    "variant": "native"
   },
   "ipeds-239318": {
     "source": "https://www.google.com/s2/favicons?domain=www.msoe.edu&sz=128",
@@ -3405,7 +3481,8 @@
   },
   "ipeds-242705": {
     "source": "https://www.google.com/s2/favicons?domain=inter.edu",
-    "officialPage": "https://bayamon.inter.edu/"
+    "officialPage": "https://bayamon.inter.edu/",
+    "variant": "native"
   },
   "ipeds-243115": {
     "source": "https://www.google.com/s2/favicons?domain=www.upra.edu&sz=128",
@@ -3429,7 +3506,8 @@
   },
   "ipeds-243577": {
     "source": "https://www.google.com/s2/favicons?domain=www.pupr.edu&sz=128",
-    "officialPage": "https://www.pupr.edu/"
+    "officialPage": "https://www.pupr.edu/",
+    "variant": "native"
   },
   "ipeds-243601": {
     "source": "https://www.google.com/s2/favicons?domain=uagm.edu&sz=128",
@@ -3445,7 +3523,8 @@
   },
   "ipeds-247834": {
     "source": "https://www.google.com/s2/favicons?domain=www.collin.edu&sz=128",
-    "officialPage": "https://www.collin.edu/"
+    "officialPage": "https://www.collin.edu/",
+    "variant": "native"
   },
   "ipeds-262086": {
     "source": "https://www.google.com/s2/favicons?domain=www.umassglobal.edu&sz=128",
@@ -3457,10 +3536,11 @@
   },
   "ipeds-366252": {
     "source": "https://www.pct.edu/files/favicon.ico",
-    "officialPage": "https://www.pct.edu/"
+    "officialPage": "https://www.pct.edu/",
+    "variant": "native"
   },
   "ipeds-366711": {
-    "source": "https://www.google.com/s2/favicons?domain=www.csusm.edu&sz=128",
+    "source": "https://www.csusm.edu/apple-touch-icon.png",
     "officialPage": "https://www.csusm.edu/"
   },
   "ipeds-377555": {
@@ -3521,7 +3601,8 @@
   },
   "ipeds-459949": {
     "source": "https://www.google.com/s2/favicons?domain=www.tamusa.edu&sz=128",
-    "officialPage": "https://www.tamusa.edu/"
+    "officialPage": "https://www.tamusa.edu/",
+    "variant": "native"
   },
   "ipeds-461795": {
     "source": "https://www.google.com/s2/favicons?domain=www.na.edu&sz=128",
@@ -3536,7 +3617,7 @@
     "officialPage": "https://www.augusta.edu/"
   },
   "ipeds-482158": {
-    "source": "https://www.mga.edu/_src/assets/images/favicon.png",
+    "source": "https://www.mga.edu/_src/assets/images/mga-header-logo-horizontal-menu.png",
     "officialPage": "https://www.mga.edu/"
   },
   "ipeds-482680": {

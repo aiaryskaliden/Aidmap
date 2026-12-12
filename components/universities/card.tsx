@@ -1,4 +1,5 @@
 "use client";
+import { getTuition, quoteAmount, quoteLabel } from "@/lib/tuition";
 import Link from "next/link";
 import { ArrowUpRight, ChevronDown, MapPin } from "lucide-react";
 import { useState } from "react";
@@ -35,6 +36,7 @@ function UniversityListRow({
   const fields = u.programs.value ?? [];
   const deadline = nextAdmissionDeadline(u)?.date;
   const rate = getAdmissionRate(u.id);
+  const fee = getTuition(u.id);
   const annual = u.costs.tuition === null;
   const price = u.costs.tuition ?? u.annualCost.value;
   const priceCycle = annual ? u.annualCost.cycle : u.costCycle;
@@ -71,7 +73,12 @@ function UniversityListRow({
         </div>
       )}
       <div className="catalogue-stat catalogue-tuition">
-        {price !== null ? (
+        {fee ? (
+          <Link prefetch={false} href={profile + "#estimated-cost"} title={fee.note} className="catalogue-price">
+            <strong>{quoteAmount(fee)}</strong>
+            <span>{quoteLabel(fee)}{fee.cycle.startsWith("Published") ? "" : " · " + fee.cycle}</span>
+          </Link>
+        ) : price !== null ? (
           <>
             <strong>{money(price, u.costCurrency)}</strong>
             <span>

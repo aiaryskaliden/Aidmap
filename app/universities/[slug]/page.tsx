@@ -1,3 +1,4 @@
+import { getTuition, quoteAmount, quoteLabel } from "@/lib/tuition";
 import { ApplicationRoadmap } from "@/components/universities/application-roadmap";
 import { AIAdvisor } from "@/components/matching/ai-advisor";
 import { notFound } from "next/navigation";
@@ -115,6 +116,7 @@ export default async function UniversityPage({
   const displayedSources = u.sources.filter(
     (s) => currentSourceIds.has(s.id) || u.costSourceIds.includes(s.id),
   );
+  const fee = getTuition(u.id);
   const tuitionSources = u.sources.filter(
     (s) => u.costSourceIds.includes(s.id) && s.fields.includes("tuition"),
   );
@@ -495,11 +497,12 @@ export default async function UniversityPage({
               <div className="notice" key={source.id}>
                 <div>
                   <strong>
-                    {u.sources.some(s=>u.costSourceIds.includes(s.id)&&s.url.startsWith("https://collegescorecard.ed.gov/")) ? "Out-of-state tuition + fees" : "Tuition"} {u.costs.tuition === null
+                    {fee && fee.url === source.url ? quoteLabel(fee) + " · " + quoteAmount(fee) : <>{u.sources.some(s=>u.costSourceIds.includes(s.id)&&s.url.startsWith("https://collegescorecard.ed.gov/")) ? "Out-of-state tuition + fees" : "Tuition"} {u.costs.tuition === null
                       ? "rates and conditions"
-                      : money(u.costs.tuition, u.costCurrency)}
+                      : money(u.costs.tuition, u.costCurrency)}</>}
                   </strong>
                   {source.note && <p>{source.note}</p>}
+                  {fee && fee.url === source.url && <a href={fee.url} target="_blank" rel="noreferrer">Tuition source ↗</a>}
                   <p>{source.cycle ?? "Intake not specified"} · Checked {dateLabel(source.checkedAt)}</p>
                 </div>
               </div>

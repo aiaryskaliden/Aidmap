@@ -3,7 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
-  ArrowDown,
+  Crown,
+  Compass,
   ArrowRight,
   Check,
   ArrowLeft,
@@ -80,11 +81,6 @@ const freeFeatures: Copy[] = [
 ];
 const proFeatures: Copy[] = [
   [
-    "Every AidMap essay and profile guide",
-    "Все разборы эссе и профилей AidMap",
-    "AidMap-тағы барлық эссе және профиль талдауы",
-  ],
-  [
     "A dedicated workspace for each university",
     "Отдельный кабинет для каждого вуза",
     "Әр университетке жеке кабинет",
@@ -129,6 +125,8 @@ const billingNotices: Record<string, Copy> = {
 };
 
 type PricingProps = {
+  essays: number;
+  profiles: number;
   plan: "free" | "pro";
   mode: "preview" | "stripe" | "unconfigured";
   canManage: boolean;
@@ -181,6 +179,8 @@ function PlanFeatures({ items }: { items: string[] }) {
 }
 
 export function PricingPlans({
+  essays,
+  profiles,
   plan,
   mode,
   canManage,
@@ -191,6 +191,7 @@ export function PricingPlans({
   const language = state.studio?.language ?? "en";
   const t = (en: string, ru: string, kk: string) => tr(language, [en, ru, kk]);
   const [interval, setInterval] = useState<BillingInterval>("monthly");
+  const [benefit, setBenefit] = useState(2);
   const yearly = interval === "yearly";
   const price = proPrices[interval];
   const currency = new Intl.NumberFormat(language, {
@@ -200,6 +201,33 @@ export function PricingPlans({
     maximumFractionDigits: 0,
   });
   const amount = currency.format(price.usd);
+  const savings = currency.format(
+    proPrices.monthly.usd * 12 - proPrices.yearly.usd,
+  );
+  const selected = collections[benefit];
+  const examples = [
+    [
+      t("Opening scene", "Первая сцена", "Алғашқы көрініс"),
+      t("Turning point", "Переломный момент", "Бетбұрыс"),
+      t("Personal reflection", "Вывод автора", "Автордың ойы"),
+    ],
+    [
+      t("Field of study", "Специальность", "Мамандық"),
+      t("Activities", "Внеучебные занятия", "Қосымша істер"),
+      t("Student story", "История студента", "Студент тарихы"),
+    ],
+    [
+      t("Requirements", "Требования", "Талаптар"),
+      t("Essay drafts", "Черновики эссе", "Эссе жобалары"),
+      t("Funding deadlines", "Сроки подачи на гранты", "Грант мерзімдері"),
+    ],
+  ];
+  const totals = [essays, profiles].map(String);
+  const library = t(
+    `${essays} essay guides and ${profiles} student profiles`,
+    `Разборы эссе и профили студентов (${essays} и ${profiles})`,
+    `${essays} эссе талдауы және ${profiles} студент профилі`,
+  );
   const current = t("Current plan", "Текущий тариф", "Қазіргі тариф");
   const manage = t(
     "Manage subscription",
@@ -297,42 +325,23 @@ export function PricingPlans({
           </p>
         )}
         <header className={styles.hero}>
-          <div className={styles.artwork} aria-hidden="true">
-            <span className={styles.orbit} />
-            <Image
-              alt=""
-              src="/brand/wayfinder.webp"
-              width={420}
-              height={280}
-              unoptimized
-              loading="eager"
-            />
-          </div>
+          <div className={styles.artwork} aria-hidden="true" />
           <div className={styles.heroCopy}>
             <h1>
               {t(
-                "Study real applications with AidMap Pro",
-                "Разберите реальные заявки вместе с AidMap Pro",
-                "AidMap Pro арқылы нақты өтінімдерді зерттеңіз",
-              )}
+                "Go further with",
+                "Больше возможностей с",
+                "Жаңа мүмкіндіктер",
+              )}{" "}
+              <em>AidMap Pro</em>
             </h1>
             <p>
               {t(
-                "Find an essay or student story that speaks to your experience, then prepare your own application for each university.",
-                "Найдите эссе или историю студента с похожим опытом и подготовьте свою заявку под каждый вуз.",
-                "Өзіңізге жақын эссе не студент тарихын тауып, әр университетке жеке өтінім дайындаңыз.",
+                "Study real essays, learn from other students and build a plan for each university.",
+                "Разбирайте реальные эссе, изучайте опыт студентов и готовьте отдельную заявку для каждого вуза.",
+                "Нақты эсселерді талдап, студенттердің тәжірибесін зерттеп, әр университетке жоспар құрыңыз.",
               )}
             </p>
-            <div className={styles.heroActions}>
-              <a className={styles.heroLink} href="#compare-plans">
-                {t("Compare plans", "Сравнить тарифы", "Тарифтерді салыстыру")}{" "}
-                <ArrowDown size={15} />
-              </a>
-              <Link className={styles.sampleLink} href="/essays">
-                {t("Browse essays", "Посмотреть эссе", "Эсселерді қарау")}{" "}
-                <ArrowRight size={14} />
-              </Link>
-            </div>
           </div>
         </header>
         <div id="compare-plans" className={styles.compareHeading}>
@@ -354,11 +363,15 @@ export function PricingPlans({
             </button>
             <button
               type="button"
+              aria-label={t("Yearly", "Год", "Жыл сайын")}
               aria-pressed={yearly}
               disabled={!ready}
               onClick={() => setInterval("yearly")}
             >
               {t("Yearly", "Год", "Жыл сайын")}
+              <strong>
+                {t(`Save ${savings}`, `Выгода ${savings}`, `${savings} үнем`)}
+              </strong>
             </button>
           </div>
         </div>
@@ -366,7 +379,10 @@ export function PricingPlans({
         <div className={styles.plans}>
           <article className={styles.plan} aria-labelledby="aidmap-free-plan">
             <div className={styles.planHeading}>
-              <h2 id="aidmap-free-plan">Free</h2>
+              <h2 id="aidmap-free-plan">
+                <Compass size={23} />
+                Free
+              </h2>
               {!isPro && <span className={styles.current}>{current}</span>}
             </div>
             <p className={styles.description}>
@@ -422,7 +438,10 @@ export function PricingPlans({
             aria-labelledby="aidmap-pro-plan"
           >
             <div className={styles.planHeading}>
-              <h2 id="aidmap-pro-plan">Pro</h2>
+              <h2 id="aidmap-pro-plan">
+                <Crown size={23} fill="currentColor" />
+                Pro
+              </h2>
               {isPro && <span className={styles.current}>{current}</span>}
             </div>
             <p className={styles.description}>
@@ -457,14 +476,20 @@ export function PricingPlans({
             </div>
             <div className={styles.action}>
               {proAction ?? (
-                <p className={styles.unavailable}>
-                  <Info size={16} aria-hidden="true" />
-                  {t(
-                    "Checkout is currently unavailable",
-                    "Оплата пока недоступна",
-                    "Төлем әзірге қолжетімсіз",
-                  )}
-                </p>
+                <>
+                  <a className={styles.planButton} href="#inside-pro">
+                    {t("Explore Pro", "Что даёт Pro", "Pro мүмкіндіктері")}{" "}
+                    <ArrowRight size={17} />
+                  </a>
+                  <p className={styles.unavailable}>
+                    <Info size={16} aria-hidden="true" />
+                    {t(
+                      "Checkout is currently unavailable",
+                      "Оплата пока недоступна",
+                      "Төлем әзірге қолжетімсіз",
+                    )}
+                  </p>
+                </>
               )}
               {mode === "preview" && (
                 <p className={styles.actionNote}>
@@ -491,7 +516,10 @@ export function PricingPlans({
               )}
             </div>
             <PlanFeatures
-              items={proFeatures.map((item) => tr(language, item))}
+              items={[
+                library,
+                ...proFeatures.map((item) => tr(language, item)),
+              ]}
             />
           </article>
         </div>
@@ -504,15 +532,88 @@ export function PricingPlans({
             )}
           </h2>
           <div className={styles.collections}>
-            {collections.map(({ icon: Icon, href, title, detail }) => (
-              <Link key={href} href={href} className={styles.collection}>
-                <Icon size={21} strokeWidth={1.7} aria-hidden="true" />
-                <h3>{tr(language, title)}</h3>
-                <p>{tr(language, detail)}</p>
-                <ArrowRight size={15} aria-hidden="true" />
-              </Link>
+            {collections.map(({ icon: Icon, href, title }, index) => (
+              <button
+                type="button"
+                key={href}
+                onClick={() => setBenefit(index)}
+                aria-controls="pro-demo"
+                aria-pressed={benefit === index}
+              >
+                <Icon size={17} aria-hidden />
+                {tr(language, title)}
+              </button>
             ))}
           </div>
+          <div id="pro-demo" aria-live="polite" className={styles.demo}>
+            <div>
+              <h3>{tr(language, selected.title)}</h3>
+              <p>{tr(language, selected.detail)}</p>
+              <Link className={styles.back} href={selected.href}>
+                {benefit === 2
+                  ? t("Open my list", "Открыть мой список", "Тізімімді ашу")
+                  : t(
+                      "See free examples",
+                      "Бесплатные примеры",
+                      "Тегін мысалдар",
+                    )}{" "}
+                <ArrowRight size={15} />
+              </Link>
+            </div>
+            <div className={styles.sheet}>
+              <strong>
+                {benefit === 2
+                  ? t(
+                      "One workspace per university",
+                      "Кабинет каждого вуза",
+                      "Әр университетке жеке кабинет",
+                    )
+                  : t(
+                      `Free · 2    /    Pro · ${totals[benefit]}`,
+                      `Бесплатно · 2    /    Pro · ${totals[benefit]}`,
+                      `Тегін · 2    /    Pro · ${totals[benefit]}`,
+                    )}
+              </strong>
+              {examples[benefit].map((label) => (
+                <span key={label}>
+                  <Check size={15} />
+                  {label}
+                </span>
+              ))}
+            </div>
+          </div>
+          <details>
+            <summary>
+              {t(
+                "What can I try for free?",
+                "Что доступно бесплатно?",
+                "Тегін не көруге болады?",
+              )}
+            </summary>
+            <p>
+              {t(
+                "Read two guides in each library. Keep a shortlist, build your profile and write your own drafts without a subscription.",
+                "Читайте по два разбора в каждой библиотеке. Список вузов, профиль и свои черновики доступны без подписки.",
+                "Әр кітапханадан екі талдау оқыңыз. Университеттер тізімін, профиль мен эссе жобаларын жазылымсыз жүргізіңіз.",
+              )}
+            </p>
+          </details>
+          <details>
+            <summary>
+              {t(
+                "How does yearly billing work?",
+                "Как оплачивается год?",
+                "Жылдық төлем қалай алынады?",
+              )}
+            </summary>
+            <p>
+              {t(
+                `One payment of ${currency.format(proPrices.yearly.usd)} covers twelve months. You save ${savings} compared with twelve monthly payments.`,
+                `За 12 месяцев списывается ${currency.format(proPrices.yearly.usd)} одним платежом. Экономия при оплате за год составит ${savings}.`,
+                `12 ай үшін ${currency.format(proPrices.yearly.usd)} бір рет төленеді. Ай сайынғы төлеммен салыстырғанда ${savings} үнемдейсіз.`,
+              )}
+            </p>
+          </details>
         </section>
       </div>
     </section>

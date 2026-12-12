@@ -1,6 +1,6 @@
 import { universityAliases } from "./university-aliases";
 import type { University } from "@/types/domain";
-import { getAdmissionRate, ratePercentage } from "@/lib/admission-rates";
+import { overallAdmissionRate, ratePercentage } from "@/lib/admission-rates";
 import {
   currentDeadlines,
   fieldStatus,
@@ -56,7 +56,7 @@ export function evaluateUniversity(u: University, f: Filters) {
   group("type", "Institution type", (v) => is(u.type, v));
   group("degree", "Degree", (v) => is(u.degree, v));
   group("maxAdmitRate", "Acceptance rate", (value) => {
-    const rate = getAdmissionRate(u.id);
+    const rate = overallAdmissionRate(u.id);
     if (!rate) return "unknown";
     return value === "known" ? "match" : is(ratePercentage(rate) <= Number(value), true);
   });
@@ -223,7 +223,7 @@ export function evaluateUniversity(u: University, f: Filters) {
 }
 export function discoverUniversities(universities: University[], f: Filters) {
   const admitRate = (id: string) => {
-    const record = getAdmissionRate(id);
+    const record = overallAdmissionRate(id);
     return record ? ratePercentage(record) : Infinity;
   };
   const order = (

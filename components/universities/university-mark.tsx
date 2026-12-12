@@ -12,7 +12,7 @@ export function UniversityMark({
   large?: boolean;
   compact?: boolean;
 }) {
-  const official = Object.hasOwn(marks, university.id);
+  const official = Object.hasOwn(marks, university.id) ? marks[university.id as keyof typeof marks] : undefined;
   const size = compact ? 22 : large ? 58 : 40;
   const initials = university.initials ?? university.id.slice(0, 2).toUpperCase();
   const initialsLength = initials.length;
@@ -20,6 +20,7 @@ export function UniversityMark({
     return (
       <span
         className={`university-mark ${styles.tile}${large ? " university-mark-large" : ""}${compact ? " " + styles.compact : ""}`}
+        data-variant={"variant" in official ? official.variant : undefined}
         aria-hidden="true"
       >
         <Image

@@ -1,5 +1,6 @@
 import { universities } from "../data/universities";
 import { institutionDomain, normalizedName, validateUniversities } from "../lib/validation/universities";
+import { feeQuotes, annualTuition } from "../lib/tuition";
 import directory from "../data/ipeds-directory.json";
 import { coreAdmissions } from "../data/core-admissions";
 import { programTaxonomy } from "../lib/admissions";
@@ -27,6 +28,16 @@ for (const row of directory) {
 console.log(`Validated ${units.size} IPEDS records within the catalogue of ${names.size} unique institutions.`);
 console.log(`Tuition or tuition with fees: ${checked.filter(u => u.costs.tuition !== null).length}. Annual cost only: ${checked.filter(u => u.costs.tuition === null && u.annualCost.value !== null).length}.`);
 const universityIds = new Set(checked.map((university) => university.id));
+for (const [id, quote] of Object.entries(feeQuotes)) {
+  const profile = checked.find(u => u.id === id);
+  if (!profile || profile.costs.tuition !== annualTuition(quote) ||
+      (profile.costs.tuition !== null && profile.costCurrency !== quote.currency) ||
+      !profile.sources.some(s => profile.costSourceIds.includes(s.id) && s.url === quote.url && s.checkedAt === quote.checkedAt && s.cycle === quote.cycle)) {
+    throw new Error("Invalid tuition evidence for " + id);
+  }
+}
+const scoped = checked.filter(u => u.costs.tuition === null && Object.hasOwn(feeQuotes, u.id)).length;
+console.log("Separate rate, range or example:", scoped, "Without a quote:", checked.filter(u=>u.costs.tuition === null).length - scoped);
 for (const id of universityIds) {
   if (!Object.hasOwn(universityMarks, id)) {
     throw new Error(`Missing catalogue logo: ${id}`);
@@ -60,4 +71,4 @@ console.log(
 );
 console.log(`Validated ${coreAdmissions.length} core dossiers, ${coreAdmissions.reduce((n,d)=>n+d.requirements.length,0)} sourced requirements and ${coreAdmissions.reduce((n,d)=>n+d.deadlines.length,0)} dated, recurring or relative events.`);
 console.log(`Validated ${Object.keys(admissionRates).length} sourced admission or offer rates and ${openAdmissionIds.size} open-admission policies. ${checked.length - Object.keys(admissionRates).length - openAdmissionIds.size} lack comparable figures.`);
-console.log(`Validated ${Object.keys(universityMarks).length} locally stored university marks with official source references.`);
+console.log(`Validated ${Object.keys(universityMarks).length} locally stored university marks with source references.`);

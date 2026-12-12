@@ -1,4 +1,5 @@
 import { z } from "zod";
+import decemberRates from "@/data/admission-rates-2026-12.json";
 import existingScorecard from "@/data/scorecard-existing.json";
 import institutions from "@/data/ipeds-directory.json";
 import records from "@/data/admission-rates.json";
@@ -8,6 +9,7 @@ import internationalRecords from "@/data/admission-rates-global.json";
 const identity = z.object({
   year: z.number().int().min(2024).max(2099),
   term: z.enum(["fall", "spring", "academic-year", "cycle"]).optional(),
+  shortLabel: z.string().min(1).optional(),
   scope: z.enum([
     "first-year undergraduate · all applicants",
     "first-year undergraduate · application records",
@@ -64,10 +66,16 @@ const scorecardRates = Object.fromEntries([
 }]));
 export const admissionRates = z
   .record(z.string().min(1), admissionRate)
-  .parse({ ...scorecardRates, ...records, ...usBackfill, ...internationalRecords });
+  .parse({ ...scorecardRates, ...records, ...usBackfill, ...internationalRecords, ...decemberRates });
 export type AdmissionRate = z.infer<typeof admissionRate>;
 export const getAdmissionRate = (id: string): AdmissionRate | undefined =>
   Object.hasOwn(admissionRates, id) ? admissionRates[id] : undefined;
+
+// Do not rank a specific cohort or offer rate against overall admissions.
+export function overallAdmissionRate(id: string) {
+  const rate = getAdmissionRate(id);
+  return rate && !rate.shortLabel && rate.metric !== "offer" ? rate : undefined;
+}
 
 export function ratePercentage(rate: AdmissionRate) {
   return rate.kind === "counts"
