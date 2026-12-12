@@ -1,5 +1,6 @@
 import { findUniversity } from "@/data/universities";
 import {
+  rateQuestion,
   queryCountries,
   querySchools,
   questionProfile,
@@ -21,7 +22,7 @@ import { guideForContext, tutorQuestions } from "./tutor-context";
 const focusRules: [FocusArea, RegExp, Intent, string[]][] = [
   [
     "acceptance",
-    /acceptance rate|admit rate|admission rate|how selective|процент (?:при[её]ма|принят|зачислен|поступив)|дол[яю] (?:при[её]ма|принят)|показатель при[её]ма|қанша пайыз.*қабыл|қабылдау (?:үлесі|пайызы)/iu,
+    rateQuestion,
     "acceptance",
     ["acceptance"],
   ],

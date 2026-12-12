@@ -28,6 +28,8 @@ const feeSchema = z
     checkedAt: z.iso.date(),
     cycle: z.string().min(1),
     note: z.string().min(10),
+    ru: z.string().min(10),
+    kk: z.string().min(10),
     url: z.url({ protocol: /^https$/ }),
   })
   .refine((f) =>

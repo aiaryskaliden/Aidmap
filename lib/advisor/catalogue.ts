@@ -40,11 +40,30 @@ const norm = (v: string) =>
     .trim();
 const has = (value: string, word: string) =>
   (" " + value + " ").includes(" " + word + " ");
+export const rateQuestion = /acceptance rate|admit rate|admission rate|offer rate|how selective|процент (?:при[её]ма|принят|зачислен|поступив|оффер)|дол[яю] (?:при[её]ма|принят|оффер|предложений)|показатель при[её]ма|қанша пайыз.*қабыл|(?:қабылдау|ұсыныс) (?:үлесі|пайызы)/iu;
+
+const feeLabels = {
+  annual: ["за год", "жылына"], usd: ["за год", "жылына"],
+  example: ["пример расчёта", "есептеу мысалы"], fees: ["со сборами", "алымдармен"],
+  estimate: ["оценка за год", "жылдық болжам"], average: ["в среднем за год", "жылдық орташа ақы"],
+  credit: ["за кредит", "кредитке"], semester: ["за семестр", "семестрге"],
+  conditional: ["для продолжающих обучение", "оқуын жалғастыратындарға"],
+  reduced: ["льготный тариф", "жеңілдікпен"], eea: ["только ЕС и ЕЭЗ", "тек ЕО мен ЕЭА"],
+  range: ["диапазон за год", "жылдық аралық"],
+};
+const rateGroups: Record<string,[string,string,string]> = {
+  "aalto-university":["Finnish or Swedish programmes only","только программы на финском и шведском","тек фин және швед тілдеріндегі бағдарламалар"],
+  "university-of-waterloo":["international applicants","иностранные абитуриенты","шетелдік талапкерлер"],
+  "nazarbayev-university":["direct undergraduate admits in the joint pool","прямое зачисление на бакалавриат в общем конкурсе с подготовительным годом","дайындық жылымен ортақ конкурста бакалавриатқа тікелей қабылданғандар"],
+  "mcgill-university":["undergraduate and professional programmes","бакалавриат и профессиональные программы","бакалавриат пен кәсіби бағдарламалар"],
+  "university-of-british-columbia":["Vancouver first choices","Ванкувер, первый выбор","Ванкувер, бірінші таңдау"],
+};
+
 const intentPatterns: [Intent, RegExp][] = [
   ["compare", /compar|versus|\bvs\b|сравн|сопостав|салыстыр/],
   [
     "acceptance",
-    /acceptance rate|admit rate|admission rate|процент (?:при[её]ма|принят|поступив)|дол[яю] принятых|қабылдау (?:үлесі|пайызы)/,
+    rateQuestion,
   ],
   [
     "roadmap",
@@ -418,7 +437,8 @@ function schoolFacts(
           (rate.metric === "offer"
             ? " · " +
               label(language, ["offer rate", "доля офферов", "ұсыныс үлесі"])
-            : ""),
+            : "") +
+          (rateGroups[u.id] ? " · " + label(language,rateGroups[u.id]) : ""),
         cycle,
         scope:
           rate.scopeNote ??
@@ -512,8 +532,14 @@ function schoolFacts(
       f("cost", u.annualCost, (v) => money(u.costCurrency, v, language)),
     tuition: () => {
       const fee = getTuition(u.id);
-      if (fee) return f("tuition", { ...tuitionFor(u), value: fee.value },
-        () => [quoteLabel(fee), quoteAmount(fee), fee.note].join(" · "));
+      if (fee) {
+        const unit = label(language, [quoteLabel(fee), ...feeLabels[fee.kind] as [string,string]]);
+        const scope = label(language, [fee.note, fee.ru, fee.kk]);
+        const cycle = /^[0-9]/.test(fee.cycle) ? fee.cycle : label(language,
+          ["confirm intake", "уточните год поступления", "қабылдау жылын нақтылаңыз"]);
+        return f("tuition", { ...tuitionFor(u), value: fee.value },
+          () => [quoteAmount(fee), unit, cycle, scope.replace(/[.]$/, "")].join(" · "));
+      }
       return f("tuition", tuitionFor(u), (v) => money(u.costCurrency, v, language) +
           (u.sources.some(s=>u.costSourceIds.includes(s.id)&&s.url.startsWith("https://collegescorecard.ed.gov/"))
             ? label(language, [" (out-of-state, fees included)", " (для нерезидентов штата, со сборами)", " (штаттан тыс, алымдармен)"]) : ""));

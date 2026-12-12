@@ -38,6 +38,24 @@ describe("source-backed acceptance rates", () => {
     ).toBe("unknown");
   });
 
+  it("recognizes offer questions and keeps limited populations visible", () => {
+    const english = conversation({ language: "en", question: "What is the offer rate at Oxford?" });
+    expect(english.dialogue.message).toContain("16.1%");
+    expect(english.dialogue.message).toContain("offer rate");
+    const russian = conversation({ language: "ru", question: "Какая доля офферов в Oxford?" });
+    expect(russian.dialogue.message).toContain("доля офферов");
+    const scoped = conversation({ language: "en", question: "Acceptance rate at Aalto University?" });
+    expect(scoped.dialogue.message).toContain("Finnish or Swedish");
+  });
+
+  it("answers tuition questions in the selected language with the fee basis", () => {
+    const ru = conversation({language:"ru", question:"Сколько стоит обучение в University of Waterloo?"});
+    expect(ru.dialogue.message).toContain("два семестра");
+    expect(ru.dialogue.message).toContain("2026–27");
+    const kk = conversation({language:"kk", question:"University of Waterloo оқу ақысы қандай?"});
+    expect(kk.dialogue.message).toContain("екі семестр");
+  });
+
   it("answers directly in Russian and carries the official source", () => {
     const { dialogue, result } = conversation({
       language: "ru",

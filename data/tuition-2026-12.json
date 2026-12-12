@@ -6,7 +6,9 @@
     "kind": "reduced",
     "currency": "EUR",
     "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Льготная ставка для отдельных стран при поступлении, плюс €157,04 сборов",
+    "kk": "Кей елдерге арналған жеңілдік, қосымша €157,04 алым бар"
   },
   "sciences-po": {
     "value": 14900,
@@ -15,7 +17,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://www.sciencespo.fr/en/admissions-and-financial-aid/tuition-fees/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Для семей с налоговым резидентством родителей за пределами ЕЭЗ, до льгот",
+    "kk": "Ата-анасы ЕЭА-дан тыс салық төлейтіндер үшін, жеңілдікке дейін"
   },
   "amsterdam": {
     "value": 19100,
@@ -24,7 +28,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://pple.uva.nl/how-to-apply/fees-and-costs/tuition-fees-and-costs.html",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Программа PPLE для студентов из стран вне ЕС и ЕЭЗ",
+    "kk": "PPLE, ЕО мен ЕЭА-дан тыс елдердің студенттеріне"
   },
   "corvinus-budapest": {
     "value": 7000,
@@ -33,7 +39,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://www.uni-corvinus.hu/post/landing-page/bachelors/bsc-in-applied-economics/?lang=en",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Прикладная экономика, для студентов из стран вне ЕЭЗ",
+    "kk": "Қолданбалы экономика, ЕЭА-дан тыс елдерге"
   },
   "debrecen": {
     "value": 7000,
@@ -42,7 +50,9 @@
     "kind": "annual",
     "currency": "USD",
     "url": "https://edu.unideb.hu/p/computer-science-bsc",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика, сумма за год в долларах США",
+    "kk": "Информатика, жылдық ақы АҚШ долларымен"
   },
   "szeged": {
     "value": 6400,
@@ -51,7 +61,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://u-szeged.hu/download.php?docID=177350#page=1",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика, два семестра без оплаты заявки и экзаменов",
+    "kk": "Информатика, екі семестр, өтінім мен емтихан бөлек"
   },
   "rhine-waal": {
     "value": 0,
@@ -60,7 +72,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://www.hochschule-rhein-waal.de/fileadmin/upload_redaktion/Fakult%C3%A4ten/G%C3%96/Studiengangsflyer/IR_Flyer.pdf#page=2",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Международные отношения, семестровые взносы оплачиваются отдельно",
+    "kk": "Халықаралық қатынастар, семестр алымдары бөлек"
   },
   "cuhk-shenzhen": {
     "value": 162000,
@@ -69,7 +83,9 @@
     "kind": "annual",
     "currency": "CNY",
     "url": "https://intladmissions.cuhk.edu.cn/en/page/54",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Иностранные студенты без учёта жилья и дополнительных сборов",
+    "kk": "Шетелдік студенттерге, жатақхана мен қосымша алымдар бөлек"
   },
   "mbzuai": {
     "value": 45000,
@@ -78,7 +94,9 @@
     "kind": "usd",
     "currency": "USD",
     "url": "https://mbzuai.ac.ae/research/divisions/undergraduate-studies-division/admissions",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Искусственный интеллект, за год до стипендий, в долларах США",
+    "kk": "Жасанды интеллект, стипендияға дейінгі жылдық ақы АҚШ долларымен"
   },
   "nazarbayev-university": {
     "value": 15000,
@@ -87,7 +105,9 @@
     "kind": "annual",
     "currency": "USD",
     "url": "https://nu.edu.kz/admissions/fees-and-funding/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Стандартная платная программа бакалавриата в долларах США",
+    "kk": "Ақылы бакалавриаттың негізгі бағасы АҚШ долларымен"
   },
   "university-of-british-columbia": {
     "value": 53082,
@@ -96,7 +116,9 @@
     "kind": "annual",
     "currency": "CAD",
     "url": "https://students.ubc.ca/finances/tuition-fees/undergraduate-tuition-fees/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика в Ванкувере, 30 кредитов для иностранных студентов",
+    "kk": "Ванкувердегі информатика, шетелдік студенттерге 30 кредит"
   },
   "university-of-toronto": {
     "value": 66110,
@@ -105,7 +127,9 @@
     "kind": "annual",
     "currency": "CAD",
     "url": "https://www.utsc.utoronto.ca/admissions/sites/utsc.utoronto.ca.admissions/files/docs/UTSC-Viewbook_2026-27_FINAL-digital.pdf#page=11",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика в Скарборо, первый курс для иностранных студентов",
+    "kk": "Скарбородағы информатика, шетелдік студенттерге бірінші курс"
   },
   "university-of-alberta": {
     "value": 39792,
@@ -114,7 +138,9 @@
     "kind": "estimate",
     "currency": "CAD",
     "url": "https://www.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2026-27/viewbook-international-2026-27-web.pdf#page=17",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Первый курс факультета естественных наук для иностранных студентов",
+    "kk": "Жаратылыстану факультеті, шетелдік студенттерге бірінші курс"
   },
   "university-of-waterloo": {
     "value": 73000,
@@ -123,7 +149,9 @@
     "kind": "fees",
     "currency": "CAD",
     "url": "https://uwaterloo.ca/future-students/financing/tuition",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика для иностранных студентов, два семестра со сборами, учебники отдельно",
+    "kk": "Информатика, шетелдік студенттерге екі семестр алымдарымен, оқулықтар бөлек"
   },
   "hong-kong-university-of-science-and-technology": {
     "value": 260000,
@@ -132,7 +160,9 @@
     "kind": "annual",
     "currency": "HKD",
     "url": "https://join.hkust.edu.hk/fees-and-scholarships",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Для категории non-local, кроме гостевых студентов",
+    "kk": "Жергілікті емес студенттерге, уақытша келгендерден басқа"
   },
   "city-university-of-hong-kong": {
     "value": 240000,
@@ -141,7 +171,9 @@
     "kind": "annual",
     "currency": "HKD",
     "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=local",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Для категории non-local, кроме ветеринарии и отдельных программ",
+    "kk": "Жергілікті емес студенттерге, ветеринария мен кей бағдарламалардан басқа"
   },
   "kaist": {
     "value": 6866000,
@@ -150,7 +182,9 @@
     "kind": "annual",
     "currency": "KRW",
     "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Бакалавриат, до стипендии KAIST",
+    "kk": "Бакалавриат, KAIST стипендиясына дейін"
   },
   "qatar-university": {
     "value": 1400,
@@ -159,7 +193,9 @@
     "kind": "credit",
     "currency": "QAR",
     "url": "https://www.cse.qu.edu.qa/en-us/students/admission/undergraduate/Pages/tuition-fees.aspx",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "За кредитный час инженерии для поступивших с осени 2023 по лето 2026",
+    "kk": "Инженерияның бір кредитіне, 2023 жылдың күзінен 2026 жылдың жазына дейін түскендерге"
   },
   "tampere-university": {
     "value": 12000,
@@ -168,7 +204,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/software-engineering",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Программная инженерия для студентов из стран вне ЕС и ЕЭЗ",
+    "kk": "Бағдарламалық инженерия, ЕО мен ЕЭА-дан тыс елдерге"
   },
   "university-of-oulu": {
     "value": 10000,
@@ -177,7 +215,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://tietoturva.oulu.fi/en/apply/bachelors-computer-science-and-engineering",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Компьютерные науки и инженерия, вне ЕС и ЕЭЗ, до скидок",
+    "kk": "Информатика және инженерия, ЕО мен ЕЭА-дан тыс елдерге, жеңілдікке дейін"
   },
   "national-university-of-singapore": {
     "value": 39200,
@@ -186,7 +226,9 @@
     "kind": "annual",
     "currency": "SGD",
     "url": "https://nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf#page=6",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Вычислительные науки, иностранные студенты набора 2024 года без субсидии",
+    "kk": "Есептеу ғылымдары, 2024 жылы түскен шетелдіктерге субсидиясыз"
   },
   "nanyang-technological-university": {
     "value": 40600,
@@ -195,7 +237,9 @@
     "kind": "annual",
     "currency": "SGD",
     "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Лабораторные программы без субсидии, с налогом GST, есть исключения",
+    "kk": "Зертханалық бағдарламаларға субсидиясыз, GST кіреді, ерекшеліктер бар"
   },
   "university-of-aizu": {
     "value": 520800,
@@ -204,7 +248,9 @@
     "kind": "annual",
     "currency": "JPY",
     "url": "https://u-aizu.ac.jp/en/admissions/tuition/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Компьютерные науки и инженерия, вступительный взнос отдельно",
+    "kk": "Информатика және инженерия, қабылдау жарнасы бөлек"
   },
   "kyushu-university": {
     "value": 535800,
@@ -213,7 +259,9 @@
     "kind": "annual",
     "currency": "JPY",
     "url": "https://www.eng.kyushu-u.ac.jp/en/undergraduate/undergraduate-international-programs/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Инженерия для иностранных студентов, до льгот первого года",
+    "kk": "Шетелдік студенттерге инженерия, бірінші жыл жеңілдігіне дейін"
   },
   "monash-university": {
     "value": 58940,
@@ -222,7 +270,9 @@
     "kind": "annual",
     "currency": "AUD",
     "url": "https://www.monash.edu/study/courses/find-a-course/computer-science-c2001?international=true",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика для иностранных студентов, полная нагрузка",
+    "kk": "Шетелдік студенттерге информатика, толық жүктеме"
   },
   "university-of-auckland": {
     "value": 49581.6,
@@ -232,7 +282,9 @@
     "currency": "NZD",
     "upper": 60909.6,
     "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Бакалавриат естественных наук для иностранных студентов, 120 кредитов без сервисного сбора",
+    "kk": "Шетелдік студенттерге жаратылыстану, 120 кредит, қызмет алымы бөлек"
   },
   "university-of-canterbury": {
     "value": 45000,
@@ -241,7 +293,9 @@
     "kind": "estimate",
     "currency": "NZD",
     "url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/bachelor-of-computer-science",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика для иностранных студентов, 120 кредитов",
+    "kk": "Шетелдік студенттерге информатика, 120 кредит"
   },
   "university-of-edinburgh": {
     "value": 38900,
@@ -250,7 +304,9 @@
     "kind": "annual",
     "currency": "GBP",
     "url": "https://study.ed.ac.uk/programmes/undergraduate-fees?programme_code=UTAICSC&year=2026",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "ИИ и информатика для иностранных студентов, год четырёхлетней программы",
+    "kk": "Шетелдік студенттерге ЖИ және информатика, төрт жылдық бағдарламаның бір жылы"
   },
   "trinity-college-dublin": {
     "value": 30450,
@@ -259,7 +315,9 @@
     "kind": "fees",
     "currency": "EUR",
     "url": "https://www.tcd.ie/courses/undergraduate/fees/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика, первый курс для студентов из стран вне ЕС",
+    "kk": "Информатика, ЕО-дан тыс елдерге бірінші курс"
   },
   "kth-royal-institute-of-technology": {
     "value": 151000,
@@ -268,7 +326,9 @@
     "kind": "average",
     "currency": "SEK",
     "url": "https://www.kth.se/en/studies/bachelor/fees-1.646274",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информационные технологии и связь, среднее за год при общей цене 453 000 SEK за три года для студентов вне ЕС, ЕЭЗ и Швейцарии",
+    "kk": "Ақпараттық технологиялар мен байланыс, үш жылға 453 000 SEK, ЕО, ЕЭА және Швейцариядан тыс елдерге жылдық орташа ақы"
   },
   "linnaeus-university": {
     "value": 175000,
@@ -277,7 +337,9 @@
     "kind": "annual",
     "currency": "SEK",
     "url": "https://www.lnu.se/en/education/study-at-linnaeus-university/tuition-fees/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Естественные и инженерные науки, платная категория B",
+    "kk": "Жаратылыстану мен инженерия, ақылы B санаты"
   },
   "technical-university-of-denmark": {
     "value": 15000,
@@ -286,7 +348,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Общая инженерия для платного обучения",
+    "kk": "Жалпы инженерия, ақылы оқу"
   },
   "university-of-southern-denmark": {
     "value": 17300,
@@ -295,7 +359,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://www.sdu.dk/en/uddannelse/bachelor/computer-science",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика для студентов из стран вне ЕС и ЕЭЗ",
+    "kk": "Информатика, ЕО мен ЕЭА-дан тыс елдерге"
   },
   "university-of-tartu": {
     "value": 6000,
@@ -304,7 +370,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://st.ut.ee/apply-now/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Наука и технологии, платное обучение до льгот",
+    "kk": "Ғылым мен технология, жеңілдікке дейінгі ақылы оқу"
   },
   "tallinn-university-of-technology": {
     "value": 6000,
@@ -313,7 +381,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://taltech.ee/en/bachelors-programmes/integrated-engineering",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Комплексная инженерия для студентов из стран вне ЕС и ЕЭЗ",
+    "kk": "Кешенді инженерия, ЕО мен ЕЭА-дан тыс елдерге"
   },
   "ku-leuven": {
     "value": 9493.9,
@@ -322,7 +392,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://www.kuleuven.be/english/campuses/group-t-leuven-campus/study/future-students/online-infosession-december/webinar-day-bet-2025.pdf#page=21",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Инженерные технологии, Group T Leuven, для студентов из стран вне ЕЭЗ",
+    "kk": "Инженерлік технология, Group T Leuven, ЕЭА-дан тыс елдерге"
   },
   "johannes-kepler-university-linz": {
     "value": 1453.44,
@@ -331,7 +403,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://www.jku.at/en/degree-programs/students/start-your-studies/pay-austrian-student-union-fees-and-tuition/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Тариф для граждан третьих стран за два семестра, студенческий взнос отдельно",
+    "kk": "Үшінші елдер азаматтарына екі семестр, студенттік жарна бөлек"
   },
   "politecnico-di-torino": {
     "value": 921,
@@ -340,7 +414,9 @@
     "kind": "conditional",
     "currency": "EUR",
     "url": "https://www.polito.it/sites/default/files/2025-07/ENGL_2026_%20Regolamento%20contribuz_iscritti.pdf#page=24",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Только для продолжающих обучение студентов вне ЕС из стран, отсутствующих в таблице приложения 2. Для первокурсников другие ставки",
+    "kk": "Тек 2-қосымшада көрсетілмеген ЕО-дан тыс елдерден оқуын жалғастыратындарға. Бірінші курс бағасы басқа"
   },
   "saarland-university": {
     "value": 0,
@@ -349,7 +425,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://cysec.uni-saarland.de/bachelor/cybersecurity/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Кибербезопасность, семестровые взносы оплачиваются отдельно",
+    "kk": "Киберқауіпсіздік, семестр жарнасы бөлек"
   },
   "ulsan-national-institute-of-science-and-technology": {
     "value": 3316500,
@@ -358,7 +436,9 @@
     "kind": "semester",
     "currency": "KRW",
     "url": "https://www.unist.ac.kr/unist/education/academic/registration.do",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Естественные науки и инженерия за семестр до стипендий",
+    "kk": "Жаратылыстану мен инженерия, стипендияға дейін бір семестрге"
   },
   "imperial": {
     "value": 47800,
@@ -367,7 +447,9 @@
     "kind": "annual",
     "currency": "GBP",
     "url": "https://www.imperial.ac.uk/study/courses/undergraduate/computing-international-programme-of-study/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Вычислительные науки, стандартный год для иностранных студентов. Год за рубежом оплачивается иначе",
+    "kk": "Есептеу ғылымдары, шетелдік студенттерге қалыпты жыл. Басқа елде оқу ақысы өзгеше"
   },
   "warwick": {
     "value": 35530,
@@ -376,7 +458,9 @@
     "kind": "annual",
     "currency": "GBP",
     "url": "https://warwick.ac.uk/services/finance/studentfinance/fees/overseasfees/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика G400 для иностранных студентов, группа 2",
+    "kk": "Информатика G400, шетелдіктерге 2-топ"
   },
   "bath": {
     "value": 32000,
@@ -385,7 +469,9 @@
     "kind": "annual",
     "currency": "GBP",
     "url": "https://www.bath.ac.uk/courses/undergraduate-2026/computer-science/bsc-computer-science/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика для иностранных студентов",
+    "kk": "Шетелдік студенттерге информатика"
   },
   "southampton": {
     "value": 33000,
@@ -394,7 +480,9 @@
     "kind": "annual",
     "currency": "GBP",
     "url": "https://www.southampton.ac.uk/courses/computer-science-degree-bsc?tab-course=fees",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика для иностранных студентов в британском кампусе",
+    "kk": "Британия кампусында шетелдіктерге информатика"
   },
   "sheffield": {
     "value": 27650,
@@ -404,7 +492,9 @@
     "currency": "GBP",
     "upper": 34670,
     "url": "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Диапазон для иностранных студентов без медицины и стоматологии",
+    "kk": "Шетелдік студенттерге, медицина мен стоматологиядан басқа"
   },
   "glasgow": {
     "value": 33210,
@@ -413,7 +503,9 @@
     "kind": "annual",
     "currency": "GBP",
     "url": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Естественные науки и инженерия для иностранных студентов",
+    "kk": "Шетелдік студенттерге жаратылыстану мен инженерия"
   },
   "durham": {
     "value": 35000,
@@ -422,7 +514,9 @@
     "kind": "annual",
     "currency": "GBP",
     "url": "https://www.durham.ac.uk/study/courses/computer-science-g400/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика G400 для иностранных студентов очной формы",
+    "kk": "Информатика G400, күндізгі бөлімдегі шетелдіктерге"
   },
   "queens-belfast": {
     "value": 28500,
@@ -431,7 +525,9 @@
     "kind": "annual",
     "currency": "GBP",
     "url": "https://dialin.qub.ac.uk/courses/undergraduate/computer-science-beng-g403/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика BEng G403 для иностранных студентов",
+    "kk": "Информатика BEng G403, шетелдік студенттерге"
   },
   "mcgill-university": {
     "value": 64785.9,
@@ -440,7 +536,9 @@
     "kind": "annual",
     "currency": "CAD",
     "url": "https://www.mcgill.ca/student-accounts/tuition-charges/fallwinter-term-tuition-and-fees/undergraduate-fees?field_fee_academic_year_tid=174&field_fee_degree_tid%5B%5D=75&field_fee_residency_status_tid=141",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Бакалавриат естественных наук для иностранных студентов набора осени 2026",
+    "kk": "Жаратылыстану, 2026 жылдың күзінде түскен шетелдіктерге"
   },
   "university-of-manitoba": {
     "value": 28000,
@@ -449,7 +547,9 @@
     "kind": "estimate",
     "currency": "CAD",
     "url": "https://www.umanitoba.ca/explore/student-experience/tuition-and-financial-supports",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Естественные науки для иностранных студентов, оценка за учебный год",
+    "kk": "Шетелдік студенттерге жаратылыстану, оқу жылына болжам"
   },
   "simon-fraser-university": {
     "value": 38944,
@@ -458,7 +558,9 @@
     "kind": "fees",
     "currency": "CAD",
     "url": "https://www.sfu.ca/students/admission/fees-scholarships/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Гуманитарные или естественные науки для иностранных студентов, со сборами и проездом",
+    "kk": "Шетелдіктерге гуманитарлық не жаратылыстану бағыты, алымдар мен жолақы кіреді"
   },
   "university-of-victoria": {
     "value": 40841,
@@ -467,7 +569,9 @@
     "kind": "estimate",
     "currency": "CAD",
     "url": "https://www.uvic.ca/undergraduate/_assets/docs/uvic_international_students_guide.pdf#page=12",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика для иностранных студентов по ставкам мая 2025 — января 2026",
+    "kk": "Шетелдіктерге информатика, 2025 жылғы мамыр мен 2026 жылғы қаңтар аралығындағы тариф"
   },
   "university-of-calgary": {
     "value": 30782,
@@ -477,7 +581,9 @@
     "currency": "CAD",
     "upper": 40283,
     "url": "https://www.ucalgary.ca/sites/default/files/teams/15/viewbook-transfer.pdf#page=15",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Для иностранных студентов за 10 курсов по справочнику для переводящихся, общие сборы отдельно",
+    "kk": "Ауысатын шетелдік студенттердің нұсқаулығындағы 10 пән, алымдар бөлек"
   },
   "university-of-ottawa": {
     "value": 63164.3,
@@ -486,7 +592,9 @@
     "kind": "estimate",
     "currency": "CAD",
     "url": "https://www.uottawa.ca/study/fees-financial-support/university-fees/estimating-total-university-fees",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Пример расчёта для иностранного первокурсника за два семестра, цена зависит от программы",
+    "kk": "Шетелдік бірінші курс студентіне екі семестрдің мысалы, баға бағдарламаға байланысты"
   },
   "carleton-university": {
     "value": 57397.12,
@@ -495,7 +603,9 @@
     "kind": "fees",
     "currency": "CAD",
     "url": "https://carleton.ca/studentaccounts/tuition-fees/fw-ug/f26w27-ug-international/",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика, первый курс для иностранных студентов, осень и зима",
+    "kk": "Шетелдіктерге информатика, бірінші курс, күз және қыс"
   },
   "york-university": {
     "value": 39137,
@@ -505,7 +615,9 @@
     "currency": "CAD",
     "upper": 48784,
     "url": "https://www.futurestudents.yorku.ca/sites/futurestudents/files/viewbooks/YorkU-2027-28-INTL-handbook.pdf#page=15",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Для иностранных студентов за 30 кредитов с обязательными сборами",
+    "kk": "Шетелдіктерге 30 кредит, міндетті алымдар кіреді"
   },
   "concordia-university": {
     "value": 41343.9,
@@ -514,7 +626,9 @@
     "kind": "fees",
     "currency": "CAD",
     "url": "https://www.concordia.ca/content/dam/concordia/offices/advocacy/iso/letters/fall/Fall-ENCS-UG-120.pdf#page=1",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика для иностранных студентов, осень и зима со сборами, личные расходы отдельно",
+    "kk": "Шетелдіктерге информатика, күз бен қыс, алымдар кіреді, жеке шығындар бөлек"
   },
   "dalhousie-university": {
     "value": 41688,
@@ -523,7 +637,9 @@
     "kind": "annual",
     "currency": "CAD",
     "url": "https://www.dal.ca/admissions/cost-and-payment/tuition/international-tuition-guarantee.html",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика, гарантированный тариф для иностранных студентов",
+    "kk": "Информатика, шетелдік студенттерге бекітілген тариф"
   },
   "university-of-melbourne": {
     "value": 52944,
@@ -532,7 +648,9 @@
     "kind": "average",
     "currency": "AUD",
     "url": "https://search.studyaustralia.gov.au/course/bachelor-of-science/ae7c7bb84729cd8a03d58b74ca426e87",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Бакалавриат естественных наук, среднее за год при цене 158 832 AUD за три года",
+    "kk": "Жаратылыстану, үш жылға 158 832 AUD, жылдық орташа ақы"
   },
   "university-of-sydney": {
     "value": 63600,
@@ -541,7 +659,9 @@
     "kind": "estimate",
     "currency": "AUD",
     "url": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Инженерия и информатика для иностранных студентов очной формы",
+    "kk": "Инженерия мен информатика, күндізгі бөлімдегі шетелдіктерге"
   },
   "university-of-technology-sydney": {
     "value": 58579.25,
@@ -550,7 +670,9 @@
     "kind": "average",
     "currency": "AUD",
     "url": "https://search.studyaustralia.gov.au/course/bachelor-of-computing-science-honours/bf76edd56158256f51caf0813372c681",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Вычислительные науки с отличием, среднее за год при цене 234 317 AUD за четыре года",
+    "kk": "Есептеу ғылымдары, үздік диплом бағдарламасы, төрт жылға 234 317 AUD, жылдық орташа ақы"
   },
   "deakin-university": {
     "value": 43800,
@@ -559,7 +681,9 @@
     "kind": "estimate",
     "currency": "AUD",
     "url": "https://www.deakin.edu.au/course/bachelor-computer-science-international",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика, оценка за год для иностранных студентов очной формы",
+    "kk": "Информатика, күндізгі бөлімдегі шетелдіктерге жылдық болжам"
   },
   "griffith-university": {
     "value": 40500,
@@ -568,7 +692,9 @@
     "kind": "average",
     "currency": "AUD",
     "url": "https://search.studyaustralia.gov.au/provider/griffith-university/9913698ce35520ccad496fe81bd9d75a/courses?organisation_ids=9913698ce35520ccad496fe81bd9d75a&page=4",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информационные технологии, среднее за год при цене 121 500 AUD за три года",
+    "kk": "Ақпараттық технологиялар, үш жылға 121 500 AUD, жылдық орташа ақы"
   },
   "swinburne-university-of-technology": {
     "value": 44300,
@@ -577,7 +703,9 @@
     "kind": "estimate",
     "currency": "AUD",
     "url": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science.html",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика, оценка за год для иностранных студентов",
+    "kk": "Информатика, шетелдік студенттерге жылдық болжам"
   },
   "delft-university-of-technology": {
     "value": 17310,
@@ -586,7 +714,9 @@
     "kind": "annual",
     "currency": "EUR",
     "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/computer-science-and-engineering/bachelor-of-computer-science-and-engineering/from-application-to-enrollment/tuition-and-fees",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Бакалавриат для студентов из стран вне ЕС и ЕАСТ. Для нового набора цена может отличаться",
+    "kk": "Бакалавриат, ЕО мен ЕАСТ-тан тыс елдерге. Жаңа қабылдау үшін баға өзгеруі мүмкін"
   },
   "eindhoven-university-of-technology": {
     "value": 2694,
@@ -595,7 +725,9 @@
     "kind": "eea",
     "currency": "EUR",
     "url": "https://www.studyinnl.org/dutch-education/studies/computer-science-and-engineering-840-eindhoven-university-of-technology",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика и инженерия только для студентов из ЕС и ЕЭЗ, для остальных тариф другой",
+    "kk": "Информатика және инженерия, тек ЕО мен ЕЭА үшін, қалғандарына басқа тариф"
   },
   "singapore-management-university": {
     "value": 47700,
@@ -604,7 +736,9 @@
     "kind": "annual",
     "currency": "SGD",
     "url": "https://www.smu.edu.sg/campus-life/financial-matters/tuition-fees",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Информатика для иностранных студентов без гранта, с налогом GST",
+    "kk": "Информатика, шетелдіктерге грантсыз, GST кіреді"
   },
   "singapore-institute-of-technology": {
     "value": 38913,
@@ -613,7 +747,9 @@
     "kind": "average",
     "currency": "SGD",
     "url": "https://www.singaporetech.edu.sg/undergraduate-programmes/computing-science",
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-12",
+    "ru": "Вычислительные науки совместно с Глазго, среднее за год при цене 116 739 SGD за три года и 180 кредитов",
+    "kk": "Глазгомен бірлескен есептеу ғылымдары, үш жылға 180 кредит үшін 116 739 SGD, жылдық орташа ақы"
   },
   "university-college-dublin": {
     "value": 22600,
@@ -622,6 +758,8 @@
     "note": "Illustration of undergraduate fees in the UCD Federal Aid handbook. This example is not a published course price. Check the fee schedule for your programme.",
     "cycle": "2025–26",
     "checkedAt": "2026-12-12",
-    "url": "https://www.ucd.ie/global/t4media/2025-26%20Federal%20Aid%20Handbook%20F.pdf#page=22"
+    "url": "https://www.ucd.ie/global/t4media/2025-26%20Federal%20Aid%20Handbook%20F.pdf#page=22",
+    "ru": "Только пример расчёта для бакалавриата из справочника по финансовой помощи. Цену программы нужно уточнить",
+    "kk": "Қаржылық көмек нұсқаулығындағы бакалавриат есебінің мысалы ғана. Бағдарлама ақысын нақтылаңыз"
   }
 }
