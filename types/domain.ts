@@ -1,3 +1,4 @@
+import archived from "@/data/archived-bookmarks.json";
 import { z } from "zod";
 import { ieltsGuidanceSchema } from "./test-scores";
 import { applicantStudioSchema } from "./studio";
@@ -401,7 +402,7 @@ export const storageSchema = z
   .object({
     version: z.union([z.literal(1), z.literal(2)]).transform(() => 2 as const),
     profile: profileSchema.nullable(),
-    saved: z.array(savedUniversitySchema).max(150),
+    saved: z.array(savedUniversitySchema).max(1000),
     compare: z.array(z.string()).max(4),
     scenarios: z.array(scenarioSchema).max(100),
     savedFunding: z.array(z.string()).max(100),
@@ -409,6 +410,7 @@ export const storageSchema = z
     libraryBookmarks: z.array(z.string().regex(/^\/(?:profiles|essays)\/[a-z0-9-]+$/).max(140)).max(500).optional(),
     theme: z.enum(["light", "dark"]),
     studio: applicantStudioSchema.optional(),
+    applicationDrafts: z.record(z.string(), z.record(z.string(),z.string().max(30000))).optional(),
     preparation: z.record(z.string(), z.boolean()).optional(),
   })
   .superRefine((s, ctx) => {
@@ -434,5 +436,19 @@ export const storageSchema = z
           path: ["saved"],
           message: "Duplicate task IDs are not allowed.",
         });
+  }).transform((s) => {
+    if (s.directoryBookmarks?.length) {
+      const existing = new Set(s.saved.map(item => item.universityId));
+      for (const id of s.directoryBookmarks) {
+        if (Object.hasOwn(archived, id)) continue;
+        const universityId = "ipeds-" + id;
+        if (!existing.has(universityId)) s.saved.push({
+          universityId, status: "Interested", notes: "", applicationType: "", deadline: null, tasks: []
+        });
+      }
+      s.directoryBookmarks = s.directoryBookmarks.filter(id=>Object.hasOwn(archived,id));
+      if (!s.directoryBookmarks.length) delete s.directoryBookmarks;
+    }
+    return s;
   });
 export type LocalState = z.infer<typeof storageSchema>;

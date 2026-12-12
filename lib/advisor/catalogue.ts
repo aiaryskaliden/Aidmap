@@ -1,3 +1,4 @@
+import { universityAliases } from "@/lib/university-aliases";
 import {
   opportunities,
   universities,
@@ -99,6 +100,7 @@ const countryAliases: Record<string, string[]> = {
   Switzerland: ["швейцар"],
 };
 const schoolAliases: Record<string, string[]> = {
+  ...universityAliases,
   harvard: ["гарвард", "гарварда", "гарварде", "гарвардқа", "һарвард"],
   mit: ["массачусетский технологический институт", "мит", "митте", "митке"],
   princeton: ["принстон", "принстона", "принстоне", "принстонда"],
@@ -137,7 +139,7 @@ const nameIndex = universities
           u.name,
           u.shortName,
           u.id,
-          u.initials,
+          u.id.startsWith("ipeds-") ? new URL(u.website).hostname.replace(/^www\./, "") : u.initials,
           ...(schoolAliases[u.id] ?? []),
         ].map(norm),
       ),
@@ -508,7 +510,9 @@ function schoolFacts(
     cost: () =>
       f("cost", u.annualCost, (v) => money(u.costCurrency, v, language)),
     tuition: () =>
-      f("tuition", tuitionFor(u), (v) => money(u.costCurrency, v, language)),
+      f("tuition", tuitionFor(u), (v) => money(u.costCurrency, v, language) +
+          (u.sources.some(s=>u.costSourceIds.includes(s.id)&&s.url.startsWith("https://collegescorecard.ed.gov/"))
+            ? label(language, [" (out-of-state, fees included)", " (для нерезидентов штата, со сборами)", " (штаттан тыс, алымдармен)"]) : "")),
     admissionDeadline: () => f("admissionDeadline", deadlineFact(u, false)),
     aidDeadline: () => f("aidDeadline", deadlineFact(u, true)),
     aidForms: () => f("aidForms", u.aidForms),

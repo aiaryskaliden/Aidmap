@@ -665,6 +665,15 @@
     "costCurrency": "EUR",
     "findings": [
       {
+        "field": "tuition",
+        "value": 12000,
+        "cycle": "2025–26",
+        "checkedAt": "2026-12-12",
+        "title": "Aalto · English-taught science and technology bachelor's tuition",
+        "sourceUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+        "note": "Annual fee for fee-paying students in the English-taught Science and Technology bachelor's programme starting from August 2025. Other programmes and exemptions differ."
+      },
+      {
         "field": "programs",
         "value": [
           "Engineering"

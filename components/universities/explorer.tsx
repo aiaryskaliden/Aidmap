@@ -1,4 +1,5 @@
 "use client";
+import archived from "@/data/archived-bookmarks.json";
 import { useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { currencySchema } from "@/types/domain";
 import Link from "next/link";
@@ -296,7 +297,7 @@ function FiltersPanel({
     </>
   );
 }
-export default function Explorer({ initialSearch, directorySize }: { initialSearch: string; directorySize: number }) {
+export default function Explorer({ initialSearch }: { initialSearch: string }) {
   const { state, ready } = useApp();
   // Keep controlled inputs synchronous while Next updates its navigation state.
   const search = useSyncExternalStore(
@@ -384,18 +385,15 @@ export default function Explorer({ initialSearch, directorySize }: { initialSear
         <div>
           <h1>Universities</h1>
           <p>
-            {universities.length} admissions profiles ·{" "}
-            <Link
-              prefetch={false}
-              style={{ color: "var(--accent)", fontWeight: 600 }}
-              href={"/explore/directory" + (filters.q ? "?q=" + encodeURIComponent(filters.q) : "")}
-            >
-              Search {directorySize} more US universities →
-            </Link>
+            {universities.length} undergraduate universities
           </p>
         </div>
         <span className="cycle-label">{countries.length} countries</span>
       </header>
+      {!!state.directoryBookmarks?.length && <details>
+        <summary>Archived bookmarks · {state.directoryBookmarks.length}</summary>
+        {state.directoryBookmarks.map(id=><p key={id}><a href={"https://nces.ed.gov/collegenavigator/?id="+id} target="_blank" rel="noreferrer">{archived[String(id) as keyof typeof archived]} ↗</a></p>)}
+      </details>}
       <div className="catalogue-tools">
         <div className="explore-search">
           <Search size={19} aria-hidden />

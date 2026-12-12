@@ -485,7 +485,6 @@ export function AdvisorWorkspace({
           question: text,
           language: replyLanguage,
           context: activeTutor,
-          previousDirectoryId: preceding?.dialogue?.directory?.id,
           cloudConsent,
           previousReply: shareTurn ? (preceding?.reply ?? preceding?.dialogue?.message)?.slice(0,650) : undefined,
           previousQuestion:
@@ -788,17 +787,13 @@ export function AdvisorWorkspace({
                             r("Cloud AI unavailable · AidMap guide","Облако недоступно · Справка AidMap","Бұлттық ЖИ қолжетімсіз · AidMap нұсқаулығы")}
                         </p>}
                         {turn.mode === "catalogue" && (demo === "device" || turn.demoConsent) &&
-                            !["welcome","thanks","directory"].includes(turn.dialogue?.kind ?? "") &&
+                            !["welcome","thanks"].includes(turn.dialogue?.kind ?? "") &&
                           <p className={styles.modelLabel}>{r("AI unavailable · AidMap guide","ИИ недоступен · Справка AidMap","ЖИ қолжетімсіз · AidMap нұсқаулығы")}</p>}
                         <p className={styles.message}>
                           {turn.reply ?? turn.dialogue?.message}
                         </p>
                       </div>
                     )}
-                    {turn.dialogue?.directory && <Link className={styles.researchButton}
-                      href={"/explore/directory?q="+encodeURIComponent(turn.dialogue.directory.name)}>
-                      {r("View directory record","Открыть в справочнике","Анықтамалықтан ашу")} <ArrowRight size={14}/>
-                    </Link>}
                     {turn.dialogue?.source && (
                       <a
                         className={styles.researchButton}
@@ -806,7 +801,7 @@ export function AdvisorWorkspace({
                         target="_blank"
                         rel="noreferrer"
                       >
-                        {turn.dialogue.directory ? r("University website","Сайт вуза","Университет сайты") : r(
+                        {r(
                           "Official instructions",
                           "Официальная инструкция",
                           "Ресми нұсқаулық",

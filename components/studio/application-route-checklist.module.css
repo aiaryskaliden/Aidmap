@@ -1,7 +1,7 @@
 .page {
   --route: #07755e;
   --route-light: #12866c;
-  max-width: 940px;
+  max-width: 1420px;
   margin-inline: auto;
   padding: 35px clamp(18px, 3vw, 42px) 72px;
   color: var(--text);
@@ -38,7 +38,7 @@
   isolation: isolate;
   position: relative;
   overflow: hidden;
-  padding: 30px 34px;
+  padding: 20px 30px;
   border-radius: 16px;
   background: linear-gradient(100deg, var(--route) 20%, var(--route-light));
   color: white;
@@ -48,7 +48,8 @@
   z-index: 1;
   width: 74%;
 }
-.banner p {
+.page .banner p {
+  color: #fff;
   margin: 0 0 8px;
   font-size: 0.82rem;
   font-weight: 550;

@@ -12,7 +12,7 @@ import { matchUniversity } from "@/lib/matching/match";
 import { useApp } from "@/components/providers";
 import { AdmissionRateStat } from "./admission-rate";
 import { UniversityMark } from "./university-mark";
-import { getAdmissionRate } from "@/lib/admission-rates";
+import { getAdmissionRate, openAdmissionIds } from "@/lib/admission-rates";
 import { ApplicationWorkspaceLink } from "./application-workspace-link";
 
 const fundedUniversities = new Set(opportunities.map((o) => o.universityId));
@@ -63,19 +63,11 @@ function UniversityListRow({
         </h3>
         <p>{[u.city, u.country].filter(Boolean).join(" · ")}</p>
       </div>
-      {rate ? (
+      {rate || openAdmissionIds.has(u.id) ? (
         <AdmissionRateStat id={u.id} />
       ) : (
         <div className="catalogue-stat catalogue-admission">
-          <strong>
-            {tests ??
-              (fields.length ? `${fields.length} subject areas` : u.type)}
-          </strong>
-          <span>
-            {tests
-              ? (u.satPolicy.scope?.program ?? "SAT / ACT policy")
-              : "Undergraduate"}
-          </span>
+          <Link prefetch={false} href={profile}>Admissions <ArrowUpRight size={12}/></Link>
         </div>
       )}
       <div className="catalogue-stat catalogue-tuition">
@@ -83,7 +75,7 @@ function UniversityListRow({
           <>
             <strong>{money(price, u.costCurrency)}</strong>
             <span>
-              {annual ? "Annual cost" : "Tuition"}
+              {annual ? "Annual cost" : u.sources.some(s=>u.costSourceIds.includes(s.id)&&s.url.startsWith("https://collegescorecard.ed.gov/")) ? "Tuition + fees" : u.id === "aalto-university" ? "BSc · fee-paying" : "Tuition"}
               {priceCycle ? ` · ${priceCycle}` : ""}
             </span>
           </>

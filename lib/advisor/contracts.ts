@@ -107,7 +107,7 @@ export const studioTutorViews = [
   "final",
 ] as const;
 export const tutorContext = z.discriminatedUnion("kind", [
-  z.strictObject({ kind: z.literal("application"), route: id, step: id }),
+  z.strictObject({ kind: z.literal("application"), route: id, step: id, section: id.optional() }),
   z.strictObject({ kind: z.literal("studio"), view: z.enum(studioTutorViews) }),
 ]);
 export type TutorContext = z.infer<typeof tutorContext>;
@@ -130,7 +130,6 @@ export const advisorInput = z.strictObject({
   context: tutorContext.optional(),
   previousQuestion: z.string().trim().min(1).max(350).optional(),
   previousReply: z.string().trim().min(1).max(650).optional(),
-  previousDirectoryId: z.number().int().positive().optional(),
 });
 export type AdvisorInput = z.infer<typeof advisorInput>;
 
@@ -202,9 +201,7 @@ export type AdvisorResult = {
   totalMatches: number;
 };
 export type Dialogue = {
-  directory?: { id:number; name:string };
   kind:
-    | "directory"
     | "answer"
     | "welcome"
     | "thanks"

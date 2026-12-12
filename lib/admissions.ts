@@ -2,6 +2,8 @@ import type { AdmissionDeadline, Fact, University } from "@/types/domain";
 export const TARGET_INTAKE = "Fall 2027";
 export const programTaxonomy = [
   "Computer Science",
+  "Computing",
+  "Data Science / Analytics",
   "Artificial Intelligence / Data Science",
   "Mathematics / Statistics",
   "Engineering",

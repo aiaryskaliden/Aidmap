@@ -1,3 +1,5 @@
+import existingScorecard from "./scorecard-existing.json";
+import institutions from "./ipeds-directory.json";
 import original from "../research-universities.json";
 import existingUpdates from "./research-existing-v2.json";
 import followupUpdates from "./research-followup-v2.json";
@@ -70,6 +72,37 @@ type Research = {
   scholarships?: ResearchAward[];
   unknowns?: string[];
 };
+const scorecardBySlug = new Map(Object.entries(existingScorecard));
+function tuitionFinding(school: {id:number;tuitionFees:number}):Finding {
+  return { field: "tuition", value: school.tuitionFees, checkedAt: "2026-12-12", cycle: "2025–26",
+        title: "College Scorecard · out-of-state tuition and required fees",
+        sourceUrl: "https://collegescorecard.ed.gov/school/?" + school.id,
+        note: "Annual published out-of-state tuition including required fees. Additional international charges and living costs may apply." };
+}
+const scorecardSchools: Research[] = institutions.map((school) => {
+  const subjects = [
+    ...(school.computing ? ["Computing"] : []),
+    ...(school.engineering ? ["Engineering"] : []),
+    ...(school.data ? ["Data Science / Analytics"] : []),
+  ];
+  const checkedAt = "2026-12-12";
+  return {
+    slug: "ipeds-" + school.id,
+    name: school.name,
+    initials: school.name.split(/\s+/).filter(word => /^[A-Z]/.test(word)).slice(0,4).map(word => word[0]).join(""),
+    city: school.city, state: school.state, website: school.website,
+    costCurrency: "USD", color: "#205c80",
+    type: school.public ? "Public institution" : "Private institution",
+    findings: [
+      { field: "programs", value: subjects, checkedAt, cycle: "2023–24",
+        title: "NCES IPEDS · bachelor's completions by subject",
+        sourceUrl: "https://nces.ed.gov/collegenavigator/?id=" + school.id + "#programs",
+        note: "Historical first-major bachelor's degrees in broad subjects. Confirm current courses and international entry with the institution." },
+      tuitionFinding(school),
+    ],
+  };
+});
+
 const researchedUnknowns = new Map(
   [...catalogueExpansion, ...ukExpansion, ...profileRechecks].map((r) => [r.slug, r.unknowns]),
 );
@@ -92,11 +125,13 @@ const research: Research[] = (
     ...(catalogueExpansion as Research[]),
     ...(ukExpansion as Research[]),
     ...(additionalInternationalExpansion as Research[]),
+    ...scorecardSchools,
   ] as Research[]
 ).map((r) => ({
   ...r,
   findings: [
     ...r.findings,
+    ...(scorecardBySlug.has(r.slug) && !r.findings.some(f=>f.field==="tuition") ? [tuitionFinding(scorecardBySlug.get(r.slug)!)] : []),
     ...((testingUpdates.find((x) => x.slug === r.slug)?.findings ??
       []) as Finding[]),
     ...((profileRechecks.find((x) => x.slug === r.slug)?.findings ??

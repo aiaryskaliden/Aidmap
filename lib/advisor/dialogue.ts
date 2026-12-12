@@ -16,7 +16,6 @@ import type {
   Language,
 } from "./contracts";
 import { label } from "./copy";
-import { directoryAnswer } from "./directory";
 import { guideForContext, tutorQuestions } from "./tutor-context";
 
 const focusRules: [FocusArea, RegExp, Intent, string[]][] = [
@@ -224,12 +223,6 @@ export function conversation(input: AdvisorInput): Output {
     );
   const guide = input.context && guideForContext(input.context, language);
   const asksForFacts = focusRules.some(([, pattern]) => pattern.test(q));
-  if (!/\bessays?\b|эссе|personal statement|мотивационн|уәждеме/iu.test(q)) {
-    const entry = directoryAnswer(q, language,
-      !named.length && !destination && !shortlist.test(q) && (follow.test(q) || asksForFacts)
-        ? input.previousDirectoryId : undefined);
-    if (entry) return {result: blank(), dialogue: entry};
-  }
   if (
     guide &&
     !comparison.test(q) && !shortlist.test(q) &&

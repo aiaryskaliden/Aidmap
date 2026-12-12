@@ -1,5 +1,6 @@
 "use client";
 
+import { ApplicationEditor } from "./application-editor";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -72,6 +73,7 @@ export function ApplicationRouteChecklist({
           height={240}
         />
       </header>
+      <ApplicationEditor route={route} key={route.id + intake}/>
       <div className={css.columns}>
         <section
           className={css.checklist}

@@ -3,6 +3,7 @@ import {
   formatAdmissionCycle,
   formatAdmissionRate,
   getAdmissionRate,
+  openAdmissionIds,
 } from "@/lib/admission-rates";
 import { dateLabel } from "@/lib/utils";
 
@@ -14,6 +15,11 @@ export function AdmissionRateStat({
   profile?: boolean;
 }) {
   const rate = getAdmissionRate(id);
+  if (!rate && openAdmissionIds.has(id)) return <div className="admit-stat">
+    <strong>Open admission</strong>
+    <small>2024</small>
+    {profile && <a href={"https://collegescorecard.ed.gov/school/?" + id.slice(6)} target="_blank" rel="noreferrer">College Scorecard ↗</a>}
+  </div>;
   if (!rate) return null;
   return (
     <div className={profile ? "admit-stat admit-stat-profile" : "admit-stat"}>

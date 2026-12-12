@@ -73,3 +73,55 @@ test("application instructions open a contextual tutor and handle a follow-up", 
   await question.press("Enter");
   await expect(page.getByText(/эксперимент не удался/)).toBeVisible();
 });
+
+test("drafts are private to each route and tools only fill accepted fields", async ({
+  page,
+}) => {
+  await page.goto("/applications/ucas");
+  await page.evaluate(() =>
+    localStorage.setItem(
+      "aidmap:v1",
+      JSON.stringify({
+        version: 2,
+        profile: null,
+        compare: [],
+        saved: [],
+        savedFunding: [],
+        scenarios: [],
+        theme: "light",
+        studio: {
+          name: "Test Student",
+          school: "North School",
+          qualification: "IB",
+          cv: null,
+          essays: [],
+          activities: [],
+        },
+      }),
+    ),
+  );
+  await page.reload();
+  await page.getByRole("button", { name: /Fill from my profile/ }).click();
+  const name = page.getByLabel("Full name");
+  await expect(name).toHaveValue("");
+  await page
+    .getByRole("button", { name: "Accept", exact: true })
+    .first()
+    .click();
+  await expect(name).toHaveValue("Test Student");
+  await page.getByLabel("Preferred name").fill("Test");
+  await page.reload();
+  await expect(name).toHaveValue("Test Student");
+  await expect(page.getByLabel("Preferred name")).toHaveValue("Test");
+  await page
+    .getByLabel("Ask Maple", { exact: true })
+    .fill("Which fields are missing?");
+  await page.getByLabel("Ask Maple", { exact: true }).press("Enter");
+  await expect(
+    page.locator("aside").getByText("Contact email", { exact: true }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: /Preview draft/ }).click();
+  await expect(page.getByRole("button", { name: /Save PDF/ })).toBeVisible();
+  await page.goto("/applications/mit");
+  await expect(name).toHaveValue("");
+});

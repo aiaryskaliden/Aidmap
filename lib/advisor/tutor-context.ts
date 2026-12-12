@@ -100,7 +100,7 @@ const studio: Record<
 
 export function guideForContext(context: TutorContext, language: Language) {
   if (context.kind === "application")
-    return applicationGuide(context.route, context.step, language);
+    return applicationGuide(context.route, context.step, language,context.section);
   const guide = studio[context.view];
   return {
     title: tr(language, guide.title),

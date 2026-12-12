@@ -1,6 +1,6 @@
 # AidMap roadmap
 
-The [150-university research record](research/CATALOGUE_150.md) describes the current catalogue. The next research pass prioritizes annual costs and Fall 2027 deadlines.
+The [150-university research record](research/CATALOGUE_150.md) covers the original admissions profiles. The [US data import](IPEDS.md) expands Explore to 1,000 institutions. The next research pass prioritizes annual costs and Fall 2027 deadlines.
 
 - Confirm missing Fall 2027 documents, English requirements and dated admissions rounds. Use the [coverage snapshot](DATA_REVIEW.md) and newer research notes to prioritize source checks.
 - Add complete, dated cost breakdowns. Record tuition separately from living expenses and individual awards.

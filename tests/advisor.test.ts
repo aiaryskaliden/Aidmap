@@ -494,39 +494,12 @@ describe("Advisor API", () => {
     expect(transport).toHaveBeenCalledTimes(5);
   });
 
-  it("keeps historical directory awards separate from admissions and switches back to profiles", async () => {
-    vi.stubEnv("VERCEL", "");
-    vi.stubEnv("ADVISOR_AI_MODE", "device");
-    const transport = vi.fn();
-    vi.stubGlobal("fetch", transport);
-    const [first, done] = await frames(
-      await POST(
-        request({
-          conversation: true,
-          language: "ru",
-          question: "Какой процент приёма в Stanford?",
-        }),
-      ),
-    );
-    expect(first).toMatchObject({
-      result: { cards: [], plan: [] },
-      dialogue: {
-        kind: "directory",
-        directory: { id: 243744 },
-        message: expect.stringContaining("2023–24"),
-      },
-    });
-    expect(done).toMatchObject({ mode: "catalogue" });
-    expect(transport).not.toHaveBeenCalled();
-    const context = { previousDirectoryId: 243744, language: "en" as const };
-    expect(
-      conversation({ ...context, question: "What about tuition?" }).dialogue
-        .directory?.id,
-    ).toBe(243744);
-    expect(
-      conversation({ ...context, question: "What SAT does MIT require?" })
-        .result.cards[0].id,
-    ).toBe("mit");
+  it("uses the same admissions profiles for imported universities and follow-ups", () => {
+    const first = conversation({ language: "ru", question: "Какой процент приёма в Stanford?" });
+    expect(first.result.cards[0].id).toBe("ipeds-243744");
+    const context = { previous: {intent: first.result.intent, ids:["ipeds-243744"]}, language: "en" as const };
+    expect(conversation({ ...context, question: "What about tuition?" }).result.cards[0].id).toBe("ipeds-243744");
+    expect(conversation({ ...context, question: "What SAT does MIT require?" }).result.cards[0].id).toBe("mit");
   });
 
   it("uses the local model only on the device and keeps proposed priorities within the plan", async () => {

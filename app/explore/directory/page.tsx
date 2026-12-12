@@ -1,12 +1,6 @@
-import Directory from "./directory";
+import { redirect } from "next/navigation";
 
-export const metadata = { title: "US degree directory" };
-
-export default async function DirectoryPage({
-  searchParams,
-}: PageProps<"/explore/directory">) {
+export default async function LegacyDirectory({ searchParams }: PageProps<"/explore/directory">) {
   const { q } = await searchParams;
-  return (
-    <Directory initialQuery={typeof q === "string" ? q.slice(0, 150) : ""} />
-  );
+  redirect(typeof q === "string" ? "/explore?q=" + encodeURIComponent(q) : "/explore");
 }

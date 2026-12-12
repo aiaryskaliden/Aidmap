@@ -19,6 +19,7 @@ import {
 import { useApp } from "@/components/providers";
 import { UniversityMark } from "@/components/universities/university-mark";
 import type { Language } from "@/lib/advisor/contracts";
+import { applicationSections, draftKey } from "@/lib/studio/application-draft";
 import {
   applicationRoutes,
   routePreparationProgress,
@@ -73,10 +74,13 @@ export function StudioHome({
     ({ date, school }) =>
       date < today && active.some((item) => item.school.id === school.id),
   );
-  const routes = applicationRoutes.map((route) => ({
-    route,
-    progress: routePreparationProgress(route, state),
-  }));
+  const routes = applicationRoutes.map((route) => {
+    const answers = state.applicationDrafts?.[draftKey(route,state)];
+    const fields = applicationSections(route,state,[]).flatMap(s => s.fields);
+    const done = fields.filter(f => answers?.[f.id]?.trim()).length;
+    const total = fields.length;
+    return { route, drafting:done>0, progress:done ? {done,total,percent:Math.round(100*done/total)} : routePreparationProgress(route,state) };
+  });
   const resume = routes
     .filter(
       ({ progress }) => progress.done > 0 && progress.done < progress.total,
@@ -200,7 +204,7 @@ export function StudioHome({
           </Link>
         </div>
         <div className={styles.cards}>
-          {routes.map(({ route, progress }) => (
+          {routes.map(({ route, progress, drafting }) => (
             <article
               className={styles.card}
               key={route.id}
@@ -222,13 +226,13 @@ export function StudioHome({
               </h3>
               <div className={styles.cardProgress}>
                 <div>
-                  <span>{t("Preparation", "Готовность", "Дайындық")}</span>
+                  <span>{drafting ? t("Draft","Черновик","Жоба") : t("Preparation", "Готовность", "Дайындық")}</span>
                   <strong>{progress.percent}%</strong>
                 </div>
                 <progress
                   value={progress.percent}
                   max={100}
-                  aria-label={`${route.name} · ${t("Preparation", "Готовность", "Дайындық")}`}
+                  aria-label={`${route.name} · ${drafting ? t("Draft","Черновик","Жоба") : t("Preparation", "Готовность", "Дайындық")}`}
                 />
               </div>
               <Link

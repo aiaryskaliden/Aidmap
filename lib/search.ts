@@ -1,3 +1,4 @@
+import { universityAliases } from "./university-aliases";
 import type { University } from "@/types/domain";
 import { getAdmissionRate, ratePercentage } from "@/lib/admission-rates";
 import {
@@ -36,6 +37,8 @@ export function evaluateUniversity(u: University, f: Filters) {
       state: [
         u.name,
         u.shortName,
+        ...(universityAliases[u.id] ?? []),
+        new URL(u.website).hostname,
         u.country,
         u.city,
         u.state,

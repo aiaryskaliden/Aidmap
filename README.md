@@ -2,9 +2,11 @@
 
 AidMap helps international undergraduate applicants find universities, research funding, and prepare applications. It connects published admissions and aid sources with a browser-local workspace for shortlists, comparisons, essays, tasks, and deadlines.
 
-**150 admissions profiles · 27 countries and territories · 110 funding options · 1,325 source-linked evidence records**
+**1,000 universities · 27 countries and territories · 110 funding options · 3,070 source-linked evidence records**
 
-The [US degree directory](docs/IPEDS.md) adds 850 institutions with reported bachelor’s completions. Explore links to both collections. The directory has its own filters and bookmarks.
+Explore combines 150 individually researched profiles with 850 [US institutions](docs/IPEDS.md) in one search, shortlist, comparison and planner. The 850 profiles cover historical subject areas, tuition with fees and admissions data. Confirm international eligibility, current programmes and aid with each institution.
+
+UCAS, UC, MIT and Common App have section editors with local drafts, profile suggestions, a contextual Maple panel and printable review. Each suggestion requires acceptance. The workspace is for preparation only. Submit through the official portal.
 
 For local AI chat and draft revision on Windows, see [Run Maple with Qwen](docs/AI_ADVISOR.md#run-maple-with-qwen).
 
@@ -79,7 +81,7 @@ See [package.json](package.json) and the [lockfile](pnpm-lock.yaml) for dependen
 
 ## Data Sources
 
-The catalogue draws on official university admissions, programme, tuition, and financial aid pages, institutional Common Data Sets, and official government scholarship pages where applicable. The [methodology](docs/DATA_METHODOLOGY.md) explains attribution and evidence labels. The [150-university research record](docs/research/CATALOGUE_150.md) lists the latest additions and their programme sources.
+The catalogue draws on official university admissions, programme, tuition, and financial aid pages, institutional Common Data Sets, and official government scholarship pages where applicable. The [methodology](docs/DATA_METHODOLOGY.md) explains attribution and evidence labels. The [150-university research record](docs/research/CATALOGUE_150.md) lists the original expansion and their programme sources.
 
 - University records carry source URLs, review dates, and intake or cohort labels where available. Historical SAT distributions and admission rates describe specific cohorts. Current entry requirements are recorded separately.
 - The 110 funding entries comprise 45 institutional policies, 56 competitive scholarships, 5 government scholarships, and 4 fee reductions. Full tuition and full cost of attendance are distinct. Individual awards and affordability depend on the institution’s assessment and the applicant’s circumstances.

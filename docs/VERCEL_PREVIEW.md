@@ -1,8 +1,8 @@
 # AidMap public releases on Vercel Preview
 
-## Current public release — November 28, 2026
+## Historical release — November 28, 2026
 
-The [public site](https://aidmap-aiaryskaliden.vercel.app/) points to [Vercel Preview](https://aidmap-d05ie9ynh-musorlegend-1144.vercel.app/) deployment `dpl_Cvg54gyR5bja9MktwAjxFpGXcsYE`. The build used the source published in commit `aaaaf45`. Explore shows 150 universities with locally served university marks. The data validator counts 1,325 source-linked field records and the test suite passed 303 tests. The [catalogue expansion record](research/CATALOGUE_150.md) lists the new profiles.
+The [public site](https://aidmap-aiaryskaliden.vercel.app/) used [Vercel Preview](https://aidmap-d05ie9ynh-musorlegend-1144.vercel.app/) deployment `dpl_Cvg54gyR5bja9MktwAjxFpGXcsYE`. The build used the source published in commit `aaaaf45`. Explore shows 150 universities with locally served university marks. The data validator counts 1,325 source-linked field records and the test suite passed 303 tests. The [catalogue expansion record](research/CATALOGUE_150.md) lists the new profiles.
 
 ## Release procedure
 

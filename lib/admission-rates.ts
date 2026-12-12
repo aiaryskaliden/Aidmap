@@ -1,4 +1,6 @@
 import { z } from "zod";
+import existingScorecard from "@/data/scorecard-existing.json";
+import institutions from "@/data/ipeds-directory.json";
 import records from "@/data/admission-rates.json";
 import usBackfill from "@/data/admission-rates-us-backfill.json";
 import internationalRecords from "@/data/admission-rates-global.json";
@@ -50,9 +52,19 @@ const admissionRate = z
     }
   });
 
+export const openAdmissionIds = new Set(institutions.filter(s => s.openAdmission).map(s => "ipeds-" + s.id));
+const scorecardRates = Object.fromEntries([
+  ...institutions.filter(s => s.admissionRate !== null).map(s=>["ipeds-"+s.id,s] as const),
+  ...Object.entries(existingScorecard),
+].map(([id,s]) => [id, {
+  kind: "reported-rate", percent: Number(s.admissionRate) * 100, year: 2024, term: "fall",
+  scope: "first-year undergraduate · all applicants", stage: "cohort-summary",
+  checkedAt: "2026-12-12", sourceTitle: "US Department of Education · College Scorecard",
+  sourceUrl: "https://collegescorecard.ed.gov/school/?" + s.id,
+}]));
 export const admissionRates = z
   .record(z.string().min(1), admissionRate)
-  .parse({ ...records, ...usBackfill, ...internationalRecords });
+  .parse({ ...scorecardRates, ...records, ...usBackfill, ...internationalRecords });
 export type AdmissionRate = z.infer<typeof admissionRate>;
 export const getAdmissionRate = (id: string): AdmissionRate | undefined =>
   Object.hasOwn(admissionRates, id) ? admissionRates[id] : undefined;

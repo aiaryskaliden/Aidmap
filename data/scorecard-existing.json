@@ -1,0 +1,222 @@
+{
+  "harvard": {
+    "id": 166027,
+    "tuitionFees": 64796,
+    "admissionRate": 0.0365
+  },
+  "yale": {
+    "id": 130794,
+    "tuitionFees": 69900,
+    "admissionRate": 0.0387
+  },
+  "princeton": {
+    "id": 186131,
+    "tuitionFees": 65510,
+    "admissionRate": 0.0462
+  },
+  "mit": {
+    "id": 166683,
+    "tuitionFees": 64730,
+    "admissionRate": 0.0455
+  },
+  "amherst": {
+    "id": 164465,
+    "tuitionFees": 73830,
+    "admissionRate": 0.0901
+  },
+  "dartmouth": {
+    "id": 182670,
+    "tuitionFees": 71525,
+    "admissionRate": 0.054
+  },
+  "bowdoin": {
+    "id": 161004,
+    "tuitionFees": 71740,
+    "admissionRate": 0.0713
+  },
+  "brown": {
+    "id": 217156,
+    "tuitionFees": 74650,
+    "admissionRate": 0.0539
+  },
+  "williams": {
+    "id": 168342,
+    "tuitionFees": 72510,
+    "admissionRate": 0.0825
+  },
+  "swarthmore": {
+    "id": 216287,
+    "tuitionFees": 69226,
+    "admissionRate": 0.0746
+  },
+  "wellesley": {
+    "id": 168218,
+    "tuitionFees": 70144,
+    "admissionRate": 0.1405
+  },
+  "wesleyan": {
+    "id": 130697,
+    "tuitionFees": 73128,
+    "admissionRate": 0.1649
+  },
+  "uchicago": {
+    "id": 144050,
+    "tuitionFees": 73962,
+    "admissionRate": 0.0448
+  },
+  "duke": {
+    "id": 198419,
+    "tuitionFees": 72795,
+    "admissionRate": 0.0571
+  },
+  "vanderbilt": {
+    "id": 221999,
+    "tuitionFees": 71226,
+    "admissionRate": 0.0586
+  },
+  "rice": {
+    "id": 227757,
+    "tuitionFees": 67857,
+    "admissionRate": 0.08
+  },
+  "northwestern": {
+    "id": 147767,
+    "tuitionFees": 70589,
+    "admissionRate": 0.0769
+  },
+  "notre-dame": {
+    "id": 152080,
+    "tuitionFees": 67607,
+    "admissionRate": 0.1127
+  },
+  "berea": {
+    "id": 156295,
+    "tuitionFees": 55480,
+    "admissionRate": 0.1934
+  },
+  "washington-and-lee": {
+    "id": 234207,
+    "tuitionFees": 71365,
+    "admissionRate": 0.1397
+  },
+  "carleton-college": {
+    "id": 173258,
+    "tuitionFees": 72069,
+    "admissionRate": 0.2041
+  },
+  "grinnell-college": {
+    "id": 153384,
+    "tuitionFees": 72346,
+    "admissionRate": 0.1451
+  },
+  "macalester-college": {
+    "id": 173902,
+    "tuitionFees": 70862,
+    "admissionRate": 0.2852
+  },
+  "haverford-college": {
+    "id": 212911,
+    "tuitionFees": 73871,
+    "admissionRate": 0.1237
+  },
+  "pomona-college": {
+    "id": 121345,
+    "tuitionFees": 68670,
+    "admissionRate": 0.0709
+  },
+  "davidson-college": {
+    "id": 198385,
+    "tuitionFees": 69315,
+    "admissionRate": 0.1337
+  },
+  "colby-college": {
+    "id": 161086,
+    "tuitionFees": 72910,
+    "admissionRate": 0.0709
+  },
+  "colgate-university": {
+    "id": 190099,
+    "tuitionFees": 73646,
+    "admissionRate": 0.1388
+  },
+  "lafayette-college": {
+    "id": 213385,
+    "tuitionFees": 67606,
+    "admissionRate": 0.3145
+  },
+  "lehigh-university": {
+    "id": 213543,
+    "tuitionFees": 67920,
+    "admissionRate": 0.2593
+  },
+  "university-of-richmond": {
+    "id": 233374,
+    "tuitionFees": 67840,
+    "admissionRate": 0.222
+  },
+  "university-of-rochester": {
+    "id": 195030,
+    "tuitionFees": 70306,
+    "admissionRate": 0.4008
+  },
+  "university-of-alabama": {
+    "id": 100751,
+    "tuitionFees": 35342,
+    "admissionRate": 0.7665
+  },
+  "university-of-southern-mississippi": {
+    "id": 176372,
+    "tuitionFees": 12394,
+    "admissionRate": 0.9912
+  },
+  "university-of-mississippi": {
+    "id": 176017,
+    "tuitionFees": 30310,
+    "admissionRate": 0.9658
+  },
+  "university-of-arizona": {
+    "id": 104179,
+    "tuitionFees": 43068,
+    "admissionRate": 0.8614
+  },
+  "iowa-state-university": {
+    "id": 153603,
+    "tuitionFees": 30140,
+    "admissionRate": 0.8866
+  },
+  "michigan-state-university": {
+    "id": 171100,
+    "tuitionFees": 44640,
+    "admissionRate": 0.848
+  },
+  "university-of-kansas": {
+    "id": 155317,
+    "tuitionFees": 31332,
+    "admissionRate": 0.9348
+  },
+  "university-of-south-florida": {
+    "id": 137351,
+    "tuitionFees": 18416,
+    "admissionRate": 0.4319
+  },
+  "clark-university": {
+    "id": 165334,
+    "tuitionFees": 61140,
+    "admissionRate": 0.3954
+  },
+  "st-olaf-college": {
+    "id": 174844,
+    "tuitionFees": 62700,
+    "admissionRate": 0.4832
+  },
+  "denison-university": {
+    "id": 202523,
+    "tuitionFees": 71000,
+    "admissionRate": 0.1739
+  },
+  "gettysburg-college": {
+    "id": 212674,
+    "tuitionFees": 68970,
+    "admissionRate": 0.389
+  }
+}

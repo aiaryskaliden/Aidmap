@@ -136,7 +136,7 @@ export async function POST(request: Request) {
   const enableModel =
     authorized(request, input.demoConsent) &&
     (turn
-      ? !["welcome", "thanks", "directory"].includes(turn.dialogue.kind)
+      ? !["welcome", "thanks"].includes(turn.dialogue.kind)
       : ["shortlist", "eligibility", "roadmap", "compare"].includes(
           result.intent,
         ) && result.plan.length > 0);
@@ -163,7 +163,7 @@ export async function POST(request: Request) {
         if (
           (device || cloud) &&
           turn &&
-          !["welcome", "thanks", "directory"].includes(turn.dialogue.kind)
+          !["welcome", "thanks"].includes(turn.dialogue.kind)
         ) {
           if (cloud && !reserveCloud(request)) cloudIssue = "busy";
           else {

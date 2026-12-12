@@ -40,7 +40,7 @@ import {
   AddChecklist,
 } from "@/components/universities/detail-actions";
 export const generateStaticParams = () =>
-  universities.map((u) => ({ slug: u.id }));
+  universities.filter(u => !u.id.startsWith("ipeds-")).map((u) => ({ slug: u.id }));
 export async function generateMetadata({
   params,
 }: {
@@ -495,7 +495,7 @@ export default async function UniversityPage({
               <div className="notice" key={source.id}>
                 <div>
                   <strong>
-                    Tuition {u.costs.tuition === null
+                    {u.sources.some(s=>u.costSourceIds.includes(s.id)&&s.url.startsWith("https://collegescorecard.ed.gov/")) ? "Out-of-state tuition + fees" : "Tuition"} {u.costs.tuition === null
                       ? "rates and conditions"
                       : money(u.costs.tuition, u.costCurrency)}
                   </strong>

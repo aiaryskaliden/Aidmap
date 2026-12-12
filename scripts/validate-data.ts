@@ -3,18 +3,18 @@ import { institutionDomain, normalizedName, validateUniversities } from "../lib/
 import directory from "../data/ipeds-directory.json";
 import { coreAdmissions } from "../data/core-admissions";
 import { programTaxonomy } from "../lib/admissions";
-import { admissionRates } from "../lib/admission-rates";
+import { admissionRates, openAdmissionIds } from "../lib/admission-rates";
 import { existsSync } from "node:fs";
 import universityMarks from "../data/university-marks.json";
 const checked = validateUniversities(universities);
-const names = new Set(checked.map(u => normalizedName(u.name)));
-const domains = new Set(checked.map(u => institutionDomain(u.website)));
+const names = new Set(checked.filter(u=>!u.id.startsWith("ipeds-")).map(u => normalizedName(u.name)));
+const domains = new Set(checked.filter(u=>!u.id.startsWith("ipeds-")).map(u => institutionDomain(u.website)));
 const units = new Set<number>();
 for (const row of directory) {
   const name = normalizedName(row.name);
   const domain = institutionDomain(row.website);
   const counts = [row.computing, row.engineering, row.data];
-  if (!name || !row.city || !/^[A-Z]{2}$/.test(row.state) ||
+  if (!checked.some(u => u.id === "ipeds-" + row.id && u.name === row.name) || row.openAdmission !== (row.admissionRate === null) || !name || !row.city || !/^[A-Z]{2}$/.test(row.state) ||
       !/^https:\/\/[a-z0-9.-]+\.edu(?:\/|$)/i.test(row.website) ||
       !/^\d{6}$/.test(String(row.id)) || units.has(row.id) ||
       domains.has(domain) || names.has(name) ||
@@ -24,7 +24,8 @@ for (const row of directory) {
   names.add(name);
   domains.add(domain);
 }
-console.log(`Validated ${units.size} additional IPEDS directory records. ${names.size} unique institutions across both collections.`);
+console.log(`Validated ${units.size} IPEDS records within the catalogue of ${names.size} unique institutions.`);
+console.log(`Tuition or tuition with fees: ${checked.filter(u => u.costs.tuition !== null).length}. Annual cost only: ${checked.filter(u => u.costs.tuition === null && u.annualCost.value !== null).length}.`);
 const universityIds = new Set(checked.map((university) => university.id));
 for (const id of universityIds) {
   if (!Object.hasOwn(universityMarks, id)) {
@@ -58,5 +59,5 @@ console.log(
   "Field evidence, academic-year costs, deadline cycles and source references passed validation. Unknown values remain null.",
 );
 console.log(`Validated ${coreAdmissions.length} core dossiers, ${coreAdmissions.reduce((n,d)=>n+d.requirements.length,0)} sourced requirements and ${coreAdmissions.reduce((n,d)=>n+d.deadlines.length,0)} dated, recurring or relative events.`);
-console.log(`Validated ${Object.keys(admissionRates).length} sourced acceptance rates. ${checked.length - Object.keys(admissionRates).length} universities have no verified rate.`);
+console.log(`Validated ${Object.keys(admissionRates).length} sourced admission or offer rates and ${openAdmissionIds.size} open-admission policies. ${checked.length - Object.keys(admissionRates).length - openAdmissionIds.size} lack comparable figures.`);
 console.log(`Validated ${Object.keys(universityMarks).length} locally stored university marks with official source references.`);

@@ -336,21 +336,91 @@ const guides: Record<string, Record<string, Guide>> = {
   },
 };
 
+// Editor guidance for fields that share a portal step. Only fixed section IDs
+// and reviewed instructions reach the assistant, never the draft values.
+const editorGuides: Record<string, Pick<Guide, "how" | "example">> = {
+  residence: {
+    how: [
+      "Record citizenship separately from where you live. Check visa and fee status in the portal before choosing a category.",
+      "Разделите гражданство и страну проживания. Уточните визовый статус и категорию оплаты на портале.",
+      "Азаматтық пен тұратын елді бөлек жазыңыз. Виза мен төлем санатын порталда тексеріңіз.",
+    ],
+    example: [
+      "If you live abroad, your residence can differ from the country on your passport.",
+      "Если вы живёте за границей, страна проживания может отличаться от страны паспорта.",
+      "Шетелде тұрсаңыз, тұратын ел төлқұжаттағы елден өзгеше болуы мүмкін.",
+    ],
+  },
+  awards: {
+    how: [
+      "List the exact award, organizer, date and level. Distinguish a team prize from your individual contribution.",
+      "Укажите название, организатора, дату и уровень. Отделите общий приз команды от личного вклада.",
+      "Атауын, ұйымдастырушыны, күнін және деңгейін жазыңыз. Команда жүлдесі мен жеке үлесіңізді ажыратыңыз.",
+    ],
+    example: [
+      "Regional robotics final · team silver · April. Add what you designed or tested.",
+      "Областной финал по робототехнике · серебро команды · апрель. Добавьте, что вы разработали или проверили.",
+      "Облыстық робототехника финалы · командалық күміс · сәуір. Нені әзірлегеніңізді жазыңыз.",
+    ],
+  },
+  experience: {
+    how: [
+      "Start with a specific action. Add time spent and a result you can document. Keep one experience per line.",
+      "Начните с конкретного действия. Укажите время и подтверждаемый результат. Каждое занятие с новой строки.",
+      "Нақты әрекеттен бастаңыз. Уақыт пен расталатын нәтижені қосыңыз. Әр істі жаңа жолға жазыңыз.",
+    ],
+    example: [
+      "Tutored two classmates weekly. Explain what you taught and what changed.",
+      "Раз в неделю помогал двум одноклассникам. Расскажите, чему научили и что изменилось.",
+      "Апта сайын екі сыныптасыма көмектестім. Нені үйретіп, не өзгергенін жазыңыз.",
+    ],
+  },
+  education: {
+    how: [
+      "Use the school name and qualification on your transcript. Keep your original grades and scale, and label predicted grades.",
+      "Перенесите название школы и документ об образовании из выписки. Сохраните шкалу, отметьте прогнозные оценки.",
+      "Мектеп пен біліктілікті құжаттағыдай жазыңыз. Бағалау шкаласын сақтап, болжамды бағаларды белгілеңіз.",
+    ],
+    example: [
+      "Record 4.6 out of 5 as 4.6 / 5. Keep predicted results separate.",
+      "Для 4,6 из 5 запишите 4,6 / 5. Прогнозные баллы укажите отдельно.",
+      "5-тен 4,6 болса, 4,6 / 5 деп жазыңыз. Болжамды нәтижелерді бөлек белгілеңіз.",
+    ],
+  },
+  review: {
+    how: [
+      "Compare your annual budget with fees and living costs. Verify aid deadlines separately and check every answer in the official portal.",
+      "Сопоставьте годовой бюджет со стоимостью учёбы и проживания. Отдельно проверьте сроки помощи и ответы на портале.",
+      "Жылдық бюджетті оқу және өмір сүру құнымен салыстырыңыз. Қаржыландыру мерзімдері мен жауаптарды порталда тексеріңіз.",
+    ],
+    example: [
+      "Add a reminder for each aid form and list the supporting documents it needs.",
+      "Укажите срок каждой формы помощи и приложите список нужных документов.",
+      "Әр қаржы нысанының мерзімі мен құжаттарын жазыңыз.",
+    ],
+  },
+};
+
 export function applicationGuide(
   routeId: string,
   stepId: string,
   language: Language,
+  section?: string,
 ) {
   const route = applicationRoutes.find(({ id }) => id === routeId);
   const step = route?.steps.find(({ id }) => id === stepId);
   if (!route || !step) return undefined;
   const guide = guides[route.id][step.id];
+  const instructions =
+    section && Object.hasOwn(editorGuides, section)
+      ? editorGuides[section]
+      : guide;
   return {
     route: route.name,
     href: route.href + "#" + step.id,
     title: tr(language, step.label),
-    how: tr(language, guide.how),
-    example: tr(language, guide.example),
+    how: tr(language, instructions.how),
+    example: tr(language, instructions.example),
     source: guide.source ?? route.guide,
     tool: guide.tool,
   };

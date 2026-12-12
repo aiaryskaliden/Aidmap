@@ -1,4 +1,4 @@
-"""Rebuild the discovery index from the two extracted NCES 2024 CSV files."""
+"""Rebuild the US catalogue from NCES 2024 CSVs and the Nov 2026 Scorecard institution file."""
 import csv
 import json
 import re
@@ -30,7 +30,8 @@ def website(value):
         return "https://" + value
 
 
-def build(folder):
+def build(folder, score_file):
+    scores = {r["UNITID"]: r for r in rows(score_file) if r["CURROPER"] == "1"}
     counts = defaultdict(lambda: [0, 0, 0])
     for row in rows(folder / "C2024_a.csv"):
         code = row["CIPCODE"]
@@ -43,7 +44,7 @@ def build(folder):
     profiles = json.loads(subprocess.check_output([
         "node", "--import", "tsx", "-e",
         "const {universities}=require('./data/universities');"
-        "console.log(JSON.stringify(universities.map(({name,website})=>({name,website}))))",
+        "console.log(JSON.stringify(universities.filter(u=>!u.id.startsWith('ipeds-')).map(({name,website})=>({name,website}))))",
     ]))
     names = {name_key(p["name"]) for p in profiles}
     domains = {domain(p["website"]) for p in profiles}
@@ -51,6 +52,9 @@ def build(folder):
     schools = sorted(rows(folder / "HD2024.csv"),
                      key=lambda row: (-sum(counts[row["UNITID"]]), row["UNITID"]))
     for row in schools:
+        score = scores.get(row["UNITID"])
+        if not score or score["TUITIONFEE_OUT"] == "NA" or score["OPENADMP"] == "NA":
+            continue
         diplomas = counts[row["UNITID"]]
         if not sum(diplomas) or row["SECTOR"] not in ("1", "2") or row["ACT"] != "A":
             continue
@@ -64,6 +68,10 @@ def build(folder):
         domains.add(domain(url))
         records.append(dict(id=int(row["UNITID"]), name=name, website=url,
                             city=row["CITY"].strip(), state=row["STABBR"],
+                            public=score["CONTROL"] == "1",
+                            tuitionFees=int(score["TUITIONFEE_OUT"]),
+                            admissionRate=None if score["OPENADMP"] == "1" else float(score["ADM_RATE"]),
+                            openAdmission=score["OPENADMP"] == "1",
                             computing=diplomas[0], engineering=diplomas[1], data=diplomas[2]))
         if len(records) == 850:
             break
@@ -73,6 +81,15 @@ def build(folder):
 
 
 if __name__ == "__main__":
-    records = build(Path(sys.argv[1]))
+    score_file = Path(sys.argv[2])
+    records = build(Path(sys.argv[1]), score_file)
+    # Retain the reviewed UNITID crosswalk for the original US profiles.
+    path = Path("data/scorecard-existing.json")
+    existing = json.loads(path.read_text(encoding="utf-8"))
+    scores = {int(row["UNITID"]): row for row in rows(score_file)}
+    for school in existing.values():
+        row = scores[school["id"]]
+        school.update(tuitionFees=int(row["TUITIONFEE_OUT"]), admissionRate=float(row["ADM_RATE"]))
+    path.write_text(json.dumps(existing, indent=2) + "\n", encoding="utf-8")
     Path("data/ipeds-directory.json").write_text(
         json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

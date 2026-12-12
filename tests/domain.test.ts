@@ -333,7 +333,7 @@ describe("local persistence and application workflow", () => {
 });
 describe("source-backed data integrity and profile validation", () => {
   it("validates the expanded catalogue with traceable evidence", () => {
-    expect(validateUniversities(universities)).toHaveLength(150);
+    expect(validateUniversities(universities)).toHaveLength(1000);
   });
   it.each(universities)("supports discovery, private planning and budgets for $name", (u) => {
     const subject = u.programs.value![0];
@@ -385,7 +385,7 @@ describe("source-backed data integrity and profile validation", () => {
     ).toThrow();
   });
   it("requires cycle and evidence for numeric costs", () => {
-    expect(() => validateUniversities([{ ...universities[0], costs }])).toThrow(
+    expect(() => validateUniversities([{ ...universities[0], costs, costSourceIds: [], costCycle:null }])).toThrow(
       /cycle and evidence/,
     );
   });
@@ -395,7 +395,11 @@ describe("source-backed data integrity and profile validation", () => {
       expect(u.annualCost.value).toBeGreaterThan(0);
       expect(u.annualCost.cycle).toMatch(/2026/);
       // Published totals do not invent a complete calculator component breakdown.
-      expect(Object.values(u.costs).every((x) => x === null)).toBe(true);
+      const {tuition,...otherCosts}=u.costs;
+      expect(tuition).toBeGreaterThan(0);
+      expect(u.costCycle).toBe("2025–26");
+      expect(u.sources.some(s => u.costSourceIds.includes(s.id) && s.url.startsWith("https://collegescorecard.ed.gov/"))).toBe(true);
+      expect(Object.values(otherCosts).every((x) => x === null)).toBe(true);
     }
   });
   it("validates English test and school-grade scale without conversion", () => {

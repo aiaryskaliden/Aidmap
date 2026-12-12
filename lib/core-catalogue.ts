@@ -290,7 +290,7 @@ export function withCoreResearch(
       d.costs.exclusions,
       d.costs.year,
     ),
-    costCycle: d.costs.year,
+    costCycle: u.costs.tuition === null ? d.costs.year : u.costCycle,
     costCurrency: d.costs.currency,
     unknowns: [
       ...d.gaps,

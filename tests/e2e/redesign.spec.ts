@@ -126,7 +126,7 @@ test("Explore filters by rate and Maple shows one official source", async ({
 }) => {
   await page.goto("/explore");
   await expect(
-    page.getByText("150 universities", { exact: true }),
+    page.getByText("1000 universities", { exact: true }),
   ).toBeVisible();
   const filters = page.getByRole("button", { name: "Filters", exact: true });
   const collapsed = await filters.isVisible();
